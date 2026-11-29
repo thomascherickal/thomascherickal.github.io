@@ -103,6 +103,7 @@ def generate_sitemap():
         ("Personal AI Training Service Pages", discover_dir_html("personal-services")),
         ("Claude Engineering Guide Pages", discover_dir_html("claude-training")),
         ("Google Gemini Engineering Guide Pages", discover_dir_html("gemini-training")),
+        ("Portfolio Project Pages", discover_dir_html("portfolio")),
     ]
 
     entries = []
