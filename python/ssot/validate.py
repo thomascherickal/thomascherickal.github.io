@@ -7,6 +7,7 @@ Exits non-zero when any schema violation or invariant failure is detected.
 Strict Repo Compliance: Zero emojis, zero em-dashes.
 """
 
+import datetime
 import json
 import os
 import re
@@ -113,6 +114,17 @@ def validate_all(data_dir=DATA_DIR, schema_dir=SCHEMA_DIR):
                 day = m.get("due_after_day", 0)
                 if day <= 0 or day > total_days:
                     errors.append(f"pricing.json ({oid}): due_after_day ({day}) outside 1..{total_days}")
+
+    # Book pricing invariants (pre-order must be below release price; valid ISO deadline)
+    for book_id, book in pricing.get("books", {}).items():
+        pre = book.get("preorder_price_usd")
+        rel = book.get("release_price_usd")
+        if isinstance(pre, (int, float)) and isinstance(rel, (int, float)) and pre >= rel:
+            errors.append(f"pricing.json (books.{book_id}): preorder_price_usd ({pre}) must be below release_price_usd ({rel})")
+        try:
+            datetime.date.fromisoformat(book.get("preorder_valid_until", ""))
+        except (TypeError, ValueError):
+            errors.append(f"pricing.json (books.{book_id}): preorder_valid_until is not a valid ISO date")
 
     # Tier invariants: consistent multipliers & no duplicate countries unless precedence_rule exists
     tiers_data = loaded.get("tiers.json", {})

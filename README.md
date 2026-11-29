@@ -196,7 +196,7 @@ flowchart TD
 ### RECRUITED: The Inbound Recruiter Blueprint
 *How to Make Recruiters Chase You*
 
-- **Pre-Release Price (valid until Dec 31, 2026)**: `$20.00 USD` (`$40.00 USD` after release)
+- **Pre-Release Price (valid until <!--ssot:fmt.book_valid_until(recruited:short)-->Dec 31, 2026<!--/ssot-->)**: `<!--ssot:fmt.book_price(recruited:preorder)-->$10.00<!--/ssot--> USD` (`<!--ssot:fmt.book_price(recruited:release)-->$20.00<!--/ssot--> USD` after release)
 - **Patreon Perk**: Included at zero extra cost with an active [Patreon](https://patreon.com/thomascherickal) membership.
 - **Focus**: A practical 100-page engineering and career playbook showing developers and technical leaders how to combine AI agent orchestration, Google Antigravity, Google AI Studio, Claude automation, open-source GitHub proof-of-work, and technical publishing so top-tier recruiters pursue them inbound.
 

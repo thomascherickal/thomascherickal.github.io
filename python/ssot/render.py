@@ -29,12 +29,37 @@ TARGET_DIRS = [
     "pricing",
     "claude-training",
     "gemini-training",
+    "article-footers",
 ]
 
 MARKER_RE = re.compile(r"(<!--ssot:(.+?)-->)(.*?)(<!--/ssot-->)", re.DOTALL)
 JSONLD_SCRIPT_RE = re.compile(
     r'(<script type="application/ld\+json">)\s*(\{[\s\S]*?"@type"\s*:\s*"FAQPage"[\s\S]*?\})\s*(</script>)'
 )
+
+
+BOOK_OFFER_RE = re.compile(
+    r'("name":\s*"RECRUITED"[\s\S]*?"offers":\s*\{[\s\S]*?"price":\s*")[^"]*(")'
+    r'([\s\S]*?"priceValidUntil":\s*")[^"]*(")'
+)
+
+
+def sync_book_jsonld(text: str, data: SSOTData) -> str:
+    """Keep the RECRUITED Book Offer price and priceValidUntil in JSON-LD in sync with data/pricing.json.
+
+    JSON-LD cannot carry HTML comment markers, so this deterministic sync rule rewrites only the
+    two Offer values (price, priceValidUntil) inside the Book block named RECRUITED.
+    """
+    if not re.search(r'"name":\s*"RECRUITED"', text):
+        return text
+    book = data.raw["pricing"]["books"]["recruited"]
+    price = f"{float(book['preorder_price_usd']):.2f}"
+    until = book["preorder_valid_until"]
+    return BOOK_OFFER_RE.sub(
+        lambda m: f"{m.group(1)}{price}{m.group(2)}{m.group(3)}{until}{m.group(4)}",
+        text,
+        count=1,
+    )
 
 
 def _clean_node_text(node) -> str:
@@ -97,7 +122,7 @@ def discover_targets(repo_root=REPO_ROOT):
         for fn in sorted(os.listdir(full)):
             if fn.endswith(".html"):
                 targets.append(os.path.join(full, fn))
-    for root_doc in ("llms.txt", "README.md"):
+    for root_doc in ("llms.txt", "README.md", "home.md"):
         doc_path = os.path.join(repo_root, root_doc)
         if os.path.exists(doc_path):
             targets.append(doc_path)
@@ -121,7 +146,7 @@ def render_file(path: str, data: SSOTData, jinja_env, check_only: bool = False) 
     with open(path, encoding="utf-8") as f:
         raw = f.read()
 
-    if "<!--ssot:" not in raw and '"FAQPage"' not in raw:
+    if "<!--ssot:" not in raw and '"FAQPage"' not in raw and '"RECRUITED"' not in raw:
         return False
 
     def _replace(match):
@@ -135,6 +160,7 @@ def render_file(path: str, data: SSOTData, jinja_env, check_only: bool = False) 
 
     updated = MARKER_RE.sub(_replace, raw) if "<!--ssot:" in raw else raw
     updated = sync_faq_jsonld(updated)
+    updated = sync_book_jsonld(updated, data)
     if updated == raw:
         return False
 

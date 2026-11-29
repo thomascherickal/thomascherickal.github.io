@@ -6,7 +6,8 @@
     "general_payment_rules",
     "ip_rules",
     "offerings",
-    "capacity"
+    "capacity",
+    "books"
   ],
   "properties": {
     "currency": {
@@ -85,6 +86,44 @@
               "support_phase_days_basis",
               "duration_meaning"
             ]
+          }
+        }
+      }
+    },
+    "books": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "title",
+          "subtitle",
+          "preorder_price_usd",
+          "release_price_usd",
+          "preorder_valid_until",
+          "patreon_perk"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "preorder_price_usd": {
+            "type": "number",
+            "minimum": 0
+          },
+          "release_price_usd": {
+            "type": "number",
+            "minimum": 0
+          },
+          "preorder_valid_until": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "patreon_perk": {
+            "type": "string"
           }
         }
       }

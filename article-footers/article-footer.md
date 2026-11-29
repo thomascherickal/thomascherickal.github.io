@@ -76,6 +76,10 @@ Here is a complete inventory of my digital footprints and developer profiles.
 | HackerEarth Profile | [hackerearth.com/@thomascherickal](https://hackerearth.com/@thomascherickal) |
 | Kaggle Profile | [kaggle.com/thomascherickal](https://www.kaggle.com/thomascherickal) |
 | CodersRank Profile | [profile.codersrank.io/user/thomascherickal](https://profile.codersrank.io/user/thomascherickal/) |
+| W3Schools Profile | [w3profile.com/thomascherickal](https://www.w3profile.com/thomascherickal) |
+| GeeksforGeeks Profile | [geeksforgeeks.org/profile/thomascherickal](https://www.geeksforgeeks.org/profile/thomascherickal) |
+| freeCodeCamp Profile | [freecodecamp.org/thomascherickal](https://www.freecodecamp.org/thomascherickal) |
+| TakeUForward Profile | [takeuforward.org/profile/thomascherickal](https://takeuforward.org/profile/thomascherickal) |
 | Linktree Directory | [linktr.ee/thomascherickal](https://linktr.ee/thomascherickal) |
 | Telegram Channel | [t.me/thomascherickal](https://t.me/thomascherickal) |
 | WhatsApp Inquiries | [wa.me/919884452724](https://wa.me/919884452724) |

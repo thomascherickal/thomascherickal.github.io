@@ -8,7 +8,7 @@
 
 ## Featured Book: RECRUITED
 ### RECRUITED - The Inbound Recruiter Blueprint: How to Make Recruiters Chase You
-*(Pre-Order Status - $20.00 USD pre-release until December 31, 2026 ($40.00 USD after release) · Free with an active Patreon subscription)*
+*(Pre-Order Status - $10.00 USD pre-release until December 31, 2026 ($20.00 USD after release) · Free with an active Patreon subscription)*
 
 ![RECRUITED Book Cover](assets/RECRUITED-Book-Cover.jpeg)
 

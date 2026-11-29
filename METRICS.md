@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-11-28 05:16:12 UTC` | Branch: `main` | Head Commit: `b37e7c1`
+> **Automated Status Report** | Generated on `2026-11-29 09:14:29 UTC` | Branch: `main` | Head Commit: `0496622`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -10,15 +10,15 @@
 
 | Metric | Count | Details |
 | :--- | :--- | :--- |
-| **Total Tracked Files** | **536** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **157,513** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **141,165** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **5,156** | In-code and architectural documentation |
-| **Blank / Spacing Lines** | **11,192** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **18.69 MB (19,602,863 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **402,672 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **597** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-11-28** | Subject: "fix(header-footer): add loading/decoding attributes to logo and add blog link under Writing" |
+| **Total Tracked Files** | **537** | Fully tracked Git artifacts |
+| **Total Lines of Source Code & Content** | **163,843** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **147,202** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **5,264** | In-code and architectural documentation |
+| **Blank / Spacing Lines** | **11,377** | Code formatting and structural layout |
+| **Total Repository Size (Tracked Assets)** | **19.11 MB (20,033,414 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **409,681 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **598** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-11-28** | Subject: "Data errors and FAQs fixed" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,13 +27,13 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 90 | 94,607 | 7.77 MB (8,149,421 bytes) | Production static web pages, services, frameworks & guides |
-| **CSS Stylesheets** | 16 | 12,250 | 286.36 KB (293,233 bytes) | Design tokens, animations, responsive layout & themes |
+| **HTML Documents** | 91 | 100,449 | 8.22 MB (8,623,662 bytes) | Production static web pages, services, frameworks & guides |
+| **CSS Stylesheets** | 16 | 12,240 | 286.18 KB (293,050 bytes) | Design tokens, animations, responsive layout & themes |
 | **JavaScript Scripts** | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | Client-side interactivity, search, filter & components |
-| **Python Tooling** | 40 | 11,177 | 507.08 KB (519,251 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 153 | 15,777 | 1.10 MB (1,148,337 bytes) | Project documentation, sync mirrors, guidelines & rules |
-| **JSON Schemas & Data** | 106 | 12,056 | 545.74 KB (558,841 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
-| **Vector SVG Icons & Graphics** | 44 | 67 | 188.24 KB (192,754 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
+| **Python Tooling** | 40 | 11,283 | 511.29 KB (523,566 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
+| **Markdown Documentation** | 154 | 16,117 | 1.11 MB (1,162,052 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **JSON Schemas & Data** | 106 | 12,115 | 547.30 KB (560,437 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
+| **Vector SVG Icons & Graphics** | 43 | 60 | 126.58 KB (129,621 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 37 | 0 | 4.06 MB (4,259,892 bytes) | Optimized feature hero graphics, social cards & assets |
 | **Config & Metadata** | 17 | 0 | 583.07 KB (597,059 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
 
@@ -43,13 +43,13 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 90 | 94,607 | 7.77 MB (8,149,421 bytes) | 16.8% |
-| `.md` | 153 | 15,777 | 1.10 MB (1,148,337 bytes) | 28.5% |
-| `.css` | 16 | 12,250 | 286.36 KB (293,233 bytes) | 3.0% |
-| `.json` | 106 | 12,056 | 545.74 KB (558,841 bytes) | 19.8% |
-| `.js` | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | 6.2% |
-| `.py` | 40 | 11,177 | 507.08 KB (519,251 bytes) | 7.5% |
-| `.svg` | 44 | 67 | 188.24 KB (192,754 bytes) | 8.2% |
+| `.html` | 91 | 100,449 | 8.22 MB (8,623,662 bytes) | 16.9% |
+| `.md` | 154 | 16,117 | 1.11 MB (1,162,052 bytes) | 28.7% |
+| `.css` | 16 | 12,240 | 286.18 KB (293,050 bytes) | 3.0% |
+| `.json` | 106 | 12,115 | 547.30 KB (560,437 bytes) | 19.7% |
+| `.js` | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | 6.1% |
+| `.py` | 40 | 11,283 | 511.29 KB (523,566 bytes) | 7.4% |
+| `.svg` | 43 | 60 | 126.58 KB (129,621 bytes) | 8.0% |
 | `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 3.4% |
 | `.png` | 12 | 0 | 1.28 MB (1,339,427 bytes) | 2.2% |
 | `.jpg` | 5 | 0 | 988.42 KB (1,012,141 bytes) | 0.9% |
@@ -69,24 +69,24 @@
 
 | Metric | Measurement | Architecture Details |
 | :--- | :--- | :--- |
-| **CSS Media Queries (`@media`)** | **83** | Ultra-responsive breakpoints for mobile, tablet, desktop |
-| **CSS Rule Blocks** | **1,658** | Modular selector rules across all stylesheets |
+| **CSS Media Queries (`@media`)** | **81** | Ultra-responsive breakpoints for mobile, tablet, desktop |
+| **CSS Rule Blocks** | **1,654** | Modular selector rules across all stylesheets |
 | **CSS Design Tokens (`--var`)** | **90** | Standardized color palettes, typography, spacing & radii |
 | **FAQ Question Cards** | **198** | Rich searchable & filterable accordion cards |
-| **Primary Headings (`<h1>`)** | **85** | Strict single-H1 semantic hierarchy per page |
-| **Secondary Section Headings (`<h2>`)** | **856** | Structural topic subdivisions |
-| **Card & Item Headings (`<h3>`)** | **407** | Individual service, question, and feature cards |
+| **Primary Headings (`<h1>`)** | **86** | Strict single-H1 semantic hierarchy per page |
+| **Secondary Section Headings (`<h2>`)** | **861** | Structural topic subdivisions |
+| **Card & Item Headings (`<h3>`)** | **433** | Individual service, question, and feature cards |
 | **Call-to-Action (CTA) Modules** | **100** | Standardized CTAs with Free LinkedIn Consultation rule |
-| **Canonical Links Configured** | **84** | 100% SEO canonical URL coverage across public pages |
-| **Open Graph Meta Tags** | **600** | Social preview cards across Twitter/LinkedIn/Facebook |
-| **Structured Data Blocks (JSON-LD)** | **85** | Schema.org FAQPage, Service, Person, Organization schemas |
+| **Canonical Links Configured** | **85** | 100% SEO canonical URL coverage across public pages |
+| **Open Graph Meta Tags** | **608** | Social preview cards across Twitter/LinkedIn/Facebook |
+| **Structured Data Blocks (JSON-LD)** | **86** | Schema.org FAQPage, Service, Person, Organization schemas |
 
 ---
 
 ## 5. Web Page Taxonomy & Sitemap Distribution
 
-- **Total Public HTML Pages**: **90**
-- **Core Landing & Portal Pages**: **22** (`404.html`, `all-business-services.html`, `all-personal-services.html`, `article-footers/article-footer_dark.html`, `articles.html`, `contact.html`, `expertise.html`, `faqs.html`, `footer.html`, `google43d90cf6a204dc6d.html`, `guarantees.html`, `header.html`, `index.html`, `mermaid.html`, `parity-pricing.html`, `pricing.html`, `pricing/pricing-tier-2-brazil-malaysia-75.html`, `pricing/pricing-tier-3-india-egypt-50.html`, `pricing/pricing-tier-4-tech-startups-50.html`, `pricing/pricing-tier-5-colleges-non-profits-25.html`, `pricing/pricing-tier-6-crisis-affected-10.html`, `writing.html`)
+- **Total Public HTML Pages**: **91**
+- **Core Landing & Portal Pages**: **23** (`404.html`, `all-business-services.html`, `all-personal-services.html`, `article-footers/article-footer_dark.html`, `articles.html`, `contact.html`, `expertise.html`, `faqs.html`, `footer.html`, `google43d90cf6a204dc6d.html`, `guarantees.html`, `header.html`, `index.html`, `mermaid.html`, `parity-pricing.html`, `pricing.html`, `pricing/pricing-tier-1-usa-uk-eu-100.html`, `pricing/pricing-tier-2-brazil-malaysia-75.html`, `pricing/pricing-tier-3-india-egypt-50.html`, `pricing/pricing-tier-4-tech-startups-50.html`, `pricing/pricing-tier-5-colleges-non-profits-25.html`, `pricing/pricing-tier-6-crisis-affected-10.html`, `writing.html`)
 - **Business AI Training Services (`business-services/`)**: **16** (Full enterprise curriculum, lead gen, agent orchestration, and architecture deep-dives)
 - **Personal AI Training Services (`personal-services/`)**: **16** (1-on-1 private acceleration, career transformation, continuous learning, and agentic workflows)
 - **Claude Guides & Frameworks (`claude/`)**: **18** (Claude Code, Cowork, Skills, MCP, Orchestration, Plugins, Science, Local LLMs, Features)
@@ -111,7 +111,7 @@
 | [`python/generate_favicons.py`](python/generate_favicons.py) | Dynamic multi-size favicon generator | Icon Resizer, Asset Pipeline |
 | [`python/generate_og_card.py`](python/generate_og_card.py) | OpenGraph social preview image generator | Pillow Compositor, Brand Styler |
 | [`python/hooks/post_edit_hook.py`](python/hooks/post_edit_hook.py) | IDE lifecycle hook triggering component updates on file modification | Hook Trigger, Event Dispatcher |
-| **Python Function Definitions** | **338 functions** across tooling scripts | Modular execution units |
+| **Python Function Definitions** | **347 functions** across tooling scripts | Modular execution units |
 | **Python Class Definitions** | **11 classes** | Structured state containers |
 
 ---
@@ -134,8 +134,8 @@
 
 - **Framework**: `BeautifulSoup4 + lxml (unittest)`
 - **Pages Scanned**: **85 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `6.84s`, Status: **PASSED**)
-- **Last Verified**: `2026-11-28 05:11:19 UTC`
+- **Summary**: **105 / 105 PASSED** (`0` failures, `8.07s`, Status: **PASSED**)
+- **Last Verified**: `2026-11-29 09:00:17 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |

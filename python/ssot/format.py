@@ -4,6 +4,8 @@ format.py - Deterministic phrase formatters for SSOT markers.
 Every sentence or phrase containing a protected fact lives here.
 """
 
+import datetime
+
 from python.ssot.load import SSOTData
 
 
@@ -107,6 +109,54 @@ def tier_precedence_phrase(data: SSOTData) -> str:
     return data.raw["tiers"]["precedence_rule"]
 
 
+def _book_price_value(data: SSOTData, spec: str) -> float:
+    """Resolve 'book_id:preorder' or 'book_id:release' to a numeric USD price."""
+    book_id, kind = [p.strip() for p in spec.split(":", 1)]
+    book = data.raw["pricing"]["books"][book_id]
+    key = {"preorder": "preorder_price_usd", "release": "release_price_usd"}[kind]
+    return float(book[key])
+
+
+def book_price(data: SSOTData, spec: str) -> str:
+    """Return '$10.00' style price for 'book_id:preorder' or 'book_id:release'."""
+    return f"${_book_price_value(data, spec):,.2f}"
+
+
+def book_price_short(data: SSOTData, spec: str) -> str:
+    """Return '$20' style price (no cents when whole) for 'book_id:preorder|release'."""
+    return money(_book_price_value(data, spec))
+
+
+def book_price_plain(data: SSOTData, spec: str) -> str:
+    """Return '10.00' machine price (JSON-LD style) for 'book_id:preorder|release'."""
+    return f"{_book_price_value(data, spec):.2f}"
+
+
+def book_discount_pct(data: SSOTData, book_id: str) -> str:
+    """Return the pre-order discount versus the release price, e.g. '50%'."""
+    pre = _book_price_value(data, f"{book_id}:preorder")
+    rel = _book_price_value(data, f"{book_id}:release")
+    return f"{round((rel - pre) / rel * 100)}%"
+
+
+def book_valid_until(data: SSOTData, spec: str) -> str:
+    """Return the pre-order deadline for 'book_id:short' ('Dec 31, 2026') or 'book_id:long' ('December 31, 2026')."""
+    book_id, style = [p.strip() for p in spec.split(":", 1)]
+    d = datetime.date.fromisoformat(data.raw["pricing"]["books"][book_id]["preorder_valid_until"])
+    month = d.strftime("%B") if style == "long" else d.strftime("%b")
+    return f"{month} {d.day}, {d.year}"
+
+
+def book_preorder_status(data: SSOTData, book_id: str) -> str:
+    """Return the full pre-order status sentence used in Markdown mirrors."""
+    perk = data.raw["pricing"]["books"][book_id]["patreon_perk"]
+    return (
+        f"Pre-Order Status - {book_price(data, f'{book_id}:preorder')} USD pre-release until "
+        f"{book_valid_until(data, f'{book_id}:long')} ({book_price(data, f'{book_id}:release')} USD after release)"
+        f" \u00b7 {perk}"
+    )
+
+
 def quarterly_cap_phrase(data: SSOTData) -> str:
     """Return canonical quarterly flagship cohort cap."""
     cap = data.raw["pricing"]["capacity"]["flagship_cohorts_per_quarter"]
@@ -126,6 +176,12 @@ FORMATTERS = {
     "reply_sla_phrase": lambda data: reply_sla_phrase(data),
     "tier_precedence_phrase": lambda data: tier_precedence_phrase(data),
     "quarterly_cap_phrase": lambda data: quarterly_cap_phrase(data),
+    "book_price": book_price,
+    "book_price_short": book_price_short,
+    "book_price_plain": book_price_plain,
+    "book_discount_pct": book_discount_pct,
+    "book_valid_until": book_valid_until,
+    "book_preorder_status": book_preorder_status,
 }
 
 

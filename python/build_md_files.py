@@ -6,6 +6,7 @@ in thomascherickal.github.io and write them to md-html-sync/.
 
 import os
 import re
+import sys
 import glob
 from bs4 import BeautifulSoup, NavigableString, Tag
 
@@ -13,6 +14,17 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_DIR = os.path.dirname(SCRIPT_DIR)
 SYNC_DIR = os.path.join(REPO_DIR, "md-html-sync")
 os.makedirs(SYNC_DIR, exist_ok=True)
+
+
+def recruited_status_phrase() -> str:
+    """Return the RECRUITED pre-order status sentence rendered from data/pricing.json (SSOT)."""
+    if REPO_DIR not in sys.path:
+        sys.path.insert(0, REPO_DIR)
+    from python.ssot.load import SSOTData
+    from python.ssot.format import call_formatter
+
+    return call_formatter(SSOTData(), "book_preorder_status(recruited)")
+
 
 def clean_text(text: str) -> str:
     if not text:
@@ -142,7 +154,7 @@ def convert_writing(html_file: str = None) -> str:
         "",
         "## Featured Book: RECRUITED",
         "### RECRUITED - The Inbound Recruiter Blueprint: How to Make Recruiters Chase You",
-        "*(Pre-Order Status - $20.00 USD pre-release until December 31, 2026 ($40.00 USD after release) · Free with an active Patreon subscription)*",
+        f"*({recruited_status_phrase()})*",
         "",
         "![RECRUITED Book Cover](assets/RECRUITED-Book-Cover.jpeg)",
         "",
