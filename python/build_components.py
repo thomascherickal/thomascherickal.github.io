@@ -55,7 +55,8 @@ def build():
         glob.glob(os.path.join(REPO_DIR, "personal-services", "*.html")) +
         glob.glob(os.path.join(REPO_DIR, "gemini-training", "*.html")) +
         glob.glob(os.path.join(REPO_DIR, "claude-training", "*.html")) +
-        glob.glob(os.path.join(REPO_DIR, "pricing", "*.html"))
+        glob.glob(os.path.join(REPO_DIR, "pricing", "*.html")) +
+        glob.glob(os.path.join(REPO_DIR, "portfolio", "*.html"))
     )
     excluded = {
         os.path.abspath(HEADER_SRC),
@@ -83,6 +84,7 @@ def build():
             subdir_nav = subdir_nav.replace('href="personal-services/', 'href="../personal-services/')
             subdir_nav = subdir_nav.replace('href="gemini-training/', 'href="../gemini-training/')
             subdir_nav = subdir_nav.replace('href="claude-training/', 'href="../claude-training/')
+            subdir_nav = subdir_nav.replace('href="portfolio/', 'href="../portfolio/')
 
             subdir_footer = footer_html
             subdir_footer = re.sub(r'src="(?!https?://|\.\./|data:)([^"]+)"', r'src="../\1"', subdir_footer)

@@ -149,7 +149,8 @@
     <div class="nav-right-container">
       <a href="https://hits.sh/thedigitalfuturist.com/" class="nav-hits-badge" target="_blank" rel="noopener noreferrer"
         aria-label="Live Website Hits Counter">
-        <img src="https://hits.sh/thedigitalfuturist.com.svg?style=flat-square&amp;label=HITS&amp;extraCount=570&amp;color=0e7490&amp;labelColor=1e293b"
+        <img
+          src="https://hits.sh/thedigitalfuturist.com.svg?style=flat-square&amp;label=HITS&amp;extraCount=570&amp;color=0e7490&amp;labelColor=1e293b"
           alt="Website Hits Counter" width="76" height="20" loading="eager" decoding="async">
       </a>
       <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Navigation Menu">
@@ -159,8 +160,43 @@
     <ul class="nav-links">
       <li><a href="../index.html" data-nav="index.html">Home</a></li>
       <li><a href="../expertise.html" data-nav="expertise.html">Expertise</a></li>
-      <li><a href="https://portfolio.thedigitalfuturist.com"
-          data-nav="https://portfolio.thedigitalfuturist.com">Portfolio</a></li>
+      <li class="nav-dropdown nav-dropdown-portfolio">
+        <a class="nav-dropdown-toggle">
+          <b>Portfolio</b> <span class="dropdown-caret">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="https://portfolio.thedigitalfuturist.com" target="_blank" rel="noopener noreferrer"
+              class="dropdown-header-link">All Portfolio Projects ↗</a></li>
+          <li class="dropdown-divider"></li>
+          <li><a href="../portfolio/ferrum-cpu.html">Ferrum SLM Studio (CPU)</a></li>
+          <li><a href="../portfolio/ferrum-gpu.html">Ferrum SLM Studio (GPU)</a></li>
+          <li><a href="../portfolio/valkyrie-studio.html">Valkyrie Agent Studio</a></li>
+          <li><a href="../portfolio/enterprise-ai-gateway.html">Enterprise AI Gateway</a></li>
+          <li><a href="../portfolio/enterprise-data-guard.html">Enterprise Data Guard</a></li>
+          <li><a href="../portfolio/ai-roi-simulator.html">AI ROI Simulator</a></li>
+          <li><a href="../portfolio/the-intelligence-repository.html">The Intelligence Repository</a></li>
+          <li class="dropdown-divider"></li>
+          <li class="nav-subdropdown">
+            <a href="https://portfolio.thedigitalfuturist.com/#apps" target="_blank" rel="noopener noreferrer"
+              class="nav-subdropdown-toggle dropdown-header-link">PWAs (Live Web Apps) <span
+                class="subdropdown-caret">▸</span></a>
+            <ul class="subdropdown-menu">
+              <li><a href="https://thomascherickal.github.io/Budget-Tracker/" target="_blank"
+                  rel="noopener noreferrer">Budget Tracker ↗</a></li>
+              <li><a href="https://thomascherickal.github.io/LinkedIn-Profile-Score-App/" target="_blank"
+                  rel="noopener noreferrer">LinkedIn Profile Score ↗</a></li>
+              <li><a href="https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/" target="_blank"
+                  rel="noopener noreferrer">Top 10 AI Tools Finder ↗</a></li>
+              <li><a href="https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/" target="_blank"
+                  rel="noopener noreferrer">Tech Jobs Roadmap ↗</a></li>
+              <li><a href="https://thomascherickal.github.io/inbound-signal-scorer/" target="_blank"
+                  rel="noopener noreferrer">Inbound Signal Scorer ↗</a></li>
+              <li><a href="https://thomascherickal.github.io/ats-resume-builder-pro/" target="_blank"
+                  rel="noopener noreferrer">ATS Resume Builder Pro ↗</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
       <li class="nav-dropdown">
         <a class="nav-dropdown-toggle">
           <b>Business</b> <span class="dropdown-caret">▾</span>
@@ -611,6 +647,47 @@ document.querySelectorAll('.copy-btn').forEach(function(btn) {
             <path
               d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.3zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z" />
           </svg></span>DEV.to</a>
+      <a href="https://differ.blog/@thomascherickal" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal Differ Blog"><span class="social-icon"><svg class="social-svg" width="18"
+            height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="3.5" fill="#FFFFFF" />
+            <rect x="3.5" y="3.8" width="16.2" height="16.2" fill="#000000" />
+            <rect x="2.7" y="2.9" width="16.2" height="16.2" fill="#FFFFFF" stroke="#000000" stroke-width="0.9" />
+            <text x="10.6" y="12.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900"
+              font-size="4.75" letter-spacing="-0.2" fill="#000000">Differ</text>
+            <path d="M18.3 10.3 C18.2 7.7 19.6 6.0 21.8 5.9 H24.0 V11.7 C22.5 12.3 20.5 12.2 19.3 11.4 Z"
+              fill="#FACC15" />
+            <path d="M20.0 11.5 C20.8 12.5 22.4 12.6 23.6 11.9 L24.0 10.6 H20.2 Z" fill="#D97706" />
+            <path d="M23.3 3.8 L24.0 4.4 L19.1 12.0 L17.6 13.6 L18.2 11.4 Z" fill="#111111" />
+            <ellipse cx="21.3" cy="9.3" rx="2.05" ry="0.92" transform="rotate(-16 21.3 9.3)" fill="#FDE047" />
+          </svg></span>Differ</a>
+      <a href="https://thesingularitypoint.blogspot.com/" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal Blogger"><span class="social-icon"><svg class="social-svg" width="18" height="18"
+            viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="5" fill="#F06A2B" />
+            <path fill="#FFFFFF"
+              d="M12.1 4.2H9.2C6.5 4.2 4.3 6.4 4.3 9.1v5.8c0 2.7 2.2 4.9 4.9 4.9h5.6c2.7 0 4.9-2.2 4.9-4.9v-3.6c0-.65-.5-1.15-1.15-1.15h-.75c-.6 0-1.05-.45-1.05-1.05 0-2.75-2.15-4.9-4.65-4.9z" />
+            <rect x="8.2" y="8.15" width="4.8" height="2.0" rx="1.0" fill="#F06A2B" />
+            <rect x="8.2" y="13.65" width="7.5" height="2.0" rx="1.0" fill="#F06A2B" />
+          </svg></span>Blogger</a>
+      <a href="https://gitlab.com/thomascherickal" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal GitLab Profile"><span class="social-icon"><svg class="social-svg" width="18"
+            height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#E24329" d="M12 22.8 L16.42 9.2 H7.58 Z" />
+            <path fill="#E24329" d="M1.42 9.2 L4.42 1.25 C4.62 0.72 5.22 0.72 5.42 1.25 L7.58 9.2 Z" />
+            <path fill="#E24329" d="M22.58 9.2 L19.58 1.25 C19.38 0.72 18.78 0.72 18.58 1.25 L16.42 9.2 Z" />
+            <path fill="#FC6D26" d="M1.42 9.2 H7.58 L12 22.8 Z" />
+            <path fill="#FC6D26" d="M22.58 9.2 H16.42 L12 22.8 Z" />
+            <path fill="#FCA326" d="M1.42 9.2 L0.38 12.42 C0.10 13.28 0.40 14.22 1.14 14.76 L12 22.8 Z" />
+            <path fill="#FCA326" d="M22.58 9.2 L23.62 12.42 C23.90 13.28 23.60 14.22 22.86 14.76 L12 22.8 Z" />
+          </svg></span>GitLab</a>
+      <a href="https://dev.azure.com/thomascherickal/" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal Azure DevOps Profile"><span class="social-icon"><svg class="social-svg" width="18"
+            height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="4" fill="#0078D4" />
+            <path fill="#FFFFFF" d="M10.3 2.8 L15.2 6.7 L6.8 8.9 V15.8 L4.6 14.6 V8.9 L6.1 6.8 L10.3 5.7 Z" />
+            <path fill="#FFFFFF" d="M18.5 6.1 V17.6 L15.2 19.6 L9.4 18.5 V20.7 L6.8 15.8 L15.2 16.9 V6.7 Z" />
+          </svg></span>Azure DevOps</a>
       <a href="https://exercism.org/profiles/thomascherickal" target="_blank" rel="noopener" class="social-link"
         aria-label="Thomas Cherickal Exercism Profile"><span class="social-icon"><svg class="social-svg" width="18"
             height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -721,9 +798,29 @@ document.querySelectorAll('.copy-btn').forEach(function(btn) {
             <circle cx="12" cy="12" r="12" fill="#141414" />
             <path fill="#FFFFFF"
               d="M17.0 6.4 H10.2 C7.8 6.4 6.4 7.7 5.8 10.0 L3.8 18.2 H6.8 L7.9 13.6 H15.2 L16.0 10.8 H8.6 L9.0 9.4 C9.2 8.7 9.7 8.4 10.5 8.4 H16.5 L17.0 6.4 Z" />
-            <path fill="#EE6C35"
-              d="M17.0 6.4 H19.2 L21.4 10.0 L17.2 13.6 H15.2 L19.1 10.0 L17.0 6.4 Z" />
+            <path fill="#EE6C35" d="M17.0 6.4 H19.2 L21.4 10.0 L17.2 13.6 H15.2 L19.1 10.0 L17.0 6.4 Z" />
           </svg></span>TakeUForward</a>
+      <a href="https://thomascherickal.carrd.co/" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal Carrd Profile"><span class="social-icon"><svg class="social-svg" width="18"
+            height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="12" fill="#5D69B0" />
+            <path d="M10.5 15.56 L6.3 13.6 V5.6 L13.73 9.07" fill="none" stroke="#FFFFFF" stroke-width="0.95"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M7.9 8.2 L11.5 9.9 M7.9 10.2 L10.0 11.2 M7.9 12.2 L10.0 13.2" fill="none" stroke="#FFFFFF"
+              stroke-width="0.9" stroke-linecap="round" />
+            <path d="M10.5 10.6 L17.7 7.2 V15.7 L10.5 19.1 Z" fill="none" stroke="#FFFFFF" stroke-width="0.95"
+              stroke-linejoin="round" />
+            <path d="M12.2 12.1 L15.9 10.35 M12.2 14.1 L15.9 12.35 M12.2 16.1 L15.9 14.35" fill="none" stroke="#FFFFFF"
+              stroke-width="0.9" stroke-linecap="round" />
+          </svg></span>Carrd</a>
+      <a href="https://about.me/thomascherickal/" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal About.me Profile"><span class="social-icon"><svg class="social-svg" width="18"
+            height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="3" fill="#FFFFFF" />
+            <circle cx="12" cy="7.3" r="3.6" fill="none" stroke="#181818" stroke-width="0.95" />
+            <path d="M4.4 20.0 V18.5 C4.4 15.3 7.3 13.6 12 13.6 C16.7 13.6 19.6 15.3 19.6 18.5 V20.0 Z" fill="none"
+              stroke="#181818" stroke-width="0.95" stroke-linejoin="round" />
+          </svg></span>About.me</a>
       <a href="https://thomascherickal.quora.com" target="_blank" rel="noopener" class="social-link"
         aria-label="Thomas Cherickal Quora Profile"><span class="social-icon"><svg class="social-svg" width="18"
             height="18" viewBox="0 0 24 24" fill="#B92B27" aria-hidden="true">
@@ -736,6 +833,24 @@ document.querySelectorAll('.copy-btn').forEach(function(btn) {
             <path
               d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z" />
           </svg></span>Reddit</a>
+      <a href="https://x.com/thomazcherickal/" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal X Profile"><span class="social-icon"><svg class="social-svg" width="18" height="18"
+            viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="4" fill="#000000" />
+            <g transform="translate(1.44, 1.44) scale(0.88)">
+              <path fill="#FFFFFF"
+                d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" />
+            </g>
+          </svg></span>X</a>
+      <a href="https://bsky.app/profile/thomascherickal.bsky.social" target="_blank" rel="noopener" class="social-link"
+        aria-label="Thomas Cherickal Bluesky Profile"><span class="social-icon"><svg class="social-svg" width="18"
+            height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="4" fill="#1185FE" />
+            <g transform="translate(4.32, 4.9) scale(0.64)">
+              <path fill="#FFFFFF"
+                d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026" />
+            </g>
+          </svg></span>Bluesky</a>
       <a href="https://mastodon.social/@thomascherickalonline" target="_blank" rel="noopener" class="social-link"
         aria-label="Thomas Cherickal Mastodon Profile"><span class="social-icon"><svg class="social-svg" width="18"
             height="18" viewBox="0 0 24 24" fill="#6364FF" aria-hidden="true">
@@ -769,9 +884,11 @@ document.querySelectorAll('.copy-btn').forEach(function(btn) {
             <rect width="24" height="24" rx="3.6" fill="#FFFFFF" />
             <rect x="10.77" y="3" width="2.46" height="18" rx="0.35" fill="#000000" />
             <rect x="6.87" y="7.77" width="10.26" height="2.46" rx="0.35" fill="#000000" />
-            <path d="M4.8 3C3.4 3 2.95 3.9 2.95 5.4V8.8C2.95 10.6 2.15 11.75 0.72 12C2.15 12.25 2.95 13.4 2.95 15.2V18.6C2.95 20.1 3.4 21 4.8 21"
+            <path
+              d="M4.8 3C3.4 3 2.95 3.9 2.95 5.4V8.8C2.95 10.6 2.15 11.75 0.72 12C2.15 12.25 2.95 13.4 2.95 15.2V18.6C2.95 20.1 3.4 21 4.8 21"
               fill="none" stroke="#000000" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M19.2 3C20.6 3 21.05 3.9 21.05 5.4V8.8C21.05 10.6 21.85 11.75 23.28 12C21.85 12.25 21.05 13.4 21.05 15.2V18.6C21.05 20.1 20.6 21 19.2 21"
+            <path
+              d="M19.2 3C20.6 3 21.05 3.9 21.05 5.4V8.8C21.05 10.6 21.85 11.75 23.28 12C21.85 12.25 21.05 13.4 21.05 15.2V18.6C21.05 20.1 20.6 21 19.2 21"
               fill="none" stroke="#000000" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
           </svg></span>Portfolio</a>
     </div>

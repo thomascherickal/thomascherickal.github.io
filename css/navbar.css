@@ -310,6 +310,61 @@ nav:not(.provider-nav-grid) {
   margin: 0.35rem 0;
 }
 
+/* Nested Sub-dropdown (e.g. Portfolio -> PWAs) */
+.nav-dropdown-portfolio .dropdown-menu {
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+.nav-subdropdown {
+  position: relative;
+}
+
+.nav-subdropdown-toggle {
+  justify-content: space-between !important;
+}
+
+.subdropdown-caret {
+  font-size: 0.75em;
+  opacity: 0.85;
+  margin-left: auto;
+  transition: transform 0.2s ease;
+}
+
+.subdropdown-menu {
+  position: absolute;
+  top: -0.4rem;
+  left: 100%;
+  min-width: 245px;
+  background: rgba(15, 23, 42, 0.98);
+  border: 1px solid var(--border-gold, rgba(251, 191, 36, 0.28));
+  border-radius: var(--radius-lg, 14px);
+  padding: 0.5rem 0;
+  list-style: none;
+  margin: 0;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 14px rgba(56, 189, 248, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  z-index: 220;
+}
+
+.nav-subdropdown:hover > .subdropdown-menu,
+.nav-subdropdown:focus-within > .subdropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+.nav-subdropdown:hover .subdropdown-caret {
+  color: var(--cyan, #38bdf8);
+}
+
 main {
   position: relative;
   z-index: 1;
@@ -498,6 +553,32 @@ main {
     white-space: normal !important;
     line-height: 1.35 !important;
     border-radius: 6px;
+  }
+
+  .subdropdown-menu {
+    position: static !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: none !important;
+    box-shadow: none !important;
+    background: rgba(56, 189, 248, 0.04) !important;
+    border: none !important;
+    border-left: 2px solid rgba(56, 189, 248, 0.35) !important;
+    border-radius: 0 !important;
+    margin: 0.2rem 0 0.4rem 1.25rem !important;
+    padding: 0.25rem 0 0.25rem 0.5rem !important;
+    min-width: 0 !important;
+    width: calc(100% - 1.25rem) !important;
+  }
+
+  .subdropdown-menu a {
+    font-size: 0.8rem !important;
+    min-height: 40px !important;
+  }
+
+  .subdropdown-caret {
+    display: none !important;
   }
 
   .nav-toggle:checked ~ .nav-links {

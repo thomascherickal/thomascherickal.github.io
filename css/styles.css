@@ -4736,16 +4736,16 @@ header.hero .title-tags {
 }
 
 /* Ensure all content hyperlinks default to gold (excluding buttons) */
-.content-card a:not(.btn),
-.toc-card a:not(.btn),
-article a:not(.btn),
-main section a:not(.btn) {
+.content-card a:not(.btn):not(.case-study-cta-left),
+.toc-card a:not(.btn):not(.case-study-cta-left),
+article a:not(.btn):not(.case-study-cta-left),
+main section a:not(.btn):not(.case-study-cta-left) {
   color: var(--gold, #fbbf24);
 }
 
-.content-card a:not(.btn):hover,
-.toc-card a:not(.btn):hover,
-article a:not(.btn):hover,
-main section a:not(.btn):hover {
+.content-card a:not(.btn):not(.case-study-cta-left):hover,
+.toc-card a:not(.btn):not(.case-study-cta-left):hover,
+article a:not(.btn):not(.case-study-cta-left):hover,
+main section a:not(.btn):not(.case-study-cta-left):hover {
   color: var(--gold-dim, #d97706);
 }
