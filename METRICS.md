@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-11-29 09:14:29 UTC` | Branch: `main` | Head Commit: `0496622`
+> **Automated Status Report** | Generated on `2026-11-29 09:25:39 UTC` | Branch: `main` | Head Commit: `3cc6721`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -11,14 +11,14 @@
 | Metric | Count | Details |
 | :--- | :--- | :--- |
 | **Total Tracked Files** | **537** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **163,843** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **147,202** | Executable / renderable content lines |
+| **Total Lines of Source Code & Content** | **163,751** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **147,110** | Executable / renderable content lines |
 | **Comment & Documentation Lines** | **5,264** | In-code and architectural documentation |
 | **Blank / Spacing Lines** | **11,377** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **19.11 MB (20,033,414 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **409,681 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **598** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-11-28** | Subject: "Data errors and FAQs fixed" |
+| **Total Repository Size (Tracked Assets)** | **19.15 MB (20,075,060 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **409,391 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **599** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-11-29** | Subject: "Footer links, RECRUITED pricing" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,11 +27,11 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 91 | 100,449 | 8.22 MB (8,623,662 bytes) | Production static web pages, services, frameworks & guides |
+| **HTML Documents** | 91 | 100,449 | 8.27 MB (8,669,598 bytes) | Production static web pages, services, frameworks & guides |
 | **CSS Stylesheets** | 16 | 12,240 | 286.18 KB (293,050 bytes) | Design tokens, animations, responsive layout & themes |
 | **JavaScript Scripts** | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | Client-side interactivity, search, filter & components |
 | **Python Tooling** | 40 | 11,283 | 511.29 KB (523,566 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 154 | 16,117 | 1.11 MB (1,162,052 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **Markdown Documentation** | 154 | 16,025 | 1.10 MB (1,157,762 bytes) | Project documentation, sync mirrors, guidelines & rules |
 | **JSON Schemas & Data** | 106 | 12,115 | 547.30 KB (560,437 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
 | **Vector SVG Icons & Graphics** | 43 | 60 | 126.58 KB (129,621 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 37 | 0 | 4.06 MB (4,259,892 bytes) | Optimized feature hero graphics, social cards & assets |
@@ -43,8 +43,8 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 91 | 100,449 | 8.22 MB (8,623,662 bytes) | 16.9% |
-| `.md` | 154 | 16,117 | 1.11 MB (1,162,052 bytes) | 28.7% |
+| `.html` | 91 | 100,449 | 8.27 MB (8,669,598 bytes) | 16.9% |
+| `.md` | 154 | 16,025 | 1.10 MB (1,157,762 bytes) | 28.7% |
 | `.css` | 16 | 12,240 | 286.18 KB (293,050 bytes) | 3.0% |
 | `.json` | 106 | 12,115 | 547.30 KB (560,437 bytes) | 19.7% |
 | `.js` | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | 6.1% |
@@ -132,10 +132,10 @@
 
 ## 8. HTML UI Verification Suite Summary (`tests/test_html_ui.py`)
 
-- **Framework**: `BeautifulSoup4 + lxml (unittest)`
+- **Framework**: `BeautifulSoup4 + html.parser (unittest)`
 - **Pages Scanned**: **85 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `8.07s`, Status: **PASSED**)
-- **Last Verified**: `2026-11-29 09:00:17 UTC`
+- **Summary**: **105 / 105 PASSED** (`0` failures, `6.01s`, Status: **PASSED**)
+- **Last Verified**: `2026-11-29 09:18:32 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
