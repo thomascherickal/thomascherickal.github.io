@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-11-29 21:56:09 UTC` | Branch: `main` | Head Commit: `ccd002e`
+> **Automated Status Report** | Generated on `2026-11-30 07:43:58 UTC` | Branch: `main` | Head Commit: `0be70e1`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -10,15 +10,15 @@
 
 | Metric | Count | Details |
 | :--- | :--- | :--- |
-| **Total Tracked Files** | **548** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **182,253** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **165,294** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **5,362** | In-code and architectural documentation |
+| **Total Tracked Files** | **561** | Fully tracked Git artifacts |
+| **Total Lines of Source Code & Content** | **184,627** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **167,666** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **5,364** | In-code and architectural documentation |
 | **Blank / Spacing Lines** | **11,597** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **20.66 MB (21,659,777 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **431,794 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **602** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-11-30** | Subject: "Footer links and Project Links" |
+| **Total Repository Size (Tracked Assets)** | **20.77 MB (21,776,956 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **432,191 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **603** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-11-30** | Subject: "Final Changes" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,12 +27,12 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 98 | 118,701 | 9.77 MB (10,241,313 bytes) | Production static web pages, services, frameworks & guides |
+| **HTML Documents** | 98 | 119,566 | 9.80 MB (10,280,294 bytes) | Production static web pages, services, frameworks & guides |
 | **CSS Stylesheets** | 16 | 12,403 | 289.92 KB (296,873 bytes) | Design tokens, animations, responsive layout & themes |
 | **JavaScript Scripts** | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | Client-side interactivity, search, filter & components |
 | **Python Tooling** | 40 | 11,288 | 511.69 KB (523,970 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 155 | 16,087 | 1.11 MB (1,164,079 bytes) | Project documentation, sync mirrors, guidelines & rules |
-| **JSON Schemas & Data** | 106 | 12,115 | 547.30 KB (560,437 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
+| **Markdown Documentation** | 155 | 16,101 | 1.11 MB (1,164,724 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **JSON Schemas & Data** | 119 | 13,610 | 623.04 KB (637,990 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
 | **Vector SVG Icons & Graphics** | 46 | 80 | 128.05 KB (131,128 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 37 | 0 | 4.06 MB (4,259,892 bytes) | Optimized feature hero graphics, social cards & assets |
 | **Config & Metadata** | 17 | 0 | 583.99 KB (598,010 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
@@ -43,15 +43,15 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 98 | 118,701 | 9.77 MB (10,241,313 bytes) | 17.9% |
-| `.md` | 155 | 16,087 | 1.11 MB (1,164,079 bytes) | 28.3% |
+| `.html` | 98 | 119,566 | 9.80 MB (10,280,294 bytes) | 17.5% |
+| `.md` | 155 | 16,101 | 1.11 MB (1,164,724 bytes) | 27.6% |
+| `.json` | 119 | 13,610 | 623.04 KB (637,990 bytes) | 21.2% |
 | `.css` | 16 | 12,403 | 289.92 KB (296,873 bytes) | 2.9% |
-| `.json` | 106 | 12,115 | 547.30 KB (560,437 bytes) | 19.3% |
-| `.js` | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | 6.0% |
-| `.py` | 40 | 11,288 | 511.69 KB (523,970 bytes) | 7.3% |
-| `.svg` | 46 | 80 | 128.05 KB (131,128 bytes) | 8.4% |
-| `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 3.3% |
-| `.png` | 12 | 0 | 1.28 MB (1,339,427 bytes) | 2.2% |
+| `.js` | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | 5.9% |
+| `.py` | 40 | 11,288 | 511.69 KB (523,970 bytes) | 7.1% |
+| `.svg` | 46 | 80 | 128.05 KB (131,128 bytes) | 8.2% |
+| `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 3.2% |
+| `.png` | 12 | 0 | 1.28 MB (1,339,427 bytes) | 2.1% |
 | `.jpg` | 5 | 0 | 988.42 KB (1,012,141 bytes) | 0.9% |
 | `.csv` | 1 | 0 | 443.64 KB (454,284 bytes) | 0.2% |
 | `.jpeg` | 1 | 0 | 152.39 KB (156,047 bytes) | 0.2% |
@@ -132,10 +132,10 @@
 
 ## 8. HTML UI Verification Suite Summary (`tests/test_html_ui.py`)
 
-- **Framework**: `BeautifulSoup4 + html.parser (unittest)`
+- **Framework**: `BeautifulSoup4 + lxml (unittest)`
 - **Pages Scanned**: **85 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `6.93s`, Status: **PASSED**)
-- **Last Verified**: `2026-11-29 21:50:47 UTC`
+- **Summary**: **105 / 105 PASSED** (`0` failures, `11.68s`, Status: **PASSED**)
+- **Last Verified**: `2026-11-30 07:40:24 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
