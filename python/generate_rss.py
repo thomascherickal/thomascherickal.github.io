@@ -59,7 +59,6 @@ def generate_rss():
         + sorted(glob.glob("claude-training/*.html", root_dir=REPO_DIR))
         + sorted(glob.glob("gemini-training/*.html", root_dir=REPO_DIR))
         + sorted(glob.glob("business-services/*.html", root_dir=REPO_DIR))
-        + sorted(glob.glob("personal-services/*.html", root_dir=REPO_DIR))
     )
 
     items = []

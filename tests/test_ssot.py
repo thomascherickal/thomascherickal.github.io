@@ -38,7 +38,7 @@ class TestSSOTSystem(unittest.TestCase):
         cls.data = SSOTData()
 
     def test_load_dotted_paths(self):
-        self.assertEqual(self.data.get("offerings.flagship-personal-training.cohort_capacity.max_seats"), 20)
+        self.assertEqual(self.data.get("offerings.flagship-business-training.cohort_capacity.max_seats"), 20)
         self.assertEqual(self.data.get("offerings.individual-service-business.cohort_capacity.included_seats"), 10)
         self.assertEqual(self.data.get("tiers.1.multiplier"), 1.0)
         with self.assertRaises(KeyError):
@@ -61,7 +61,7 @@ class TestSSOTSystem(unittest.TestCase):
 
     def test_format_seats_and_duration_and_installments(self):
         self.assertEqual(
-            seats_phrase(self.data, "flagship-personal-training"),
+            seats_phrase(self.data, "flagship-business-training"),
             "up to 10 participants (+$100 per extra seat, max 20)",
         )
         self.assertEqual(
@@ -119,7 +119,7 @@ class TestSSOTSystem(unittest.TestCase):
             with open(html_path, "w", encoding="utf-8") as f:
                 f.write(
                     "<p><!--ssot:fmt.tier_price_list(flagship-business-training)-->old<!--/ssot--></p>"
-                    "<p><!--ssot:offerings.flagship-personal-training.cohort_capacity.max_seats-->0<!--/ssot--></p>"
+                    "<p><!--ssot:offerings.flagship-business-training.cohort_capacity.max_seats-->0<!--/ssot--></p>"
                 )
             self.assertTrue(render_file(html_path, self.data, env, check_only=False))
             self.assertFalse(render_file(html_path, self.data, env, check_only=False))

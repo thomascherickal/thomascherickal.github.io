@@ -52,7 +52,6 @@ def build():
     html_files = sorted(
         glob.glob(os.path.join(REPO_DIR, "*.html")) +
         glob.glob(os.path.join(REPO_DIR, "business-services", "*.html")) +
-        glob.glob(os.path.join(REPO_DIR, "personal-services", "*.html")) +
         glob.glob(os.path.join(REPO_DIR, "gemini-training", "*.html")) +
         glob.glob(os.path.join(REPO_DIR, "claude-training", "*.html")) +
         glob.glob(os.path.join(REPO_DIR, "pricing", "*.html")) +
@@ -79,9 +78,8 @@ def build():
             subdir_nav = nav_html
             # Replace assets/, css/, and root html links that don't already have ../
             subdir_nav = re.sub(r'src="(?!https?://|\.\./|data:)([^"]+)"', r'src="../\1"', subdir_nav)
-            subdir_nav = re.sub(r'href="(?!(?:https?://|mailto:|#|\.\./|business-services/|personal-services/|google/|claude/))([^"]+)"', r'href="../\1"', subdir_nav)
+            subdir_nav = re.sub(r'href="(?!(?:https?://|mailto:|#|\.\./|business-services/|google/|claude/))([^"]+)"', r'href="../\1"', subdir_nav)
             subdir_nav = subdir_nav.replace('href="business-services/', 'href="../business-services/')
-            subdir_nav = subdir_nav.replace('href="personal-services/', 'href="../personal-services/')
             subdir_nav = subdir_nav.replace('href="gemini-training/', 'href="../gemini-training/')
             subdir_nav = subdir_nav.replace('href="claude-training/', 'href="../claude-training/')
             subdir_nav = subdir_nav.replace('href="portfolio/', 'href="../portfolio/')

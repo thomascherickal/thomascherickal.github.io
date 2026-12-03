@@ -18,10 +18,8 @@ Thomas Cherickal trains individuals, freshers, developers, corporate teams, engi
 
 All pricing below is rendered deterministically from `data/pricing.json` and `data/tiers.json` across 6 global Purchasing Power Parity (PPP) tiers (Tier 1: 100%, Tier 2: 75%, Tier 3: 50%, Tier 4 Startups: 50%, Tier 5 Universities & Non-Profits: 25%, Tier 6 UN LDCs & Relief: Custom). When a country appears in both Tier 3 and Tier 6, Tier 6 takes precedence.
 
-- **Business AI Training Flagship**: <!--ssot:fmt.tier_price_list(flagship-business-training)-->$1,000 / $750 / $500 / $500 / $250 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(flagship-business-training)-->2 calendar months (includes weekends as holidays)<!--/ssot--> (30 days live engineering training + 30 calendar days dedicated support included at $0 extra charge). Covers <!--ssot:fmt.seats_phrase(flagship-business-training)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot--> (extra seats scaled by PPP). Quarterly cap: <!--ssot:fmt.quarterly_cap_phrase()-->2 flagship cohorts per quarter<!--/ssot-->.
-- **Personal AI Training Flagship**: <!--ssot:fmt.tier_price_list(flagship-personal-training)-->$1,000 / $750 / $500 / $500 / $250 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(flagship-personal-training)-->2 calendar months (includes weekends as holidays)<!--/ssot--> (30 days live personal training + 30 calendar days dedicated support included at $0 extra charge). Covers <!--ssot:fmt.seats_phrase(flagship-personal-training)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot-->.
-- **Business Service Picks (16 Standalone Services)**: <!--ssot:fmt.tier_price_list(individual-service-business)-->$100 / $75 / $50 / $50 / $25 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(individual-service-business)-->10 calendar days (includes weekends as holidays)<!--/ssot-->. Covers <!--ssot:fmt.seats_phrase(individual-service-business)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot-->.
-- **Personal Service Picks (16 Standalone Services)**: <!--ssot:fmt.tier_price_list(individual-service-personal)-->$100 / $75 / $50 / $50 / $25 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(individual-service-personal)-->10 calendar days (includes weekends as holidays)<!--/ssot-->. Covers <!--ssot:fmt.seats_phrase(individual-service-personal)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot-->.
+- **AI Training Flagship (Teams & Individuals)**: <!--ssot:fmt.tier_price_list(flagship-business-training)-->$1,000 / $750 / $500 / $500 / $250 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(flagship-business-training)-->2 calendar months (includes weekends as holidays)<!--/ssot--> (30 days live engineering training + 30 calendar days dedicated support included at $0 extra charge). Covers <!--ssot:fmt.seats_phrase(flagship-business-training)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot--> (extra seats scaled by PPP). Quarterly cap: <!--ssot:fmt.quarterly_cap_phrase()-->2 flagship cohorts per quarter<!--/ssot-->.
+- **Individual Service Picks (16 Standalone Services)**: <!--ssot:fmt.tier_price_list(individual-service-business)-->$100 / $75 / $50 / $50 / $25 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(individual-service-business)-->10 calendar days (includes weekends as holidays)<!--/ssot-->. Covers <!--ssot:fmt.seats_phrase(individual-service-business)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot-->.
 - **Payment Structure & Guarantees**: Strictly **$0 upfront**, billed in <!--ssot:fmt.installment_phrase(flagship-business-training)-->10 equal installments of 10%<!--/ssot--> due strictly after completed milestone blocks (Days 5-50 for Flagships; Days 1-10 for Service Picks). Includes the **Walkaway Guarantee** (walk away owing nothing more than already paid after any milestone, including the first) and **Apache 2.0 Licensing** with 100% client IP ownership.
 
 ---
@@ -33,7 +31,6 @@ All pricing below is rendered deterministically from `data/pricing.json` and `da
 - **Global Parity Pricing Guide**: https://thedigitalfuturist.com/parity-pricing.html | Mirror: https://thedigitalfuturist.com/md-html-sync/parity-pricing.md
 - **Service Guarantees & Trust Architecture**: https://thedigitalfuturist.com/guarantees.html | Mirror: https://thedigitalfuturist.com/md-html-sync/guarantees.md
 - **All Business Services (16)**: https://thedigitalfuturist.com/all-business-services.html | Mirror: https://thedigitalfuturist.com/md-html-sync/all-business-services.md
-- **All Personal Services (16)**: https://thedigitalfuturist.com/all-personal-services.html | Mirror: https://thedigitalfuturist.com/md-html-sync/all-personal-services.md
 - **FAQs**: https://thedigitalfuturist.com/faqs.html | Mirror: https://thedigitalfuturist.com/md-html-sync/faqs.md
 - **Expertise & Stack**: https://thedigitalfuturist.com/expertise.html | Mirror: https://thedigitalfuturist.com/md-html-sync/expertise.md
 - **Articles & Deep Dives**: https://thedigitalfuturist.com/articles.html | Mirror: https://thedigitalfuturist.com/md-html-sync/articles.md
@@ -76,22 +73,6 @@ All pricing below is rendered deterministically from `data/pricing.json` and `da
 
 ## 16 Personal AI Training Services
 
-- **Advanced AI Agents (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-advanced-ai-agents.html
-- **Agentic Assistants (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-agentic-assistants.html
-- **AI Assisted Leads Magnet (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-ai-assisted-leads-magnet.html
-- **AI Budget & Cost Control (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-ai-budget-cost-control.html
-- **AI Developer Training (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-ai-developer-training.html
-- **AI Second Brain (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-ai-second-brain.html
-- **Claude Agent Orchestration (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-claude-agents-orchestration.html
-- **Claude Research Training (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-claude-research-training.html
-- **Competitor Research (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-competitor-research.html
-- **Continuous Learning & Synthesis (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-continuous-learning.html
-- **Gemini Research Training (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-gemini-research-training.html
-- **Generative AI Transformation (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-generative-ai-transformation.html
-- **Knowledge Graphs (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-knowledge-graphs.html
-- **Local AI for Sensitive Data (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-local-ai-for-sensitive-data.html
-- **Local LLMs & Cost Slashing (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-local-llms-cost-slashing.html
-- **Workflow Automations (Personal)**: https://thedigitalfuturist.com/personal-services/personal-service-workflow-automations.html
 
 ---
 

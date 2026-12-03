@@ -44,12 +44,10 @@ class TestPricingAndPolicyInvariants(unittest.TestCase):
         cls.offerings_by_id = {o["id"]: o for o in cls.pricing["offerings"]}
 
     def test_all_four_offerings_present_with_max_20_seats(self):
-        """Verifies all 4 offerings exist and strictly cap max_seats at 20 with parity extra seats."""
+        """Verifies all unified offerings exist and strictly cap max_seats at 20 with parity extra seats."""
         expected_ids = [
             "flagship-business-training",
-            "flagship-personal-training",
             "individual-service-business",
-            "individual-service-personal",
         ]
         for oid in expected_ids:
             self.assertIn(oid, self.offerings_by_id)
@@ -59,33 +57,33 @@ class TestPricingAndPolicyInvariants(unittest.TestCase):
             self.assertTrue(cap.get("parity_applies_to_extra_seats"), f"{oid} must apply parity to extra seats")
 
     def test_flagships_share_identical_seat_and_pricing_structure(self):
-        """Verifies Business and Personal Flagships both include 10 seats at $1,000 USD base."""
-        for oid in ("flagship-business-training", "flagship-personal-training"):
+        """Verifies AI Training Flagship includes 10 seats at $1,000 USD base."""
+        for oid in ("flagship-business-training",):
             off = self.offerings_by_id[oid]
             self.assertEqual(off["tier1_base_price_usd"], 1000.0)
             self.assertEqual(off["cohort_capacity"]["included_seats"], 10)
 
     def test_service_picks_include_1_seat_with_parity_extra_seats(self):
-        """Verifies Business and Personal Service Picks include 10 seats at $100 USD base."""
-        for oid in ("individual-service-business", "individual-service-personal"):
+        """Verifies Individual Service Picks include 10 seats at $100 USD base."""
+        for oid in ("individual-service-business",):
             off = self.offerings_by_id[oid]
             self.assertEqual(off["tier1_base_price_usd"], 100.0)
             self.assertEqual(off["cohort_capacity"]["included_seats"], 10)
-                                                            
+
     def test_ten_equal_ten_percent_milestone_schedules(self):
-        """Verifies all 4 offerings specify 10 milestones of 10% each with exact day spacing."""
+        """Verifies all unified offerings specify 10 milestones of 10% each with exact day spacing."""
         ps = self.pricing["trust_and_payment_guarantees"]["payment_structure"]
         self.assertEqual(ps["upfront_deposit_usd"], 0)
         self.assertEqual(ps["installments_count"], 10)
         self.assertEqual(ps["installment_percentage"], 10)
 
-        for oid in ("flagship-business-training", "flagship-personal-training"):
+        for oid in ("flagship-business-training",):
             sched = self.offerings_by_id[oid]["payment_rules"]["milestone_schedule"]
             self.assertEqual(len(sched), 10)
             self.assertEqual([m["due_after_day"] for m in sched], [5, 10, 15, 20, 25, 30, 35, 40, 45, 50])
             self.assertTrue(all(m["percentage"] == 10 for m in sched))
 
-        for oid in ("individual-service-business", "individual-service-personal"):
+        for oid in ("individual-service-business",):
             sched = self.offerings_by_id[oid]["payment_rules"]["milestone_schedule"]
             self.assertEqual(len(sched), 10)
             self.assertEqual([m["due_after_day"] for m in sched], list(range(1, 11)))

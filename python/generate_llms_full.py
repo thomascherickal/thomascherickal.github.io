@@ -80,9 +80,8 @@ def generate_llms_full(out_path=None) -> str:
         "",
         "## Authoritative Commercial Terms & Purchasing Power Parity (PPP)",
         "",
-        f"- **Business AI Training Flagship**: {flag_prices} USD (Tiers 1-6) | {flag_dur} (30 days live engineering training + 30 calendar days dedicated support; 4 hours/day Mon-Fri; weekends are holidays; 100% remote worldwide) | {flag_seats} | $0 upfront | {flag_inst} (Days 5-50) | Walkaway guarantee | Quarterly cap: {q_cap}.",
-        f"- **Personal AI Training Flagship**: {flag_prices} USD (Tiers 1-6) | {flag_dur} (30 days live personal training + 30 calendar days dedicated support; 4 hours/day Mon-Fri) | {flag_seats} | $0 upfront | {flag_inst} | Walkaway guarantee.",
-        f"- **Individual Service Picks (Business & Personal)**: {pick_prices} USD (Tiers 1-6) | {pick_dur} (5 days live training + 5 days dedicated support) | {pick_seats} | $0 upfront | {flag_inst} (Days 1-10).",
+        f"- **AI Training Flagship (Teams & Individuals)**: {flag_prices} USD (Tiers 1-6) | {flag_dur} (30 days live engineering training + 30 calendar days dedicated support; 4 hours/day Mon-Fri; weekends are holidays; 100% remote worldwide) | {flag_seats} | $0 upfront | {flag_inst} (Days 5-50) | Walkaway guarantee | Quarterly cap: {q_cap}.",
+        f"- **Individual Service Picks**: {pick_prices} USD (Tiers 1-6) | {pick_dur} (5 days live training + 5 days dedicated support) | {pick_seats} | $0 upfront | {flag_inst} (Days 1-10).",
         "- **Extra Seats**: Billed at the identical calibrated PPP tier rate (+$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per extra seat up to 20 seats max).",
         "- **Licensing & IP Ownership**: All training materials, architectural guides, and custom code are licensed under the Apache 2.0 license with 100% client ownership; Zero Charge Training Materials policy applies upon milestone completion.",
         "- **Tier Precedence Rule**: When a country appears in both Tier 3 and Tier 6 (UN LDCs), Tier 6 (Relief / UN LDCs) takes precedence. Tier 4 (Startups) follows the standard 2-month flagship program timeline.",
@@ -92,12 +91,11 @@ def generate_llms_full(out_path=None) -> str:
     sections = [
         ("Core Portal Pages", [
             "index.html", "pricing.html", "parity-pricing.html", "guarantees.html",
-            "faqs.html", "contact.html", "all-business-services.html", "all-personal-services.html",
+            "faqs.html", "contact.html", "all-business-services.html",
             "expertise.html", "articles.html", "writing.html",
         ]),
         ("6 Purchasing Power Parity Regional Tier Pages", sorted(glob.glob("pricing/*.html", root_dir=REPO_ROOT))),
-        ("16 Enterprise Business AI Services", sorted(glob.glob("business-services/*.html", root_dir=REPO_ROOT))),
-        ("16 Personal AI Training Services", sorted(glob.glob("personal-services/*.html", root_dir=REPO_ROOT))),
+        ("16 AI Services", sorted(glob.glob("business-services/*.html", root_dir=REPO_ROOT))),
         ("18 Claude Engineering Guides", sorted(glob.glob("claude-training/*.html", root_dir=REPO_ROOT))),
         ("18 Google Gemini & Gemma Engineering Guides", sorted(glob.glob("gemini-training/*.html", root_dir=REPO_ROOT))),
     ]

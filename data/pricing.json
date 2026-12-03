@@ -18,8 +18,8 @@
     {
       "id": "flagship-business-training",
       "type": "flagship",
-      "target_audience": "Business / Enterprise Teams",
-      "name": "Business AI Training Flagship",
+      "target_audience": "Businesses, Teams, Solo Founders & Individuals",
+      "name": "AI Training Flagship",
       "tier1_base_price_usd": 1000.0,
       "cohort_capacity": {
         "included_seats": 10,
@@ -108,98 +108,10 @@
       }
     },
     {
-      "id": "flagship-personal-training",
-      "type": "flagship",
-      "target_audience": "Individuals / Solo Founders / Senior Engineers",
-      "name": "Personal AI Training Flagship",
-      "tier1_base_price_usd": 1000.0,
-      "cohort_capacity": {
-        "included_seats": 10,
-        "additional_seat_fee_usd": 100.0,
-        "max_seats": 20,
-        "parity_applies_to_extra_seats": true,
-        "note": "Strictly upto 20 people only."
-      },
-      "schedule": {
-        "total_calendar_duration_days": 60,
-        "live_training_days": 30,
-        "live_hours_per_day": 4,
-        "support_phase_days": 30,
-        "support_phase_description": "30 days of guidance, assistance, implementation, Q&A, and written guides licensed under Apache 2.0 for commercial, internal, relicensing by the company but with attribution.",
-        "support_phase_days_basis": "calendar_days",
-        "duration_meaning": "2 calendar months (includes weekends as holidays)"
-      },
-      "payment_rules": {
-        "milestone_schedule": [
-          {
-            "installment": 1,
-            "percentage": 10,
-            "due_after_day": 5,
-            "description": "Completed Day 5 of engagement"
-          },
-          {
-            "installment": 2,
-            "percentage": 10,
-            "due_after_day": 10,
-            "description": "Completed Day 10 of engagement"
-          },
-          {
-            "installment": 3,
-            "percentage": 10,
-            "due_after_day": 15,
-            "description": "Completed Day 15 of engagement"
-          },
-          {
-            "installment": 4,
-            "percentage": 10,
-            "due_after_day": 20,
-            "description": "Completed Day 20 of engagement"
-          },
-          {
-            "installment": 5,
-            "percentage": 10,
-            "due_after_day": 25,
-            "description": "Completed Day 25 of engagement"
-          },
-          {
-            "installment": 6,
-            "percentage": 10,
-            "due_after_day": 30,
-            "description": "Completed Day 30 of engagement"
-          },
-          {
-            "installment": 7,
-            "percentage": 10,
-            "due_after_day": 35,
-            "description": "Completed Day 35 of engagement"
-          },
-          {
-            "installment": 8,
-            "percentage": 10,
-            "due_after_day": 40,
-            "description": "Completed Day 40 of engagement"
-          },
-          {
-            "installment": 9,
-            "percentage": 10,
-            "due_after_day": 45,
-            "description": "Completed Day 45 of engagement"
-          },
-          {
-            "installment": 10,
-            "percentage": 10,
-            "due_after_day": 50,
-            "description": "Completed Day 50 of engagement"
-          }
-        ],
-        "walkaway_policy": "Walk away owing nothing more than already paid for at any phase if not satisfied after any 5 days of completed training, including the first."
-      }
-    },
-    {
       "id": "individual-service-business",
       "type": "individual_service",
-      "target_audience": "Business / Enterprise Teams",
-      "name": "Individual Service Pick (Business / Teams)",
+      "target_audience": "Businesses, Teams, Solo Founders & Individuals",
+      "name": "Individual Service Pick",
       "tier1_base_price_usd": 100.0,
       "cohort_capacity": {
         "included_seats": 10,
@@ -213,94 +125,6 @@
         "live_hours_per_day": 4,
         "support_phase_days": 5,
         "support_phase_description": "5 days of guidance, assistance, implementation, Q&A, and written guides licensed under Apache 2.0 but with attribution.",
-        "support_phase_days_basis": "calendar_days",
-        "duration_meaning": "10 calendar days (includes weekends as holidays)"
-      },
-      "payment_rules": {
-        "milestone_schedule": [
-          {
-            "installment": 1,
-            "percentage": 10,
-            "due_after_day": 1,
-            "description": "Completed Day 1 of engagement"
-          },
-          {
-            "installment": 2,
-            "percentage": 10,
-            "due_after_day": 2,
-            "description": "Completed Day 2 of engagement"
-          },
-          {
-            "installment": 3,
-            "percentage": 10,
-            "due_after_day": 3,
-            "description": "Completed Day 3 of engagement"
-          },
-          {
-            "installment": 4,
-            "percentage": 10,
-            "due_after_day": 4,
-            "description": "Completed Day 4 of engagement"
-          },
-          {
-            "installment": 5,
-            "percentage": 10,
-            "due_after_day": 5,
-            "description": "Completed Day 5 of engagement"
-          },
-          {
-            "installment": 6,
-            "percentage": 10,
-            "due_after_day": 6,
-            "description": "Completed Day 6 of engagement"
-          },
-          {
-            "installment": 7,
-            "percentage": 10,
-            "due_after_day": 7,
-            "description": "Completed Day 7 of engagement"
-          },
-          {
-            "installment": 8,
-            "percentage": 10,
-            "due_after_day": 8,
-            "description": "Completed Day 8 of engagement"
-          },
-          {
-            "installment": 9,
-            "percentage": 10,
-            "due_after_day": 9,
-            "description": "Completed Day 9 of engagement"
-          },
-          {
-            "installment": 10,
-            "percentage": 10,
-            "due_after_day": 10,
-            "description": "Completed Day 10 of engagement"
-          }
-        ],
-        "walkaway_policy": "Walk away owing nothing more than already paid if not satisfied after any day of completed training, including the first."
-      }
-    },
-    {
-      "id": "individual-service-personal",
-      "type": "individual_service",
-      "target_audience": "Individuals / Solo Builders / Entrepreneurs",
-      "name": "Individual Service Pick (Personal)",
-      "tier1_base_price_usd": 100.0,
-      "cohort_capacity": {
-        "included_seats": 10,
-        "additional_seat_fee_usd": 100.0,
-        "max_seats": 20,
-        "parity_applies_to_extra_seats": true,
-        "note": "Strictly upto 20 people only."
-      },
-      "schedule": {
-        "total_calendar_duration_days": 10,
-        "live_training_days": 5,
-        "live_hours_per_day": 4,
-        "support_phase_days": 5,
-        "support_phase_description": "5 days of guidance, assistance, implementation, Q&A, and written guides with written guides licensed under Apache 2.0 but with attribution.",
         "support_phase_days_basis": "calendar_days",
         "duration_meaning": "10 calendar days (includes weekends as holidays)"
       },

@@ -43,21 +43,19 @@ function run(harness, PricingCalculator) {
     `Expected 16 unique slugs, found ${uniqueSlugs.size}`
   );
 
-  // Verify distinct services matching business-services/ and personal-services/ directories
+  // Verify distinct services matching business-services/ directory
   const fs = require("fs");
   const path = require("path");
   const rootDir = path.resolve(__dirname, "../../");
   const bFiles = fs.readdirSync(path.join(rootDir, "business-services"))
     .filter(f => f.endsWith(".html") && !f.startsWith("all-"));
-  const pFiles = fs.readdirSync(path.join(rootDir, "personal-services"))
-    .filter(f => f.endsWith(".html") && !f.startsWith("all-"));
 
-  const bSlugs = bFiles.map(f => "service-" + f.replace("business-service-", "").replace(".html", ""));
-  const pSlugs = pFiles.map(f => "service-" + f.replace("personal-service-", "").replace(".html", ""));
-  const expectedSlugs = Array.from(new Set([...bSlugs, ...pSlugs])).sort();
+  const expectedSlugs = Array.from(new Set(
+    bFiles.map(f => "service-" + f.replace("business-service-", "").replace(".html", ""))
+  )).sort();
 
   assert(
-    "ALL_SERVICES_DATA matches all distinct services in business-services/ and personal-services/",
+    "ALL_SERVICES_DATA matches all distinct services in business-services/",
     expectedSlugs.length === 16 &&
     expectedSlugs.every(slug => uniqueSlugs.has(slug)),
     `Expected distinct slugs ${JSON.stringify(expectedSlugs)} to match calculator slugs ${JSON.stringify(Array.from(uniqueSlugs).sort())}`

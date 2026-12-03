@@ -90,18 +90,13 @@ Core Operating Principle: Every service runs for one month and can freely overla
 
 ## Transparent Pricing & Purchasing Power Parity (PPP)
 
-All services are backed by transparent flat rates and our full 195-country Purchasing Power Parity (PPP) index, scaling rates fairly across 4 global tiers.
+All services are backed by transparent flat rates and our full 195-country Purchasing Power Parity (PPP) index, scaling rates fairly across 6 global tiers for both teams and individuals.
 
-### Business AI Training Flagship
-- **Complete Business Transformation (Up to 25 seats)**: $2,000 USD for 70 days (30 days live training + 30 days guidance and materials - 30 working days over 8 weeks with 8 - 10 days as holidays and recovery days, 4 hours per day).
-- **Individual Service Pick for Businesses**: $200 USD per service (5 days live training + 5 days dedicated support).
-- **Additional Seats**: $200 USD per seat above the included 25 seats.
-- **Duration**: 30 days of training + 30 days of included guidance and detailed guides and materials (total 70 calendar days).
-
-### Personal AI Acceleration (Up to 10 Seats Included, +00/Extra Seat, Max 20)
-- **Complete Personal Transformation**: $2,000 USD for 60 days (30 days intensive training + 30 days guidance and materials - 30 working days over 6 weeks with 8 - 10 days as holidays and recovery days, 4 hours per day), with Tier 6 subsidized relief down to $200 USD via country parity multipliers.
-- **Individual Service Pick for Individuals**: $200 USD per individual service (5 days training + 5 days support).
-- **Details**: [Personal AI Training Overview](https://thedigitalfuturist.com/personal-ai-training.html) · [Pricing & Parity Calculator](https://thedigitalfuturist.com/pricing.html#personal-ai-section) · [Free LinkedIn Consultation ↗](https://linkedin.com/in/thomascherickal)
+### AI Training Flagship & Individual Service Picks
+- **AI Training Flagship (Up to 10 seats included, max 20)**: $1,000 / $750 / $500 / $500 / $250 / Custom USD across Tiers 1-6 for 2 calendar months (30 days live training + 30 calendar days dedicated support at $0 extra charge, 4 hours/day Mon-Fri).
+- **Individual Service Pick (16 Standalone Services)**: $100 / $75 / $50 / $50 / $25 / Custom USD per service (5 days live training + 5 days dedicated support at $0 extra charge, up to 10 seats included, max 20).
+- **Additional Seats**: +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per extra seat above 10 participants (max 20).
+- **Details**: [All 16 AI Services](https://thedigitalfuturist.com/all-business-services.html) · [Pricing & Parity Calculator](https://thedigitalfuturist.com/pricing.html) · [Free LinkedIn Consultation ↗](https://linkedin.com/in/thomascherickal)
 
 ---
 
@@ -151,7 +146,19 @@ A comprehensive transformation system showing professionals how to use frontier 
 - [Deep-ML (deep-ml.com/profile/thomascherickal)](https://www.deep-ml.com/profile/thomascherickal)
 - [X (@thomazcherickal)](https://x.com/thomazcherickal)
 - [DEV (dev.to/thomascherickal)](https://dev.to/thomascherickal)
+- [Differ (differ.blog/@thomascherickal)](https://differ.blog/@thomascherickal)
+- [Blogger (thesingularitypoint.blogspot.com)](https://thesingularitypoint.blogspot.com/)
+- [Bluesky (thomascherickal.bsky.social)](https://bsky.app/profile/thomascherickal.bsky.social)
+- [Mastodon (@thomascherickalonline)](https://mastodon.social/@thomascherickalonline)
 - [GitLab (gitlab.com/thomascherickal)](https://gitlab.com/thomascherickal)
+- [Azure DevOps (dev.azure.com/thomascherickal)](https://dev.azure.com/thomascherickal/)
+- [W3Schools (w3profile.com/thomascherickal)](https://www.w3profile.com/thomascherickal)
+- [GeeksforGeeks (geeksforgeeks.org/profile/thomascherickal)](https://www.geeksforgeeks.org/profile/thomascherickal)
+- [freeCodeCamp (freecodecamp.org/thomascherickal)](https://www.freecodecamp.org/thomascherickal)
+- [TakeUForward (takeuforward.org/profile/thomascherickal)](https://takeuforward.org/profile/thomascherickal)
+- [Carrd (thomascherickal.carrd.co)](https://thomascherickal.carrd.co/)
+- [About.me (about.me/thomascherickal)](https://about.me/thomascherickal/)
+- [Portfolio (portfolio.thedigitalfuturist.com)](https://portfolio.thedigitalfuturist.com)
 - [Kit (thomascherickal.kit.com)](https://thomascherickal.kit.com)
 - [Linktree (linktr.ee/thomascherickal)](https://linktr.ee/thomascherickal)
 - [Telegram (t.me/thomascherickal)](https://t.me/thomascherickal)

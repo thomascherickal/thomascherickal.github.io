@@ -107,13 +107,13 @@ Structured engagement models for engineering teams, fast-growing tech startups, 
 `Test-Driven Development (TDD)` · `AI Pair Programming` · `Automated Test Suites` · `pytest` · `cargo test` · `CI/CD Automation`
 
 ### Gemini Expertise
-`Gemini 4 Models` · `Gemini 4 Orchestration` · `Gemini 4 Swarms` · `Gemini Agents` · `Gemini Spark` · `Google Nano Banana` · `Google Flow` · `Google Omni` · `Google DeepMind` · `Google Deep Research`
+`Gemini 4 Models` · `Gemini 4 Orchestration` · `Gemini Spark` · `Google DeepMind` · `Google Deep Research`
 
 ### Claude Expertise
-`Claude Agent Teams` · `Claude Plugins` · `Claude Artifacts` · `Claude Motion` · `Claude Data` · `Claude Mods` · `Claude Office` · `Claude Ship` · `Claude Duet` · `Claude Apps`
+`Claude Plugins` · `Claude Artifacts` · `Claude Data` · `Claude Mods` · `Claude Office` · `Claude Ship` · `Claude Apps`
 
 ### Open-Source Systems
-`HuggingFace Models` · `HuggingFace Spaces` · `OpenRouter` · `Nvidia NIM Services` · `OpenCode` · `Agentics Foundation`
+`HuggingFace Models` · `HuggingFace Spaces` · `OpenRouter` · `Nvidia NIM Services` · `OpenCode`
 
 ### Automation Expertise
 `n8n Local Deployment` · `Claude Automation` · `MCP Automation` · `Gemini Automation` · `API Automation`

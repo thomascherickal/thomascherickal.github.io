@@ -42,11 +42,7 @@ All training payments are distributed into 10 equal installments of 10%, mapped 
  dedicated support 100% included at zero extra charge ($0 USD) across all 6 Purchasing Power Parity
  tiers:
 
-- 2-Month Business AI
- Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): 10 equal installments of 10% ($100 / $75 / $50 / $50 / $25 / Custom USD each), due after Days 5, 10, 15, 20,
- 25, 30, 35, 40, 45, and 50 across 60 days. Covers up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD), with Apache 2.0 license to all training materials granted upon completion.
-
-- 2-Month Personal AI
+- 2-Month AI
  Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): 10 equal installments of 10% ($100 / $75 / $50 / $50 / $25 / Custom USD each), due after Days 5, 10, 15, 20,
  25, 30, 35, 40, 45, and 50 across 60 days. Covers up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD), with Apache 2.0 license to all training materials granted upon completion.
 
@@ -149,191 +145,7 @@ Every builder and business worldwide receives fair, equitable pricing. Explore o
 
 ---
 
-### 6. What is Personal AI Transformation, and how is it distinct from business
- workforce training?
-*Personal:
- Overview · FAQ #23*  
-Personal AI Transformation (also known as Personal AI Training) is an
- intensive, direct Personal Training and acceleration sprint crafted specifically for
- solo founders, independent practitioners, freelance consultants, and senior engineers. While
- business workforce training is structured around multi-tier corporate hierarchies, SSO rollouts, and
- departmental division goals, Personal AI Transformation is hyper-focused on your sovereign systems.
-
-- Direct Pair-Programming & Architecture: You work directly with founder Thomas
- Cherickal on your actual codebases, product repositories, and real-world workflows.
-
-- Zero Corporate Friction: No HR committee approvals, vendor bureaucracy, or
- generic corporate lecture slides - we move at elite founder speed.
-
-- Tailored Personal Tech Stack: Systems are custom-configured around your exact
- tooling preferences, whether Claude Code, Google Antigravity, OpenRouter, vLLM, or Ollama.
-
-- 100% Sovereign IP Ownership: Every script, prompt handbook, fine-tuned agent, and
- automation harness created is 100% owned by you.
-
-Graduates emerge operating as high-leverage solo powerhouses.
-
----
-
-### 7. What is the investment and structure for Personal Training?
-*Personal:
- Pricing Offer · FAQ #24*  
-Personal Training is priced at $1,000 / $750 / $500 / $500 / $250 / Custom USD across our 6 Purchasing Power Parity tiers for 2 calendar months (includes weekends as holidays): 30 days live training (4 hours/day Mon-Fri) plus 30 calendar days of dedicated guidance, Q&A, and written guides ($0 extra charge). Covers up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD). Clients choose any services relevant to their work or interests.
-
-- Zero Corporate Overhead: For independent builders, corporate coordination
- (multi-tier approvals, vendor compliance, multi-tenant sandboxes) disappears entirely, moving
- directly at founder speed.
-
-- 195-Country Parity Scaled: The $1,000 Tier 1 baseline cascades through all 6 Purchasing
- Power Parity tiers ($1,000 / $750 / $500 / $500 / $250 / Custom USD) - explore your exact tier on the Pricing Page.
-
-- Tailored Focus: Clients select specific tools and architectures relevant to their
- workflows (local LLMs, Claude agent teams, Gemini agents, workflow automation, and custom tooling)
- on their own workstations.
-
-This transparent pricing guarantees that individual creators access world-class agent orchestration
- without business pricing barriers.
-
----
-
-### 8. How does Personal AI Transformation draw from the 16-service catalogue?
-*Personal:
- 16-Service Catalogue · FAQ #25*  
-Rather than forcing clients to purchase separate standalone packages, the 16-service personal
- catalogue is modular: you choose the focus areas relevant to your work, and I tailor the
- 30-day intensive live sprint around your live stack:
-
-- 1. Generative AI Transformation: Transform personal workflows and consulting
- practices from manual chatbot prompts to autonomous, coordinated teams of Claude agents.
-
-- 2. Local LLMs & Cost Slashing: Eliminate cloud API dependencies and recurring
- costs by self-hosting quantized open-weights models locally with Ollama and vLLM.
-
-- 3. Claude Agent Orchestration: Build single-operator multi-agent swarms with
- orchestrator loops, subagent delegation, automated evaluation, and budget limits.
-
-- 4. Agentic Assistant Training: Run private, unaligned autonomous agent loops on
- local hardware with open-weights agentic models and structured tool execution.
-
-- 5. AI Budget & Cost Control: Enforce strict financial caps on personal
- developer API accounts, semantic caching, and local fallback routing to keep costs predictable.
-
-- 6. AI Developer Training: Elevate your developer practice with Claude Code CLI,
- test-driven prompt harnesses, autonomous debugging, and automated refactoring.
-
-- 7. Advanced AI Agents: Architect persistent, self-evaluating autonomous agents
- that execute long-horizon projects while you sleep.
-
-- 8. Continuous Learning & Synthesis: Architect an autonomous personal
- continuous learning engine using automated paper ingestion, podcast transcription, spaced-repetition
- drills, and research synthesis.
-
-- 9. Gemini Research Training: Master deep academic literature review, technical
- synthesis, million-token context grounding, and multi-source verification using Gemini models.
-
-- 10. AI Second Brain: Build your private Markdown knowledge vault with automated
- capture, local-model tagging, and cited question answering.
-
-- 11. Claude Research Training: Accelerate personal research with Claude: 1M token
- context synthesis, multi-paper literature reviews, market intelligence, and executive research
- dossiers.
-
-- 12. Workflow Automations: End-to-end automation pipelines connecting email, task
- managers, and local LLMs via n8n and open-source stacks.
-
-- 13. AI-Assisted Leads Magnet: Build interactive, AI-powered diagnostic
- calculators, personalized audits, and automated lead-capture funnels for solo practitioners.
-
-- 14. Competitor Research: Set up a solo competitive intelligence radar that tracks
- competitor positioning, pricing, and product launches automatically.
-
-- 15. Knowledge Graphs: Turn personal notes, PDFs, and research vaults into a local
- GraphRAG knowledge graph with SQLite, NetworkX, and Ollama.
-
-- 16. Local AI for Sensitive Data: Run zero-egress local LLMs, reversible PII
- redaction, and encrypted vector stores on your own workstation for private documents.
-
-I selectively emphasize the disciplines most crucial to your immediate products and career goals.
-
----
-
-### 9. What are the exact Country Parity Pricing rates for Personal Training
- across 195 countries?
-*Personal:
- Global Parity Rates · FAQ #26*  
-Purchasing Power Parity applies unconditionally to Personal Training across six global tiers:
-
-- Tier 1: World Bank High-Income Economies (USA, Canada, UK, Germany, France, Poland, Czech
- Republic, Hungary, Greece, Romania, Japan, South Korea, Singapore, Australia, Chile, UAE, Saudi
- Arabia): $1,000 USD rate (100% standard).
-
-- Tier 2: Upper-Middle-Income Economies (Brazil, Mexico, Colombia, Argentina, Peru, Ecuador,
- Guatemala, Türkiye, Malaysia, Thailand, Indonesia, South Africa, Vietnam, the Philippines, Sri
- Lanka): $750 USD rate (25% parity discount).
-
-- Tier 3: Lower-Middle & Low-Income Economies (India, Bangladesh, Pakistan, Nepal,
- Bhutan, Kenya, Nigeria, Ghana, Egypt, Morocco, Tanzania, Bolivia, Cambodia, Laos, Myanmar,
- Ethiopia, Uganda, Rwanda): $500 USD rate (50% parity discount).
-
-- Tier 4: Early-Stage Startups (<$1M Funding): $500 USD rate (50% flat startup
- discount).
-
-- Tier 5: Academia, Researchers & Non-Profits: $250 USD rate (75% academic
- discount).
-
-- Tier 6: Crisis-Affected & Under-Resourced Regions: Custom subsidized rate
- (custom subsidized quote / nominal honorarium).
-
-Tiers follow the current World Bank income classification, updated each July. Tier 6 (Subsidized / UN LDCs) takes precedence over Tier 3 when a country appears in both.
-
----
-
-### 10. Can I bring co-founders or study partners to Personal Training?
-*Personal:
- Solo & Small Pods · FAQ #27*  
-Yes. Personal AI Training covers up to 10 participants (+$100 per extra seat, max 20) in its base rate, with additional seats scaled across parity tiers at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per extra seat. Solo builders can train 1-on-1 for focused individual pairing or invite co-founders, collaborators, and study partners into the same private cohort.
-
-- Flexible Solo or Pod Format: Train solo for uninterrupted 1-on-1 mentorship with
- founder Thomas Cherickal, or bring a small co-founding pod at zero extra cost up to 10 seats.
-
-- Custom Private Setup: Configured around personal developer workstations,
- private local models, and sovereign productivity workflows without corporate IT overhead.
-
-- Business Workforce AI Training for Organizations: If you require multi-department corporate rollouts, SSO/governance policies, vendor procurement compliance, or role-stratified enterprise tracks, choose our Business AI Training ($1,000 / $750 / $500 / $500 / $250 / Custom USD for 2 months), which likewise covers up to 10 participants (+$100 per extra seat, max 20).
-
----
-
-### 11. What is the structure of Personal AI Training, and how do the 30 days of training
- plus 30 days of included support work?
-*Personal:
- 30+30 Cadence · FAQ #28*  
-Personal AI Transformation is structured as an intensive two-phase acceleration program covering
- up to 10 participants (+$100 per extra seat, max 20): 30 days of intensive live Personal Training
- drawing on the
- full 16-service catalogue (you choose the focus areas relevant to your work), immediately
- followed by 30 calendar days of included support with daily questions and doubts clarification,
- guidance, assistance, and written guides licensed under Apache 2.0 (2 calendar months (includes weekends as holidays)).
-
-- Phase 1 (30 Live Training Days, Mon-Fri) · Intensive Personal Training: Direct
- pair-programming (4 hours/day) covering personal AI workflows, private local LLMs (Ollama/vLLM), Claude agent
- teams, autonomous agent loops, custom MCP servers, AI budget ceilings, and AI-assisted TDD.
-
-- Phase 2 (30 Calendar Days) · Included Support & Daily Doubts Clarification:
-30 calendar days of direct support ($0 extra charge), daily questions and doubts clarification as you
- execute real-world work, plus implementation guidance, Q&A, and written guides.
-
-- 16-Service Catalogue Synthesis: No compromise - you access local LLM
- quantization, GraphRAG knowledge graphs, zero-egress sensitive-data workflows, autonomous agents, and tool calling tailored to your machine.
-
-- Apache 2.0 Licensing: All synthesized custom code, agent templates, written
- guides, and configuration runbooks fall under permissive Apache 2.0 licensing upon full completion.
-
-Our explicit guarantee: 30 days of intensive instruction plus 30 calendar days of included daily doubts
- clarification and guides ensures immediate, compounding ROI in your daily work.
-
----
-
-### 12. How is training tailored for solo practitioners, freelancers, and independent
+### 6. How is training tailored for solo practitioners, freelancers, and independent
  builders?
 *Recipient:
  Individuals · FAQ #01*  
@@ -357,7 +169,7 @@ Graduates substantially multiply their development velocity and project capacity
 
 ---
 
-### 13. How does the training fast-track freshers and junior developers into
+### 7. How does the training fast-track freshers and junior developers into
  production-ready AI engineers?
 *Recipient:
  Freshers · FAQ #02*  
@@ -383,7 +195,7 @@ Freshers graduate with the practical productivity, testing rigor, and architectu
 
 ---
 
-### 14. What advanced curriculum is delivered for senior software engineers, system
+### 8. What advanced curriculum is delivered for senior software engineers, system
  architects, and DevOps?
 *Recipient: Developers · FAQ #03*  
 For senior engineers and systems architects, training bypasses basic prompting to focus strictly on
@@ -407,7 +219,7 @@ Engineers gain full mastery over multi-agent orchestration while preventing cont
 
 ---
 
-### 15. How are non-technical corporate staff (Marketing, Sales, HR, Finance, Operations)
+### 9. How are non-technical corporate staff (Marketing, Sales, HR, Finance, Operations)
  trained?
 *Recipient:
  Staff Members · FAQ #04*  
@@ -431,7 +243,7 @@ Staff members automate repetitive data tasks, boosting organizational throughput
 
 ---
 
-### 16. How does training prepare engineering managers, product leads, and directors to
+### 10. How does training prepare engineering managers, product leads, and directors to
  supervise AI workflows?
 *Recipient:
  Management · FAQ #05*  
@@ -456,7 +268,7 @@ Managers ensure that velocity multiplication never comes at the expense of budge
 
 ---
 
-### 17. What strategic briefings and governance training are provided for CXOs (CTO, CIO,
+### 11. What strategic briefings and governance training are provided for CXOs (CTO, CIO,
  CEO, CFO, CDO)?
 *Recipient:
  CXOs & Leaders · FAQ #06*  
@@ -480,7 +292,7 @@ CXOs receive definitive strategic frameworks to lead business AI transformation 
 
 ---
 
-### 18. How does the training help startup and technical founders launch zero-to-one MVPs
+### 12. How does the training help startup and technical founders launch zero-to-one MVPs
  in record time?
 *Company:
  Founders · FAQ #07*  
@@ -502,7 +314,7 @@ Founders ship complete, robust, self-testing software before burning precious pr
 
 ---
 
-### 19. How does this training empower serial entrepreneurs to build and scale automated
+### 13. How does this training empower serial entrepreneurs to build and scale automated
  micro-SaaS and ventures?
 *Company:
  Entrepreneurs · FAQ #08*  
@@ -523,7 +335,7 @@ Entrepreneurs build scalable, highly profitable digital businesses without needi
 
 ---
 
-### 20. How does the 2-month intensive program multiply delivery velocity for seed and
+### 14. How does the 2-month intensive program multiply delivery velocity for seed and
  Series A startups?
 *Company:
  Startups · FAQ #09*  
@@ -545,7 +357,7 @@ Startups outpace better-funded competitors through disciplined, agent-augmented 
 
 ---
 
-### 21. How can Small and Medium Businesses (SMBs) adopt business-grade AI automation
+### 15. How can Small and Medium Businesses (SMBs) adopt business-grade AI automation
  without deep IT budgets?
 *Company:
  SMBs · FAQ #10*  
@@ -566,7 +378,7 @@ SMBs achieve institutional business capabilities while maintaining disciplined c
 
 ---
 
-### 22. How is business-wide workforce training delivered across multi-department
+### 16. How is business-wide workforce training delivered across multi-department
  corporate organizations?
 *Company:
  Businesses · FAQ #11*  
@@ -590,7 +402,7 @@ Businesses achieve unified AI alignment across hundreds of employees without org
 
 ---
 
-### 23. How do Global Multinational Corporations deploy standardized, multi-region AI
+### 17. How do Global Multinational Corporations deploy standardized, multi-region AI
  training and governance?
 *Company:
  Global MNCs · FAQ #12*  
@@ -615,7 +427,7 @@ Global MNCs gain a consistent, world-class standard of agentic software engineer
 
 ---
 
-### 24. What is the pricing model for business training, and what does the 10-participant
+### 18. What is the pricing model for business training, and what does the 10-participant
  quota and 30-day training plus 30-day support guarantee cover?
 *Pricing:
  Business Guarantee · FAQ #13*  
@@ -641,7 +453,7 @@ This 30+30 dual guarantee ensures your organization achieves lasting capability 
 
 ---
 
-### 25. What are the fees if our training cohort exceeds 10 participants?
+### 19. What are the fees if our training cohort exceeds 10 participants?
 *Pricing:
  Scale-Out · FAQ #14*  
 When a team includes more than 10 participants in a single cohort, pricing
@@ -670,7 +482,7 @@ Every participant receives full access to digital runbooks, sandboxes, post-trai
 
 ---
 
-### 26. How do custom quotes work for business-wide rollouts, large divisions, or
+### 20. How do custom quotes work for business-wide rollouts, large divisions, or
  multi-cohort deployments?
 *Pricing:
  Business Quotes · FAQ #15*  
@@ -692,18 +504,14 @@ Response SLA: within one week. Delivered 100% remote worldwide.
 
 ---
 
-### 27. Can clients pick and choose individual services instead of enrolling in a full
+### 21. Can clients pick and choose individual services instead of enrolling in a full
  program?
 *Pricing:
  Individual Services · FAQ #52*  
-Yes, absolutely. Clients have complete freedom to pick and choose individual services
- from our 16-service Business catalogue or 16-service Personal catalogue without committing to a full 2-month Flagship package.
+Yes, absolutely. Clients (teams and individuals) have complete freedom to pick and choose individual services
+ from our 16-service catalogue without committing to a full 2-month Flagship package.
 
-- Personal Service Pick Pricing:
-$100 / $75 / $50 / $50 / $25 / Custom
- USD per service covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
-
-- Business Service Pick Pricing:
+- Individual Service Pick Pricing:
 $100 / $75 / $50 / $50 / $25 / Custom
  USD per service covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
 
@@ -719,15 +527,13 @@ Individual service picks allow teams to solve high-priority architectural bottle
 
 ---
 
-### 28. Is Purchasing Power Parity (PPP) available for individual service pricing?
+### 22. Is Purchasing Power Parity (PPP) available for individual service pricing?
 *Pricing:
  Parity on Services · FAQ #53*  
 Yes. Parity pricing is universally available for all service pricing across our
  entire offering catalogue and across all 195 countries.
 
-- Personal Service Pick Parity Rates ($100 Tier 1 Base): $100 / $75 / $50 / $50 / $25 / Custom USD across Tiers 1 through 6 (up to 10 participants included).
-
-- Business Service Pick Parity Rates ($100 Tier 1 Base): $100 / $75 / $50 / $50 / $25 / Custom USD across Tiers 1 through 6 (up to 10 participants included).
+- Individual Service Pick Parity Rates ($100 Tier 1 Base): $100 / $75 / $50 / $50 / $25 / Custom USD across Tiers 1 through 6 (up to 10 participants included).
 
 - Transparent Application: Select your country or entity category in our
  interactive Pricing Page calculator to instantly calibrate and lock in your parity rate.
@@ -737,7 +543,7 @@ No qualified engineering team or solo builder is turned away due to internationa
 
 ---
 
-### 29. What is Tier 1 (High-Income Economies) and which countries and organizations
+### 23. What is Tier 1 (High-Income Economies) and which countries and organizations
  qualify?
 *Parity:
  Tier 1 · FAQ #16*  
@@ -758,7 +564,7 @@ Tier 1 standard rates fund our pro-bono research, open-source repositories, and 
 
 ---
 
-### 30. What is Tier 2 (Upper-Middle-Income Economies) and how does the 25% discount
+### 24. What is Tier 2 (Upper-Middle-Income Economies) and how does the 25% discount
  apply?
 *Parity:
  Tier 2 · FAQ #17*  
@@ -777,7 +583,7 @@ This discount bridges regional wage differentials while delivering identical pre
 
 ---
 
-### 31. What is Tier 3 (Lower-Middle & Low-Income Economies) and how does the 50%
+### 25. What is Tier 3 (Lower-Middle & Low-Income Economies) and how does the 50%
  discount apply?
 *Parity:
  Tier 3 · FAQ #18*  
@@ -799,7 +605,7 @@ Tier 6 (Subsidized / UN LDCs) takes precedence over Tier 3 when a country appear
 
 ---
 
-### 32. What is Tier 4 (Early-Stage Tech Startups) and who qualifies for the 50%
+### 26. What is Tier 4 (Early-Stage Tech Startups) and who qualifies for the 50%
  discount?
 *Parity:
  Tier 4 · FAQ #19*  
@@ -823,7 +629,7 @@ Early-stage startups preserve valuable equity while gaining production-grade mul
 
 ---
 
-### 33. What is Tier 5 (Academia, Research Labs & Non-Profits) and how do they
+### 27. What is Tier 5 (Academia, Research Labs & Non-Profits) and how do they
  receive 75% off?
 *Parity:
  Tier 5 · FAQ #20*  
@@ -845,7 +651,7 @@ We empower students, researchers, and humanitarian workers with frontier AI capa
 
 ---
 
-### 34. What is Tier 6 (Radical Equity, Distressed Regions & Micro-Grants) and how
+### 28. What is Tier 6 (Radical Equity, Distressed Regions & Micro-Grants) and how
  does subsidized relief work?
 *Parity: Tier
  6 · FAQ #21*  
@@ -869,11 +675,11 @@ Tier 6 engagements are reviewed directly by founder Thomas Cherickal on a missio
 
 ---
 
-### 35. How do organizations and educational institutions qualify for Tier 5 (75%
+### 29. How do organizations and educational institutions qualify for Tier 5 (75%
  discount) pricing?
 *Parity:
  Tier 5 Qualification · FAQ #46*  
-Qualification for Tier 5 (75% Parity Discount, 0.25X multiplier: $250 USD for Flagship Business or Personal Training, and $25 USD for Individual Business or Personal Service Picks) is
+Qualification for Tier 5 (75% Parity Discount, 0.25X multiplier: $250 USD for Flagship AI Training, and $25 USD for Individual Service Picks) is
  straightforward and designed to support public education, open science, and humanitarian missions with
  minimal bureaucracy:
 
@@ -896,7 +702,7 @@ Response SLA: within one week. Delivered 100% remote worldwide.
 
 ---
 
-### 36. What criteria qualify a client, team, or builder for Tier 6 Radical Equity
+### 30. What criteria qualify a client, team, or builder for Tier 6 Radical Equity
  pricing?
 *Parity: Tier
  6 Qualification · FAQ #47*  
@@ -922,7 +728,7 @@ Tier 6 delivers deeply subsidized rates (up to 90%+ discounts or custom micro-fe
 
 ---
 
-### 37. How do prospective clients apply for a Tier 6 pricing training program?
+### 31. How do prospective clients apply for a Tier 6 pricing training program?
 *Application:
  Tier 6 Subsidies · FAQ #48*  
 Tier 6 subsidized engagements bypass standard automated checkout. To apply for Tier 6 pricing
@@ -948,7 +754,7 @@ All conversations are held in strict confidence, with zero judgment and total fo
 
 ---
 
-### 38. What is the mission of the founder, and why is Purchasing Power Parity (PPP)
+### 32. What is the mission of the founder, and why is Purchasing Power Parity (PPP)
  integral to this practice?
 *Mission:
  Global Equity · FAQ #22*  
@@ -972,7 +778,7 @@ Every standard-rate business engagement directly subsidizes our global mission t
 
 ---
 
-### 39. How does deploying Local LLMs decrease operational AI budgets by 60% to 90%?
+### 33. How does deploying Local LLMs decrease operational AI budgets by 60% to 90%?
 *Local
  LLMs: Cost Slashing · FAQ #29*  
 Relying exclusively on proprietary cloud model APIs for high-volume, recurring operations leads to
@@ -994,7 +800,7 @@ Organizations replace unpredictable, escalating variable cloud API meters with f
 
 ---
 
-### 40. What is OpenCode, and how does the training integrate open-source coding agents
+### 34. What is OpenCode, and how does the training integrate open-source coding agents
  and private dev environments?
 *OpenCode:
  Open Coding · FAQ #30*  
@@ -1019,7 +825,7 @@ Developers master cutting-edge agentic pair-programming while retaining complete
 
 ---
 
-### 41. Why are model-agnostic AI systems essential, and how do we prevent proprietary
+### 35. Why are model-agnostic AI systems essential, and how do we prevent proprietary
  vendor lock-in?
 *Architecture: Model-Agnostic · FAQ #31*  
 Coupling an business codebase tightly to a single proprietary AI vendor creates acute business risk:
@@ -1043,7 +849,7 @@ Your team retains total architectural sovereignty, effortlessly adopting new fro
 
 ---
 
-### 42. What is the day-by-day cadence and structure of a 2-month flagship training
+### 36. What is the day-by-day cadence and structure of a 2-month flagship training
  contract?
 *Contract:
  30-Day Live Training (2 Months Total) · FAQ #32*  
@@ -1067,7 +873,7 @@ Participants conclude the 2-month program with fully operational, sovereign mult
 
 ---
 
-### 43. What digital documentation, starter repositories, and implementation guides are
+### 37. What digital documentation, starter repositories, and implementation guides are
  included in the package?
 *Deliverables: Documentation · FAQ #33*  
 Every training engagement includes an exhaustive suite of production-ready digital assets and
@@ -1093,7 +899,7 @@ All assets are clean, fully commented, and versioned for your internal engineeri
 
 ---
 
-### 44. How does the 30-day post-training support and free consultation for doubts work?
+### 38. How does the 30-day post-training support and free consultation for doubts work?
 *Support:
  30-Day Window · FAQ #34*  
 True engineering learning happens when your team begins implementing concepts on live production
@@ -1118,7 +924,7 @@ Your engineering team is never left stranded after the live training sessions co
 
 ---
 
-### 45. What is the custom Discord community for training graduates and what ongoing
+### 39. What is the custom Discord community for training graduates and what ongoing
  benefits does it offer?
 *Community: Graduate Discord · FAQ #35*  
 All graduates receive lifetime access to our exclusive, invite-only Graduate Discord
@@ -1142,7 +948,7 @@ Your team remains permanently up to date with frontier AI breakthroughs without 
 
 ---
 
-### 46. How is training delivered across different international timezones and remote
+### 40. How is training delivered across different international timezones and remote
  setups?
 *Delivery:
  Modalities · FAQ #36*  
@@ -1166,7 +972,7 @@ Whether your team is distributed across five continents or co-located in a singl
 
 ---
 
-### 47. Which specific modules cover Claude Agents 101, Claude Code, Plugins, MCP, Agent
+### 41. Which specific modules cover Claude Agents 101, Claude Code, Plugins, MCP, Agent
  Teams, Design Patterns, Budget Limits, and Local LLMs?
 *Curriculum:
  Claude Suite · FAQ #37*  
@@ -1198,7 +1004,7 @@ Our flagship Claude curriculum covers structured modules reflecting the
 
 ---
 
-### 48. What is Agentic Assistants Training and how are autonomous systems built with it?
+### 42. What is Agentic Assistants Training and how are autonomous systems built with it?
 *Curriculum:
  Agentic Assistants · FAQ #38*  
 Agentic Assistants Training covers Agentic Assistants, the open-source agent framework from Nous
@@ -1219,7 +1025,7 @@ Engineers gain the ability to build fully autonomous agents on self-hosted infra
 
 ---
 
-### 49. What is covered in the Quantum Applications (Experimental) module?
+### 43. What is covered in the Quantum Applications (Experimental) module?
 *Curriculum: Quantum Systems · FAQ #39*  
 As an early Quantum Systems Explorer, Thomas Cherickal delivers an experimental module designed to
  prepare forward-thinking engineering organizations for the hybrid quantum-classical computing
@@ -1242,7 +1048,7 @@ Teams build early quantum intuition, understanding when quantum acceleration wil
 
 ---
 
-### 50. How does the training teach AI Budget & Cost Limits Training alongside Local
+### 44. How does the training teach AI Budget & Cost Limits Training alongside Local
  LLM Cost Slashing?
 *Curriculum: Cost Governance · FAQ #40*  
 Financial sustainability is central to business AI success. We teach comprehensive AI FinOps
@@ -1265,14 +1071,14 @@ Engineering leadership gains total financial predictability over company-wide AI
 
 ---
 
-### 51. What is the standard engagement duration and included support guarantee for
- business and personal AI bookings?
+### 45. What is the standard engagement duration and included support guarantee for
+ AI training bookings?
 *Engagement:
  Guaranteed Duration · FAQ #43*  
 Every service engagement is governed by an explicit duration and included support guarantee tailored
- to organizational scale (with founder-led Flagship intake capped at 2 flagship cohorts per quarter):
+ to teams and individuals (with founder-led Flagship intake capped at 2 flagship cohorts per quarter):
 
-- Flagship Business AI Training ($1,000 / $750 / $500 / $500 / $250 / Custom USD): Strictly 30 days of live intensive
+- AI Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): Strictly 30 days of live intensive
  training AND
  30 calendar days of included support (2 calendar months (includes weekends as holidays), 4 hours per day Mon-Fri, 120 live
  training
@@ -1281,24 +1087,19 @@ Every service engagement is governed by an explicit duration and included suppor
  Production Handover & Apache 2.0 Licensing,
  followed by 30 calendar days ($0 extra charge) of technical assistance and doubt resolution.
 
-- Flagship Personal AI Training ($1,000 / $750 / $500 / $500 / $250 / Custom USD): Strictly 30 days of intensive Personal
- training
- drawing on the full 16-service catalogue AND 30 calendar days of included daily work support
- (2 calendar months (includes weekends as holidays), 4 hours per day Mon-Fri, 120 live training hours total) covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
-
 - Individual Pick Services ($100 / $75 / $50 / $50 / $25 / Custom USD): Strictly 5 days of intensive live training AND
  5 days of included support (10 days total coverage, 4 hours per day Mon-Fri, 20 live training
- hours total), covering up to 10 participants (+$100 per extra seat, max 20) for both Business and Personal picks, with extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD.
+ hours total), covering up to 10 participants (+$100 per extra seat, max 20), with extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD.
 
-- Free Concurrency: All business services and programs can freely overlap or run
+- Free Concurrency: All services and programs can freely overlap or run
  concurrently
- according to your exact business velocity.
+ according to your exact velocity.
 
-This dual guarantee ensures neither businesses nor solo founders ever face implementation stall.
+This guarantee ensures neither businesses nor solo founders ever face implementation stall.
 
 ---
 
-### 52. Can clients run multiple AI services concurrently or freely overlap different
+### 46. Can clients run multiple AI services concurrently or freely overlap different
  training programs?
 *Engagement:
  Free Overlapping · FAQ #44*  
@@ -1321,7 +1122,7 @@ We tailor overlapping execution tracks so your organization realizes compounding
 
 ---
 
-### 53. How does free service overlapping work when customizing delivery for different
+### 47. How does free service overlapping work when customizing delivery for different
  teams across an organization?
 *Customization: Multi-Team Overlap · FAQ #45*  
 Different cohorts across a business have fundamentally different enablement objectives. Our modular
@@ -1341,7 +1142,7 @@ Multi-track overlapping ensures that every department transforms synchronously w
 
 ---
 
-### 54. What is the Apache 2.0 license, and why are all deliverables released under it?
+### 48. What is the Apache 2.0 license, and why are all deliverables released under it?
 *Licensing:
  Apache 2.0 · FAQ #54*  
 The Apache License, Version 2.0 (Apache 2.0) is an industry-standard, permissive
@@ -1368,7 +1169,7 @@ Every asset delivered during client training is released under Apache 2.0 for ma
 
 ---
 
-### 55. Can clients, teams, or independent builders resell or monetize the code, guides,
+### 49. Can clients, teams, or independent builders resell or monetize the code, guides,
  and training materials?
 *Licensing: Commercial &
  Reselling · FAQ #55*  
@@ -1396,7 +1197,7 @@ You have full commercial freedom to turn training assets into profitable busines
 
 ---
 
-### 56. How does the Apache 2.0 license apply to internal reuse across business
+### 50. How does the Apache 2.0 license apply to internal reuse across business
  departments and global teams?
 *Licensing:
  Business Internal Reuse · FAQ #56*  
@@ -1424,7 +1225,7 @@ Your organization gains permanent, internal sovereignty to train teams and deplo
 
 ---
 
-### 57. How are confidential business codebases, data privacy, and IP rights protected?
+### 51. How are confidential business codebases, data privacy, and IP rights protected?
 *Governance: Security & IP · FAQ #41*  
 We adhere to strict, uncompromising business security protocols designed to satisfy legal and
  regulatory audits:
@@ -1447,7 +1248,7 @@ Your proprietary data, confidential schemas, and competitive secrets remain stri
 
 ---
 
-### 58. How does an organization or individual book a training engagement?
+### 52. How does an organization or individual book a training engagement?
 *Engagement:
  Onboarding · FAQ #42*  
 Booking an engagement follows a straightforward, rapid 3-step onboarding workflow:
@@ -1466,7 +1267,7 @@ Inquire today to secure your team's preferred cohort dates (Flagship intake is c
 
 ---
 
-### 59. What does the Google Gemini curriculum cover across Basic and Advanced business
+### 53. What does the Google Gemini curriculum cover across Basic and Advanced business
  training?
 *Curriculum:
  Google Gemini Suite · FAQ #57*  
@@ -1494,7 +1295,7 @@ Learners gain complete operational proficiency across Google's entire production
 
 ---
 
-### 60. How does Deep Research and Gemini Notebook transform business market intelligence
+### 54. How does Deep Research and Gemini Notebook transform business market intelligence
  and executive research?
 *Intelligence: Deep Research &
  Notebook · FAQ #58*  
@@ -1521,7 +1322,7 @@ Executive leadership and analyst teams compress weeks of manual research into mi
 
 ---
 
-### 61. How does Google Antigravity IDE transform full-stack engineering and multi-agent
+### 55. How does Google Antigravity IDE transform full-stack engineering and multi-agent
  development?
 *Development: Antigravity IDE · FAQ #59*  
 Google Antigravity IDE represents the next evolutionary leap beyond passive autocomplete: an
@@ -1546,7 +1347,7 @@ Engineering teams transition from writing every line of boilerplate to directing
 
 ---
 
-### 62. How can engineering teams leverage Google AI Studio context caching and
+### 56. How can engineering teams leverage Google AI Studio context caching and
  structured outputs for production systems?
 *Architecture: Google AI Studio · FAQ #60*  
 Google AI Studio provides business developer controls for prototyping, optimizing, and deploying
@@ -1570,7 +1371,7 @@ Teams build deterministic business integrations with predictable latency, high r
 
 ---
 
-### 63. What is Claude Code CLI, and how does it accelerate business software
+### 57. What is Claude Code CLI, and how does it accelerate business software
  development?
 *Tooling:
  Claude Code CLI · FAQ #61*  
@@ -1594,7 +1395,7 @@ Developers cut routine boilerplate and debugging cycles by more than 50% while m
 
 ---
 
-### 64. What is the Model Context Protocol (MCP), and why is it essential for business AI
+### 58. What is the Model Context Protocol (MCP), and why is it essential for business AI
  integrations?
 *Protocol:
  Model Context Protocol (MCP) · FAQ #62*  
@@ -1619,7 +1420,7 @@ We train your engineering team to architect, secure, and deploy custom MCP serve
 
 ---
 
-### 65. How does Claude multi-agent orchestration work for complex, mission-critical
+### 59. How does Claude multi-agent orchestration work for complex, mission-critical
  business processes?
 *Architecture: Multi-Agent Swarms · FAQ #63*  
 Single-agent workflows fail when tasks exceed context boundaries or require specialized separation of
@@ -1642,7 +1443,7 @@ Organizations deploy resilient, high-volume autonomous workflows capable of hand
 
 ---
 
-### 66. How does Claude prompt caching reduce recurring API costs and latency in
+### 60. How does Claude prompt caching reduce recurring API costs and latency in
  production deployments?
 *Economics:
  Claude Prompt Caching · FAQ #64*  

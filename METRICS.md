@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-11-30 07:43:58 UTC` | Branch: `main` | Head Commit: `0be70e1`
+> **Automated Status Report** | Generated on `2026-12-03 22:41:34 UTC` | Branch: `main` | Head Commit: `0e4fc06`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -10,15 +10,15 @@
 
 | Metric | Count | Details |
 | :--- | :--- | :--- |
-| **Total Tracked Files** | **561** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **184,627** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **167,666** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **5,364** | In-code and architectural documentation |
-| **Blank / Spacing Lines** | **11,597** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **20.77 MB (21,776,956 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **432,191 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **603** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-11-30** | Subject: "Final Changes" |
+| **Total Tracked Files** | **504** | Fully tracked Git artifacts |
+| **Total Lines of Source Code & Content** | **159,407** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **143,630** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **4,895** | In-code and architectural documentation |
+| **Blank / Spacing Lines** | **10,882** | Code formatting and structural layout |
+| **Total Repository Size (Tracked Assets)** | **18.75 MB (19,664,369 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **382,147 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **604** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-11-30** | Subject: "Gold borders for tech stack" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,15 +27,15 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 98 | 119,566 | 9.80 MB (10,280,294 bytes) | Production static web pages, services, frameworks & guides |
-| **CSS Stylesheets** | 16 | 12,403 | 289.92 KB (296,873 bytes) | Design tokens, animations, responsive layout & themes |
-| **JavaScript Scripts** | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | Client-side interactivity, search, filter & components |
-| **Python Tooling** | 40 | 11,288 | 511.69 KB (523,970 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 155 | 16,101 | 1.11 MB (1,164,724 bytes) | Project documentation, sync mirrors, guidelines & rules |
-| **JSON Schemas & Data** | 119 | 13,610 | 623.04 KB (637,990 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
+| **HTML Documents** | 81 | 98,084 | 8.00 MB (8,385,425 bytes) | Production static web pages, services, frameworks & guides |
+| **CSS Stylesheets** | 15 | 12,085 | 281.58 KB (288,338 bytes) | Design tokens, animations, responsive layout & themes |
+| **JavaScript Scripts** | 33 | 11,577 | 3.70 MB (3,883,753 bytes) | Client-side interactivity, search, filter & components |
+| **Python Tooling** | 40 | 11,267 | 509.62 KB (521,846 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
+| **Markdown Documentation** | 135 | 15,353 | 1.07 MB (1,117,811 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **JSON Schemas & Data** | 100 | 10,961 | 489.15 KB (500,886 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
 | **Vector SVG Icons & Graphics** | 46 | 80 | 128.05 KB (131,128 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 37 | 0 | 4.06 MB (4,259,892 bytes) | Optimized feature hero graphics, social cards & assets |
-| **Config & Metadata** | 17 | 0 | 583.99 KB (598,010 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
+| **Config & Metadata** | 17 | 0 | 561.81 KB (575,290 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
 
 ---
 
@@ -43,23 +43,23 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 98 | 119,566 | 9.80 MB (10,280,294 bytes) | 17.5% |
-| `.md` | 155 | 16,101 | 1.11 MB (1,164,724 bytes) | 27.6% |
-| `.json` | 119 | 13,610 | 623.04 KB (637,990 bytes) | 21.2% |
-| `.css` | 16 | 12,403 | 289.92 KB (296,873 bytes) | 2.9% |
-| `.js` | 33 | 11,579 | 3.70 MB (3,884,075 bytes) | 5.9% |
-| `.py` | 40 | 11,288 | 511.69 KB (523,970 bytes) | 7.1% |
-| `.svg` | 46 | 80 | 128.05 KB (131,128 bytes) | 8.2% |
-| `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 3.2% |
-| `.png` | 12 | 0 | 1.28 MB (1,339,427 bytes) | 2.1% |
-| `.jpg` | 5 | 0 | 988.42 KB (1,012,141 bytes) | 0.9% |
+| `.html` | 81 | 98,084 | 8.00 MB (8,385,425 bytes) | 16.1% |
+| `.md` | 135 | 15,353 | 1.07 MB (1,117,811 bytes) | 26.8% |
+| `.css` | 15 | 12,085 | 281.58 KB (288,338 bytes) | 3.0% |
+| `.js` | 33 | 11,577 | 3.70 MB (3,883,753 bytes) | 6.5% |
+| `.py` | 40 | 11,267 | 509.62 KB (521,846 bytes) | 7.9% |
+| `.json` | 100 | 10,961 | 489.15 KB (500,886 bytes) | 19.8% |
+| `.svg` | 46 | 80 | 128.05 KB (131,128 bytes) | 9.1% |
+| `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 3.6% |
+| `.png` | 12 | 0 | 1.28 MB (1,339,427 bytes) | 2.4% |
+| `.jpg` | 5 | 0 | 988.42 KB (1,012,141 bytes) | 1.0% |
 | `.csv` | 1 | 0 | 443.64 KB (454,284 bytes) | 0.2% |
 | `.jpeg` | 1 | 0 | 152.39 KB (156,047 bytes) | 0.2% |
-| `.xml` | 2 | 0 | 53.20 KB (54,474 bytes) | 0.4% |
-| `.txt` | 4 | 0 | 49.62 KB (50,810 bytes) | 0.7% |
+| `.xml` | 2 | 0 | 41.40 KB (42,398 bytes) | 0.4% |
+| `.txt` | 4 | 0 | 39.22 KB (40,166 bytes) | 0.8% |
 | `.docx` | 2 | 0 | 28.83 KB (29,519 bytes) | 0.4% |
 | `.ico` | 1 | 0 | 6.74 KB (6,899 bytes) | 0.2% |
-| `[no extension]` | 6 | 0 | 6.28 KB (6,434 bytes) | 1.1% |
+| `[no extension]` | 6 | 0 | 6.28 KB (6,434 bytes) | 1.2% |
 | `.yml` | 1 | 0 | 1.91 KB (1,951 bytes) | 0.2% |
 | `.webmanifest` | 1 | 0 | 538 bytes | 0.2% |
 
@@ -70,25 +70,25 @@
 | Metric | Measurement | Architecture Details |
 | :--- | :--- | :--- |
 | **CSS Media Queries (`@media`)** | **83** | Ultra-responsive breakpoints for mobile, tablet, desktop |
-| **CSS Rule Blocks** | **1,677** | Modular selector rules across all stylesheets |
-| **CSS Design Tokens (`--var`)** | **90** | Standardized color palettes, typography, spacing & radii |
-| **FAQ Question Cards** | **198** | Rich searchable & filterable accordion cards |
-| **Primary Headings (`<h1>`)** | **93** | Strict single-H1 semantic hierarchy per page |
-| **Secondary Section Headings (`<h2>`)** | **945** | Structural topic subdivisions |
-| **Card & Item Headings (`<h3>`)** | **433** | Individual service, question, and feature cards |
-| **Call-to-Action (CTA) Modules** | **107** | Standardized CTAs with Free LinkedIn Consultation rule |
-| **Canonical Links Configured** | **92** | 100% SEO canonical URL coverage across public pages |
-| **Open Graph Meta Tags** | **643** | Social preview cards across Twitter/LinkedIn/Facebook |
-| **Structured Data Blocks (JSON-LD)** | **93** | Schema.org FAQPage, Service, Person, Organization schemas |
+| **CSS Rule Blocks** | **1,645** | Modular selector rules across all stylesheets |
+| **CSS Design Tokens (`--var`)** | **75** | Standardized color palettes, typography, spacing & radii |
+| **FAQ Question Cards** | **180** | Rich searchable & filterable accordion cards |
+| **Primary Headings (`<h1>`)** | **76** | Strict single-H1 semantic hierarchy per page |
+| **Secondary Section Headings (`<h2>`)** | **783** | Structural topic subdivisions |
+| **Card & Item Headings (`<h3>`)** | **406** | Individual service, question, and feature cards |
+| **Call-to-Action (CTA) Modules** | **89** | Standardized CTAs with Free LinkedIn Consultation rule |
+| **Canonical Links Configured** | **75** | 100% SEO canonical URL coverage across public pages |
+| **Open Graph Meta Tags** | **524** | Social preview cards across Twitter/LinkedIn/Facebook |
+| **Structured Data Blocks (JSON-LD)** | **76** | Schema.org FAQPage, Service, Person, Organization schemas |
 
 ---
 
 ## 5. Web Page Taxonomy & Sitemap Distribution
 
-- **Total Public HTML Pages**: **98**
-- **Core Landing & Portal Pages**: **30** (`404.html`, `all-business-services.html`, `all-personal-services.html`, `article-footers/article-footer_dark.html`, `articles.html`, `contact.html`, `expertise.html`, `faqs.html`, `footer.html`, `google43d90cf6a204dc6d.html`, `guarantees.html`, `header.html`, `index.html`, `mermaid.html`, `parity-pricing.html`, `portfolio/ai-roi-simulator.html`, `portfolio/enterprise-ai-gateway.html`, `portfolio/enterprise-data-guard.html`, `portfolio/ferrum-cpu.html`, `portfolio/ferrum-gpu.html`, `portfolio/the-intelligence-repository.html`, `portfolio/valkyrie-studio.html`, `pricing.html`, `pricing/pricing-tier-1-usa-uk-eu-100.html`, `pricing/pricing-tier-2-brazil-malaysia-75.html`, `pricing/pricing-tier-3-india-egypt-50.html`, `pricing/pricing-tier-4-tech-startups-50.html`, `pricing/pricing-tier-5-colleges-non-profits-25.html`, `pricing/pricing-tier-6-crisis-affected-10.html`, `writing.html`)
+- **Total Public HTML Pages**: **81**
+- **Core Landing & Portal Pages**: **29** (`404.html`, `all-business-services.html`, `article-footers/article-footer_dark.html`, `articles.html`, `contact.html`, `expertise.html`, `faqs.html`, `footer.html`, `google43d90cf6a204dc6d.html`, `guarantees.html`, `header.html`, `index.html`, `mermaid.html`, `parity-pricing.html`, `portfolio/ai-roi-simulator.html`, `portfolio/enterprise-ai-gateway.html`, `portfolio/enterprise-data-guard.html`, `portfolio/ferrum-cpu.html`, `portfolio/ferrum-gpu.html`, `portfolio/the-intelligence-repository.html`, `portfolio/valkyrie-studio.html`, `pricing.html`, `pricing/pricing-tier-1-usa-uk-eu-100.html`, `pricing/pricing-tier-2-brazil-malaysia-75.html`, `pricing/pricing-tier-3-india-egypt-50.html`, `pricing/pricing-tier-4-tech-startups-50.html`, `pricing/pricing-tier-5-colleges-non-profits-25.html`, `pricing/pricing-tier-6-crisis-affected-10.html`, `writing.html`)
 - **Business AI Training Services (`business-services/`)**: **16** (Full enterprise curriculum, lead gen, agent orchestration, and architecture deep-dives)
-- **Personal AI Training Services (`personal-services/`)**: **16** (1-on-1 private acceleration, career transformation, continuous learning, and agentic workflows)
+- **Personal AI Training Services (`personal-services/`)**: **0** (1-on-1 private acceleration, career transformation, continuous learning, and agentic workflows)
 - **Claude Guides & Frameworks (`claude/`)**: **18** (Claude Code, Cowork, Skills, MCP, Orchestration, Plugins, Science, Local LLMs, Features)
 - **Google AI & Gemini Guides (`google/`)**: **18** (Gemini 101, Antigravity IDE, Studio, Deep Research, Spark, Gemma, Desktop, Multimodal Models)
 
@@ -133,9 +133,9 @@
 ## 8. HTML UI Verification Suite Summary (`tests/test_html_ui.py`)
 
 - **Framework**: `BeautifulSoup4 + lxml (unittest)`
-- **Pages Scanned**: **85 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `11.68s`, Status: **PASSED**)
-- **Last Verified**: `2026-11-30 07:40:24 UTC`
+- **Pages Scanned**: **68 HTML pages**
+- **Summary**: **105 / 105 PASSED** (`0` failures, `7.58s`, Status: **PASSED**)
+- **Last Verified**: `2026-12-03 22:40:34 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |

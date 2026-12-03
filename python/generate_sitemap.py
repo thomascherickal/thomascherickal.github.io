@@ -29,7 +29,6 @@ CORE_ORDER = [
     "faqs.html",
     "guarantees.html",
     "all-business-services.html",
-    "all-personal-services.html",
 ]
 
 
@@ -99,8 +98,7 @@ def generate_sitemap():
     sections = [
         ("Core Navigation Pages", discover_core_html()),
         ("Purchasing Power Parity Pricing Tier Pages", discover_dir_html("pricing")),
-        ("Business AI Transformation Service Pages", discover_dir_html("business-services")),
-        ("Personal AI Training Service Pages", discover_dir_html("personal-services")),
+        ("AI Transformation Service Pages", discover_dir_html("business-services")),
         ("Claude Engineering Guide Pages", discover_dir_html("claude-training")),
         ("Google Gemini Engineering Guide Pages", discover_dir_html("gemini-training")),
         ("Portfolio Project Pages", discover_dir_html("portfolio")),

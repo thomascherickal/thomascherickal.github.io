@@ -129,15 +129,11 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 - **No Automatic Commit and Push on Every Change**: Do NOT commit or push automatically on every individual edit or change. Only commit or push when the user explicitly requests it or when a complete multi-step task is fully concluded and ready for version control. Unrequested incremental commits and pushes must not be executed.
 
 ## Practice Pricing, Payment Structure & Licensing Rules
-- **Business AI Training Flagship**:
+- **AI Training Flagship (Teams & Individuals)**:
   - Base price: **$1000 USD** for **2 calendar months** (30 days live engineering training + 30 calendar days dedicated support; weekends are holidays).
   - Includes up to 10 participants. Extra seats are **$100 USD per seat** after 10 participants, up to a strict maximum of 20 seats (scaled by Purchasing Power Parity).
-- **Personal AI Training Flagship**:
-  - Base price: **$1000 USD** for **2 calendar months** (30 days live Personal Training + 30 calendar days dedicated support; weekends are holidays).
-  - Includes up to 10 participants. Extra seats are **$100 USD per seat** after 10 participants, up to a strict maximum of 20 seats (scaled by Purchasing Power Parity).
-- **Service Picks (Business & Personal)**:
-  - **Business Service Training**: **$100 USD** base for **10 seats included**, with additional seats at **$100 USD per seat** up to a maximum of 20 seats (5 days live training + 5 days support, scaled by Purchasing Power Parity).
-  - **Personal Service Training**: **$100 USD** base for **10 seats included**, with additional seats at **$100 USD per seat** up to a maximum of 20 seats (5 days live training + 5 days support, scaled by Purchasing Power Parity).
+- **Individual Service Picks (Teams & Individuals)**:
+  - **Individual Service Training**: **$100 USD** base for **10 seats included**, with additional seats at **$100 USD per seat** up to a maximum of 20 seats (5 days live training + 5 days support, scaled by Purchasing Power Parity).
 - **Capacity, SLA & Tier Precedence**:
   - **Quarterly Flagship Cap**: Strict cap of **2 flagship cohorts per quarter** (`capacity.flagship_cohorts_per_quarter: 2`).
   - **Contact Reply SLA**: Canonical response window is **within one week** (`contact.direct_communication.reply_sla`).
@@ -162,8 +158,8 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 - **High-Quality Training Material & Apache 2.0 Licensing**:
   - All high-quality training materials, curriculum documents, architectural guides, and custom client code are licensed under the **Apache 2.0 license**, permitting commercial use, internal deployment, resale, and relicensing with attribution.
 - **Support Period Pricing (Included at Zero Charge)**:
-  - **Flagship Support (Business & Personal)**: Strictly **$0 charge** for the 30 days dedicated support period. All support is 100% included and fully covered by the **$1,000 USD** flagship price and its scaled Purchasing Power Parity (PPP) tiers.
-  - **Individual Services Support (Business & Personal)**: Strictly **$0 charge** for the 5 days dedicated support period. All support is 100% included and fully covered by the **$100 USD** individual service price and its scaled Purchasing Power Parity (PPP) tiers.
+  - **Flagship Support**: Strictly **$0 charge** for the 30 days dedicated support period. All support is 100% included and fully covered by the **$1,000 USD** flagship price and its scaled Purchasing Power Parity (PPP) tiers.
+  - **Individual Services Support**: Strictly **$0 charge** for the 5 days dedicated support period. All support is 100% included and fully covered by the **$100 USD** individual service price and its scaled Purchasing Power Parity (PPP) tiers.
   - **No Extra Invoicing**: Support periods involve zero extra invoicing or payments beyond the completed 10 milestone installments of training.
   - **Everything Covered**: The entire engagement (training plus dedicated support) is fully covered by the $1,000 USD flagship rate and $100 USD individual service rate across all parity tiers.
 
@@ -171,7 +167,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 - **ALWAYS use `python3 python/delete_page.py <path_or_filename>`** whenever deleting an HTML page or guide from the website.
 - **Never simply delete the `.html` file with `rm`**: Doing so leaves behind orphaned schemas in `schema/`, markdown files in `md-html-sync/`, tracking entries in `md-html-sync/.sync-state.json`, and links in `header.html` or `sitemap.xml`, which can cause sync conflicts or resurrection.
 - The `delete_page.py` utility automatically cleans:
-  1. The HTML page from its folder (`google/`, `claude/`, `business-services/`, `personal-services/`, or root).
+  1. The HTML page from its folder (`google/`, `claude/`, `business-services/`, or root).
   2. The corresponding schema file under `schema/`.
   3. The Markdown mirror file under `md-html-sync/`.
   4. The tracking cache entry in `md-html-sync/.sync-state.json`.
@@ -183,7 +179,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 - **Tracked in Source Control (Included in Git)**: The `data/` directory is tracked in Git (never listed in `.gitignore`). All files within `data/*.json` are included in commits, pushes, and clones, ensuring authoritative project knowledge is versioned and preserved across repository clones.
 - **Strict Read-Only to Source Control Operations**: The `data/` directory is strictly read-only against all source control commands, scripts, and automated tooling. Commands from source control do not touch the `data/` directory. The `data/` directory is included in commits, pushes, and clones, but NEVER in reverts, rebase, resets, merges, checkouts, or other source control commands that could alter, undo, or overwrite user edits.
 - **Direct User Editing Only**: Only direct manual editing by the user works. No file in any other folder, no script, and no source control command is permitted to undo, overwrite, or modify the contents of the `data/` directory.
-- **Authoritative Data Directory (`data/*.json`)**: All JSON files residing in `data/*.json` (`pricing.json`, `tiers.json`, `business-services.json`, `personal-services.json`, `config.json`, `publications.json`, `faqs.json`, `gemini.json`, `claude.json`) model the authoritative data specified by `GEMINI.md`.
+- **Authoritative Data Directory (`data/*.json`)**: All JSON files residing in `data/*.json` (`pricing.json`, `tiers.json`, `business-services.json`, `config.json`, `publications.json`, `faqs.json`, `gemini.json`, `claude.json`) model the authoritative data specified by `GEMINI.md`.
 - **Strict One-Way Data Propagation**: Data flows strictly outward in one direction: `data/*.json` -> `python/ssot/render.py` & `export_site_data.py` -> HTML / JS / Markdown / Schema files. Reverse writes, automatic modifications, or overwriting of `data/*.json` files by sync scripts or testing suites are strictly forbidden.
 - **Test Isolation & Sandbox Execution**: Tests that simulate or verify changes to data must never mutate repository files under `data/*.json`. Such tests must operate within isolated temporary sandboxes (e.g. `tempfile.mkdtemp()`).
 - **Pre-Test and Post-Test SHA-256 Integrity Verification**: `python/run_tests.py` computes cryptographic SHA-256 hashes of all `data/*.json` files prior to test execution and validates them immediately following execution. If any file in `data/` is altered, mutated, or created, the test suite aborts with exit code 1.
@@ -192,8 +188,8 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 ## New Files & Source Control Integrity Rule
 - **Mandatory Pricing & PPP Parity Audit**: Whenever any new file (HTML, Markdown, script, or documentation) is created, updated, or added to source control:
   - All pricing mentions, rates, and Purchasing Power Parity (PPP) numbers across all 6 tiers must strictly conform to the authoritative figures specified in `GEMINI.md` and `data/pricing.json`.
-  - Flagships must be specified at **$1000 USD** for **2 calendar months** (30 days live + 30 calendar days dedicated support), with 10 seats included and additional seats at **$100 USD per seat** up to 20 seats max for both Business and Personal Flagships (scaled by Purchasing Power Parity).
-  - Service picks (Business & Personal) must be specified at **$100 USD** base rate for **10 seats included**, with additional seats at **$100 USD per seat** up to 20 seats max (covering 5 days live + 5 days dedicated support, scaled by Purchasing Power Parity).
+  - Flagships must be specified at **$1000 USD** for **2 calendar months** (30 days live + 30 calendar days dedicated support), with 10 seats included and additional seats at **$100 USD per seat** up to 20 seats max (scaled by Purchasing Power Parity).
+  - Service picks must be specified at **$100 USD** base rate for **10 seats included**, with additional seats at **$100 USD per seat** up to 20 seats max (covering 5 days live + 5 days dedicated support, scaled by Purchasing Power Parity).
   - Advance deposit must strictly be **$0 upfront** (never corrupted strings or omitted dollar signs).
   - The 6 PPP tiers must explicitly reflect: Tier 1 ($1000), Tier 2 ($750), Tier 3 ($500), Tier 4 ($500), Tier 5 ($250), Tier 6 (Custom).
   - Must strictly preserve zero emojis and zero em-dashes.

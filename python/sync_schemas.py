@@ -104,8 +104,7 @@ def sync_html_to_schemas(check_only: bool = False, verbose: bool = False) -> dic
     groups = [
         ("Core Pages", sorted([f for f in REPO_DIR.glob("*.html")])),
         ("Pricing Tiers", sorted([f for f in (REPO_DIR / "pricing").glob("*.html")])),
-        ("Business Services", sorted([f for f in (REPO_DIR / "business-services").glob("*.html")])),
-        ("Personal Services", sorted([f for f in (REPO_DIR / "personal-services").glob("*.html")])),
+        ("AI Services", sorted([f for f in (REPO_DIR / "business-services").glob("*.html")])),
         ("Gemini Training", sorted([f for f in (REPO_DIR / "gemini-training").glob("*.html")])),
         ("Claude Training", sorted([f for f in (REPO_DIR / "claude-training").glob("*.html")])),
         ("Portfolio Projects", sorted([f for f in (REPO_DIR / "portfolio").glob("*.html")])),

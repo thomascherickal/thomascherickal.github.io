@@ -230,8 +230,8 @@ class TestHTMLUISuite(unittest.TestCase):
     # --- 1. Document Shell, Charset, SEO & Meta UI ---
 
     def test_01_all_html_pages_discovered(self):
-        """Verifies the HTML UI suite covers all 80+ standalone website pages."""
-        self.assertGreaterEqual(len(self.pages), 80, f"Expected >= 80 HTML pages, found {len(self.pages)}")
+        """Verifies the HTML UI suite covers all 60+ standalone website pages."""
+        self.assertGreaterEqual(len(self.pages), 60, f"Expected >= 60 HTML pages, found {len(self.pages)}")
 
     def test_02_document_shell_and_seo_meta_tags(self):
         """Verifies DOCTYPE, lang='en', viewport, title, meta description, and canonical URL on all pages."""
@@ -285,7 +285,6 @@ class TestHTMLUISuite(unittest.TestCase):
             "faqs.html",
             "contact.html",
             "all-business-services.html",
-            "all-personal-services.html",
         ]
         failures = []
         for rel in interactive:
@@ -463,8 +462,6 @@ class TestHTMLUISuite(unittest.TestCase):
         """Verifies pricing.html contains all required interactive pricing calculator and payment schedule DOM IDs."""
         soup = self.soups["pricing.html"]
         required_ids = [
-            "btn-mode-business",
-            "btn-mode-individual",
             "calc-package",
             "calc-tier-badge",
             "calc-participants",
@@ -567,22 +564,17 @@ class TestHTMLUISuite(unittest.TestCase):
         self.assertIsNotNone(submit, "contact.html form missing submit button")
 
     def test_29_service_directory_pages_list_all_services(self):
-        """Verifies all-business-services.html and all-personal-services.html link to all 16 services each."""
+        """Verifies all-business-services.html links to all 16 AI services."""
         biz_links = [
             a["href"] for a in self.soups["all-business-services.html"].find_all("a", href=True)
             if "business-services/business-service-" in a["href"]
         ]
-        pers_links = [
-            a["href"] for a in self.soups["all-personal-services.html"].find_all("a", href=True)
-            if "personal-services/personal-service-" in a["href"]
-        ]
-        self.assertGreaterEqual(len(set(biz_links)), 16, f"Expected 16 business service links, found {len(set(biz_links))}")
-        self.assertGreaterEqual(len(set(pers_links)), 16, f"Expected 16 personal service links, found {len(set(pers_links))}")
+        self.assertGreaterEqual(len(set(biz_links)), 16, f"Expected 16 service links, found {len(set(biz_links))}")
 
     def test_30_all_service_pages_include_pricing_and_linkedin_links(self):
-        """Verifies all 32 business and personal service pages link to pricing.html and LinkedIn consultation."""
-        service_pages = [p for p in self.pages if p.startswith(("business-services/", "personal-services/"))]
-        self.assertEqual(len(service_pages), 32, f"Expected 32 service pages, found {len(service_pages)}")
+        """Verifies all 16 service pages link to pricing.html and LinkedIn consultation."""
+        service_pages = [p for p in self.pages if p.startswith("business-services/")]
+        self.assertEqual(len(service_pages), 16, f"Expected 16 service pages, found {len(service_pages)}")
         failures = []
         for rel in service_pages:
             hrefs = " ".join(a.get("href", "") for a in self.soups[rel].find_all("a", href=True))
@@ -620,7 +612,7 @@ class TestHTMLUISuite(unittest.TestCase):
                         failures.append(f"{rel}: JSON-LD #{idx+1} missing @context")
                 except json.JSONDecodeError as exc:
                     failures.append(f"{rel}: JSON-LD #{idx+1} invalid JSON ({exc})")
-        self.assertGreater(total_blocks, 75)
+        self.assertGreater(total_blocks, 60)
         self.assertEqual(failures, [], "JSON-LD parse errors:\n" + "\n".join(failures[:15]))
 
     def test_33_local_stylesheets_and_scripts_exist_on_disk(self):
@@ -1065,7 +1057,7 @@ class TestHTMLUISuite(unittest.TestCase):
             1 for soup in self.soups.values()
             if any("components.js" in (s.get("src") or "") for s in soup.find_all("script", src=True))
         )
-        self.assertGreaterEqual(loaded, 80, f"Expected >= 80 pages loading components.js, found {loaded}")
+        self.assertGreaterEqual(loaded, 60, f"Expected >= 60 pages loading components.js, found {loaded}")
 
     def test_70_training_guides_load_article_stylesheet(self):
         """Verifies all 36 Claude and Gemini training guides load article.css for uniform typography."""
@@ -1156,16 +1148,15 @@ class TestHTMLUISuite(unittest.TestCase):
     # --- 14. Expanded Service Pages & Directories Tests ---
 
     def test_80_business_and_personal_services_have_16_pages_each(self):
-        """Verifies exact 1-to-1 parity of 16 business service pages and 16 personal service pages."""
+        """Verifies exactly 16 unified service pages exist and personal-services/ is removed."""
         biz = sorted(p.replace("business-services/business-service-", "") for p in self.pages if p.startswith("business-services/"))
-        pers = sorted(p.replace("personal-services/personal-service-", "") for p in self.pages if p.startswith("personal-services/"))
+        pers = [p for p in self.pages if p.startswith("personal-services/")]
         self.assertEqual(len(biz), 16)
-        self.assertEqual(len(pers), 16)
-        self.assertEqual(biz, pers, "Business and personal service slug lists diverged")
+        self.assertEqual(len(pers), 0, "personal-services/ must be completely removed")
 
     def test_81_all_32_service_pages_render_hero_h1_and_cta_banner(self):
-        """Verifies every business and personal service page renders a single H1 and a CTA banner."""
-        service_pages = [p for p in self.pages if p.startswith(("business-services/", "personal-services/"))]
+        """Verifies every service page renders a single H1 and a CTA banner."""
+        service_pages = [p for p in self.pages if p.startswith("business-services/")]
         failures = []
         for rel in service_pages:
             soup = self.soups[rel]
@@ -1176,8 +1167,8 @@ class TestHTMLUISuite(unittest.TestCase):
         self.assertEqual(failures, [], "Service page hero/CTA failures:\n" + "\n".join(failures[:15]))
 
     def test_82_all_32_service_pages_link_to_contact_page(self):
-        """Verifies all 32 business and personal service pages include a link to contact.html."""
-        service_pages = [p for p in self.pages if p.startswith(("business-services/", "personal-services/"))]
+        """Verifies all 16 service pages include a link to contact.html."""
+        service_pages = [p for p in self.pages if p.startswith("business-services/")]
         failures = [rel for rel in service_pages if "contact.html" not in self.raw_html[rel]]
         self.assertEqual(failures, [], "Service pages missing contact.html link:\n" + "\n".join(failures[:15]))
 
@@ -1189,15 +1180,14 @@ class TestHTMLUISuite(unittest.TestCase):
         self.assertGreaterEqual(len(soup.find_all("h2")) + len(soup.find_all("h3")), 16)
 
     def test_84_personal_directory_renders_rich_service_cards(self):
-        """Verifies all-personal-services.html renders at least 16 distinct service cards/blocks."""
-        soup = self.soups["all-personal-services.html"]
-        links = {a["href"] for a in soup.find_all("a", href=True) if "personal-service-" in a["href"]}
-        self.assertGreaterEqual(len(links), 16)
-        self.assertGreaterEqual(len(soup.find_all("h2")) + len(soup.find_all("h3")), 16)
+        """Verifies all-personal-services.html and personal-services/ are completely removed."""
+        self.assertNotIn("all-personal-services.html", self.soups)
+        self.assertFalse(os.path.exists(os.path.join(REPO_DIR, "all-personal-services.html")))
+        self.assertFalse(os.path.exists(os.path.join(REPO_DIR, "personal-services")))
 
     def test_85_all_32_service_pages_embed_json_ld_schema(self):
-        """Verifies every business and personal service page embeds at least one JSON-LD schema block."""
-        service_pages = [p for p in self.pages if p.startswith(("business-services/", "personal-services/"))]
+        """Verifies every service page embeds at least one JSON-LD schema block."""
+        service_pages = [p for p in self.pages if p.startswith("business-services/")]
         failures = [
             rel for rel in service_pages
             if not self.soups[rel].find("script", attrs={"type": "application/ld+json"})
