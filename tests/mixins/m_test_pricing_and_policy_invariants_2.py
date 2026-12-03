@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""
+test_pricing_and_policy_invariants.py - Authoritative Pricing, Milestone & Policy Invariant Tests.
+
+Verifies cross-repository consistency against data/*.json SSOT and GEMINI.md:
+1. All 4 offerings enforce max_seats == 20 with parity pricing on extra seats.
+2. Business & Personal Flagships include 10 seats ($1,000 base, +$100/extra seat).
+3. Business & Personal Service Picks include 1 seat ($100 base, +$100/extra seat).
+4. All 4 offerings use 10 equal 10% milestones (Days 5..50 Flagships, Days 1..10 Service Picks).
+5. Zero Charge Training Materials policy (Apache 2.0, not provided if training ends early).
+6. Zero regressions of removed phrases (Support Phase Day 15/30, Zero Charge Support Periods,
+   20% in Five, strictly 1 person only).
+
+Strict Repo Compliance: Zero emojis, zero em-dashes.
+"""
+
+import json
+import os
+import re
+import unittest
+
+REPO_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(REPO_DIR, "data")
+
+
+def load_json(name):
+    with open(os.path.join(DATA_DIR, name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def read_text(rel_path):
+    with open(os.path.join(REPO_DIR, rel_path), encoding="utf-8") as f:
+        return f.read()
+
+
+
+class TestPricingAndPolicyInvariantsMixin2:
+    def test_ten_equal_ten_percent_milestone_schedules(self):
+        """Verifies all unified offerings specify 10 milestones of 10% each with exact day spacing."""
+        ps = self.pricing["trust_and_payment_guarantees"]["payment_structure"]
+        self.assertEqual(ps["upfront_deposit_usd"], 0)
+        self.assertEqual(ps["installments_count"], 10)
+        self.assertEqual(ps["installment_percentage"], 10)
+
+        for oid in ("flagship-business-training",):
+            sched = self.offerings_by_id[oid]["payment_rules"]["milestone_schedule"]
+            self.assertEqual(len(sched), 10)
+            self.assertEqual([m["due_after_day"] for m in sched], [5, 10, 15, 20, 25, 30, 35, 40, 45, 50])
+            self.assertTrue(all(m["percentage"] == 10 for m in sched))
+
+        for oid in ("individual-service-business",):
+            sched = self.offerings_by_id[oid]["payment_rules"]["milestone_schedule"]
+            self.assertEqual(len(sched), 10)
+            self.assertEqual([m["due_after_day"] for m in sched], list(range(1, 11)))
+            self.assertTrue(all(m["percentage"] == 10 for m in sched))
+
+    def test_faqs_and_guarantees_json_reflect_ten_milestones_and_training_materials(self):
+        """Verifies data/faqs.json and data/guarantees.json reflect 10 milestones and Zero Charge Training Materials."""
+        inst = self.faqs["core_policies"]["installment_structure"]
+        self.assertEqual(len(inst["flagship_installments"]), 10)
+        self.assertEqual(len(inst["individual_service_installments"]), 10)
+
+        mat = self.faqs["core_policies"]["training_materials_licensing"]
+        self.assertEqual(mat["policy_name"], "Zero Charge Training Materials")
+        self.assertIn("Apache 2.0", mat["terms"])
+        self.assertIn("if the training ends early", mat["terms"])
+
+        pillar_titles = [p["title"] for p in self.guarantees["trust_pillars"]]
+        self.assertIn("Zero Charge Training Materials", pillar_titles)
+        self.assertNotIn("Zero Charge Dedicated Support Period", pillar_titles)
+
+    def test_no_deprecated_support_phase_rows_in_payment_schedule_js(self):
+        """Verifies payment-schedule.js has zero Day 15/30 support rows and uses 10x10% milestones."""
+        js = read_text("payment-schedule.js")
+        self.assertNotIn("Dedicated operational support through Day 15", js)
+        self.assertNotIn("Dedicated operational support through Day 30", js)
+        self.assertIn("milestoneCount: 10", js)
+        self.assertIn("milestonePercentage: 10", js)
+

@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-12-03 22:41:34 UTC` | Branch: `main` | Head Commit: `0e4fc06`
+> **Automated Status Report** | Generated on `2026-12-03 22:53:46 UTC` | Branch: `main` | Head Commit: `8013c9a`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -11,14 +11,14 @@
 | Metric | Count | Details |
 | :--- | :--- | :--- |
 | **Total Tracked Files** | **504** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **159,407** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **143,630** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **4,895** | In-code and architectural documentation |
-| **Blank / Spacing Lines** | **10,882** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **18.75 MB (19,664,369 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **382,147 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **604** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-11-30** | Subject: "Gold borders for tech stack" |
+| **Total Lines of Source Code & Content** | **157,281** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **141,906** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **4,801** | In-code and architectural documentation |
+| **Blank / Spacing Lines** | **10,574** | Code formatting and structural layout |
+| **Total Repository Size (Tracked Assets)** | **18.64 MB (19,542,440 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **382,538 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **605** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-12-04** | Subject: "Personal Services Removed" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,15 +27,15 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 81 | 98,084 | 8.00 MB (8,385,425 bytes) | Production static web pages, services, frameworks & guides |
+| **HTML Documents** | 81 | 98,257 | 8.00 MB (8,387,947 bytes) | Production static web pages, services, frameworks & guides |
 | **CSS Stylesheets** | 15 | 12,085 | 281.58 KB (288,338 bytes) | Design tokens, animations, responsive layout & themes |
 | **JavaScript Scripts** | 33 | 11,577 | 3.70 MB (3,883,753 bytes) | Client-side interactivity, search, filter & components |
-| **Python Tooling** | 40 | 11,267 | 509.62 KB (521,846 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 135 | 15,353 | 1.07 MB (1,117,811 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **Python Tooling** | 40 | 8,824 | 380.61 KB (389,741 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
+| **Markdown Documentation** | 135 | 15,497 | 1.07 MB (1,125,541 bytes) | Project documentation, sync mirrors, guidelines & rules |
 | **JSON Schemas & Data** | 100 | 10,961 | 489.15 KB (500,886 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
 | **Vector SVG Icons & Graphics** | 46 | 80 | 128.05 KB (131,128 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 37 | 0 | 4.06 MB (4,259,892 bytes) | Optimized feature hero graphics, social cards & assets |
-| **Config & Metadata** | 17 | 0 | 561.81 KB (575,290 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
+| **Config & Metadata** | 17 | 0 | 561.73 KB (575,214 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
 
 ---
 
@@ -43,12 +43,12 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 81 | 98,084 | 8.00 MB (8,385,425 bytes) | 16.1% |
-| `.md` | 135 | 15,353 | 1.07 MB (1,117,811 bytes) | 26.8% |
+| `.html` | 81 | 98,257 | 8.00 MB (8,387,947 bytes) | 16.1% |
+| `.md` | 135 | 15,497 | 1.07 MB (1,125,541 bytes) | 26.8% |
 | `.css` | 15 | 12,085 | 281.58 KB (288,338 bytes) | 3.0% |
 | `.js` | 33 | 11,577 | 3.70 MB (3,883,753 bytes) | 6.5% |
-| `.py` | 40 | 11,267 | 509.62 KB (521,846 bytes) | 7.9% |
 | `.json` | 100 | 10,961 | 489.15 KB (500,886 bytes) | 19.8% |
+| `.py` | 40 | 8,824 | 380.61 KB (389,741 bytes) | 7.9% |
 | `.svg` | 46 | 80 | 128.05 KB (131,128 bytes) | 9.1% |
 | `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 3.6% |
 | `.png` | 12 | 0 | 1.28 MB (1,339,427 bytes) | 2.4% |
@@ -59,7 +59,7 @@
 | `.txt` | 4 | 0 | 39.22 KB (40,166 bytes) | 0.8% |
 | `.docx` | 2 | 0 | 28.83 KB (29,519 bytes) | 0.4% |
 | `.ico` | 1 | 0 | 6.74 KB (6,899 bytes) | 0.2% |
-| `[no extension]` | 6 | 0 | 6.28 KB (6,434 bytes) | 1.2% |
+| `[no extension]` | 6 | 0 | 6.21 KB (6,358 bytes) | 1.2% |
 | `.yml` | 1 | 0 | 1.91 KB (1,951 bytes) | 0.2% |
 | `.webmanifest` | 1 | 0 | 538 bytes | 0.2% |
 
@@ -111,8 +111,8 @@
 | [`python/generate_favicons.py`](python/generate_favicons.py) | Dynamic multi-size favicon generator | Icon Resizer, Asset Pipeline |
 | [`python/generate_og_card.py`](python/generate_og_card.py) | OpenGraph social preview image generator | Pillow Compositor, Brand Styler |
 | [`python/hooks/post_edit_hook.py`](python/hooks/post_edit_hook.py) | IDE lifecycle hook triggering component updates on file modification | Hook Trigger, Event Dispatcher |
-| **Python Function Definitions** | **347 functions** across tooling scripts | Modular execution units |
-| **Python Class Definitions** | **11 classes** | Structured state containers |
+| **Python Function Definitions** | **177 functions** across tooling scripts | Modular execution units |
+| **Python Class Definitions** | **10 classes** | Structured state containers |
 
 ---
 
@@ -134,8 +134,8 @@
 
 - **Framework**: `BeautifulSoup4 + lxml (unittest)`
 - **Pages Scanned**: **68 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `7.58s`, Status: **PASSED**)
-- **Last Verified**: `2026-12-03 22:40:34 UTC`
+- **Summary**: **105 / 105 PASSED** (`0` failures, `6.45s`, Status: **PASSED**)
+- **Last Verified**: `2026-12-03 22:50:46 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
