@@ -3,7 +3,7 @@ type: module
 title: "Gemini Training Markdown Mirrors"
 description: "Synchronized Markdown mirrors for all Google Gemini and Gemma engineering guides in `gemini-training/`."
 tags: [md-html-sync, gemini-training, markdown]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Gemini Training Markdown Mirrors
@@ -15,7 +15,7 @@ Synchronized Markdown mirrors for all Google Gemini and Gemma engineering guides
 - **Path**: `/md-html-sync/gemini-training`
 - **Direct Files**: 20 (20 Markdown)
 - **Subdirectories**: 0
-- **Total Size**: 272.9 KB | **Text/Code Lines**: 3,795
+- **Total Size**: 273.1 KB | **Text/Code Lines**: 3,795
 - **Primary Workflow**: Synchronized automatically from `gemini-training/*.html` via `python3 python/md_html_sync.py`.
 
 ## Directory Role & Agent Invariants
@@ -41,13 +41,13 @@ Leaf directory (no child directories).
 | [`google-gemini-4-carbon.md`](google-gemini-4-carbon.md) | Markdown | 15.5 KB / 219L | Heading: "Gemini 4 Carbon: Deep Thinking & Long-Horizon Autonomous Agents"; 13 H2 section(s), 2,087 words |
 | [`google-gemini-4-helium.md`](google-gemini-4-helium.md) | Markdown | 14.3 KB / 204L | Heading: "Gemini Helium: The Next-Generation Flash-Lite Architecture Preview"; 13 H2 section(s), 1,953 words |
 | [`google-gemini-4-helix.md`](google-gemini-4-helix.md) | Markdown | 9.3 KB / 139L | Heading: "Gemini 4 Helix: High-Throughput Sparse Routing Architecture"; 12 H2 section(s), 1,202 words |
-| [`google-gemini-4-hydrogen.md`](google-gemini-4-hydrogen.md) | Markdown | 14.2 KB / 197L | Heading: "Gemini 4 Hydrogen: Fast Flash-Tier Foundation & High-Throughput Swarms"; 13 H2 section(s), 1,937 words |
+| [`google-gemini-4-hydrogen.md`](google-gemini-4-hydrogen.md) | Markdown | 14.3 KB / 197L | Heading: "Gemini 4 Hydrogen: Fast Flash-Tier Foundation & High-Throughput Swarms"; 13 H2 section(s), 1,937 words |
 | [`google-gemini-4-krypton.md`](google-gemini-4-krypton.md) | Markdown | 15.0 KB / 209L | Heading: "Gemini 4 Krypton: Next-Generation Frontier Architecture"; 13 H2 section(s), 1,937 words |
-| [`google-gemini-4-neon.md`](google-gemini-4-neon.md) | Markdown | 14.8 KB / 201L | Heading: "Gemini Neon: Reasoning, Coding, and 24/7 Agentic Assistants"; 12 H2 section(s), 2,020 words |
+| [`google-gemini-4-neon.md`](google-gemini-4-neon.md) | Markdown | 14.9 KB / 201L | Heading: "Gemini Neon: Reasoning, Coding, and 24/7 Agentic Assistants"; 12 H2 section(s), 2,020 words |
 | [`google-gemini-desktop.md`](google-gemini-desktop.md) | Markdown | 12.9 KB / 176L | Heading: "Gemini Desktop: Computer Use & Operating System Automation"; 13 H2 section(s), 1,841 words |
 | [`google-gemini-notebook.md`](google-gemini-notebook.md) | Markdown | 14.2 KB / 203L | Heading: "Gemini Notebook & Deep Research Grounding"; 13 H2 section(s), 1,968 words |
 | [`google-gemini-skills.md`](google-gemini-skills.md) | Markdown | 14.0 KB / 185L | Heading: "Gemini Skills: Reusable Agentic Capabilities & Workflow Modules"; 15 H2 section(s), 2,002 words |
-| [`google-gemini-spark.md`](google-gemini-spark.md) | Markdown | 13.5 KB / 190L | Heading: "Gemini Spark: Lightweight High-Throughput Inference"; 13 H2 section(s), 1,862 words |
+| [`google-gemini-spark.md`](google-gemini-spark.md) | Markdown | 13.6 KB / 190L | Heading: "Gemini Spark: Lightweight High-Throughput Inference"; 13 H2 section(s), 1,862 words |
 | [`google-gemma-local-models.md`](google-gemma-local-models.md) | Markdown | 13.3 KB / 174L | Heading: "Google Gemma Local Models: A Practical Guide"; 12 H2 section(s), 1,916 words |
 | [`google-multimodality.md`](google-multimodality.md) | Markdown | 14.3 KB / 196L | Heading: "Google Multimodality: Creative Generative Ecosystem"; 12 H2 section(s), 1,954 words |
 

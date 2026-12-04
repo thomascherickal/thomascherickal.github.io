@@ -55,6 +55,38 @@
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "How is custom software development priced for Python AI, Go Cloud, and Rust Systems projects?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Custom engineering projects are priced independently of AI Training workshops on our dedicated Development Pricing page, using standard US company baseline rates for highly modular, 100% test-coverage codebases: Python AI Engineer ($150/hr US Baseline, 6 Focused Projects): $8,000 Local LLM Serving Stack, $9,000 LLM Eval & TDD Suite, $10,000 Multi-Agent & MCP Server, $11,000 FastAPI Microservice, $14,000 LoRA/QLoRA Pipeline, and $15,000 Private GraphRAG Engine. Go Cloud Engineer ($175/hr US Baseline, 6 Focused Projects): $10,000 Distroless K8s & OTel Service, $12,000 AI FinOps Budget Proxy, $13,000 Concurrent SSE Stream Broker, $13,500 Zero-Trust PII Proxy, $14,000 TinyGo Cloudflare Workers AI Gateway, and $15,000 High-Throughput gRPC Service. Rust Systems Engineer ($200/hr US Baseline, 6 Focused Projects): $12,000 PyO3 Python Accelerator, $14,000 WebAssembly Scanner, $15,000 Async Tokio Agent Worker, $16,000 Pure Rust CPU SLM Runner, $17,000 Tauri AI Desktop Shell, and $18,000 Vendor-Neutral wgpu/WGSL Kernel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does 6-Tier Purchasing Power Parity (PPP) apply to software development projects?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. All 6 global Purchasing Power Parity tiers apply directly to the US company baseline development rates across 195 countries: Tier 1 (High-Income: USA, UK, EU, etc.): 100% standard US baseline rate (0% off). Tier 2 (Upper-Middle: Brazil, Malaysia, etc.): 75% rate (25% parity discount). Tier 3 (Lower-Middle & Low-Income: India, Egypt, etc.): 50% rate (50% parity discount). Tier 4 (Early-Stage Tech Startups <$1M Funding): 50% flat startup discount. Tier 5 (Colleges, Universities & Non-Profits): 25% rate (75% academic/non-profit discount). Tier 6 (Crisis-Affected Regions & UN LDCs): Custom subsidized relief quote (Tier 6 takes precedence over Tier 3)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does \"highly modular, 100% test coverage\" include in every development project?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every Python AI, Go Cloud, and Rust Systems project ships as production-grade software rather than throwaway prototypes: Cohesive Modularity: Single-responsibility modules with strict static types (mypy/Pydantic in Python, typed interfaces in Go, Cargo workspaces in Rust). 100% Automated Test Coverage: Enforced CI test suites via pytest, go test -race -cover, and cargo test before each milestone sign-off. Deterministic Verification: Reproducible Docker/CI builds, schema validation, and performance benchmarks so your internal team can maintain and extend the codebase immediately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do milestone payments, upfront deposits, and IP ownership work for software development?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Software development projects follow the same zero-risk commercial architecture as our AI Training programs: $0 Upfront Deposit: Zero advance payment required before scoping and first milestone delivery. 10 Equal Milestone Installments (10% each): Invoiced strictly after each verified milestone deliverable passes its 100% test coverage gate. Walkaway Guarantee & Full IP: Walk away owing nothing more than already paid after any milestone; 100% client IP ownership / Apache 2.0 licensing upon completion."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "How is Payment made?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -560,6 +592,16 @@
     <ul class="nav-links">
       <li><a href="index.html" data-nav="index.html">Home</a></li>
       <li><a href="expertise.html" data-nav="expertise.html">Expertise</a></li>
+      <li class="nav-dropdown">
+        <a class="nav-dropdown-toggle">
+          <b>Developer</b> <span class="dropdown-caret">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="python-ai-engineer.html" data-nav="python-ai-engineer.html">Python AI Engineer</a></li>
+          <li><a href="go-cloud-engineer.html" data-nav="go-cloud-engineer.html">Go Cloud Engineer</a></li>
+          <li><a href="rust-systems-engineer.html" data-nav="rust-systems-engineer.html">Rust Systems Engineer</a></li>
+        </ul>
+      </li>
       <li class="nav-dropdown nav-dropdown-portfolio">
         <a class="nav-dropdown-toggle">
           <b>Portfolio</b> <span class="dropdown-caret">▾</span>
@@ -712,8 +754,9 @@
           <b>Pricing</b> <span class="dropdown-caret">▾</span>
         </a>
         <ul class="dropdown-menu">
-          <li><a href="pricing.html">All Pricing Overview</a></li>
-          <li><a href="parity-pricing.html">Country-Wise Parity Pricing</a></li>
+          <li><a href="training-pricing.html" data-nav="training-pricing.html">AI Training Pricing</a></li>
+          <li><a href="development-pricing.html" data-nav="development-pricing.html">Development Pricing</a></li>
+          <li><a href="parity-pricing.html" data-nav="parity-pricing.html">Country-Wise Parity Pricing</a></li>
           <li class="dropdown-divider"></li>
           <li><a href="pricing/pricing-tier-1-usa-uk-eu-100.html">Tier 1: High-Income (100%) - USA | UK | EU</a>
           </li>
@@ -765,7 +808,7 @@
               2.0</strong> Open License</div>
         </div>
         <div style="margin-top:2rem;display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;">
-          <a class="btn btn-commission" href="pricing.html">
+          <a class="btn btn-commission" href="training-pricing.html">
             View 6-Tier Parity Pricing Calculator →
           </a>
           <a class="btn btn-gold" href="#ask-question">
@@ -782,7 +825,7 @@
       <div class="search-box-wrapper">
         <span class="search-icon-left"></span>
         <input aria-label="Search frequently asked questions" class="search-input" id="faqSearchInput"
-          placeholder="Search 60 FAQs (e.g. Claude AI, Google Gemini, Apache 2.0, Antigravity, MCP, Individual Services, Parity Tiers, Payment Details, Local LLMs)..."
+          placeholder="Search 64 FAQs (e.g. Development Pricing, Python AI, Go Cloud, Rust Systems, Claude AI, Google Gemini, Apache 2.0, Parity Tiers, Local LLMs)..."
           type="text" />
         <button aria-label="Clear search input" class="search-clear-btn" id="searchClearBtn">×</button>
       </div>
@@ -790,7 +833,7 @@
       <div class="filter-chips-grid" id="filterChipsContainer">
         <a class="filter-chip active" data-filter="all" href="#all" id="all">
           <span>All Questions</span>
-          <span class="chip-count">60</span>
+          <span class="chip-count">64</span>
         </a>
         <a class="filter-chip" data-filter="payment" href="#category-payment" style="--chip-accent:var(--pink);">
           <span>Payment Details</span>
@@ -845,10 +888,14 @@
           <span>Claude AI Ecosystem</span>
           <span class="chip-count">4</span>
         </a>
+        <a class="filter-chip" data-filter="dev-pricing" href="#category-dev-pricing" style="--chip-accent:var(--gold);">
+          <span>Development Pricing</span>
+          <span class="chip-count">4</span>
+        </a>
       </div>
       <!-- Controls Meta Bar: Counter & Quick Actions -->
       <div class="controls-meta-bar">
-        <div id="faqResultsCount">Showing <strong>60</strong> of 60 FAQs</div>
+        <div id="faqResultsCount">Showing <strong>64</strong> of 64 FAQs</div>
         <div class="view-toggles">
           <button class="toggle-action-btn" id="expandAllBtn" type="button">Expand Details</button>
           <button class="toggle-action-btn" id="collapseAllBtn" type="button">Reset View</button>
@@ -860,6 +907,124 @@
       <!-- ======================================================== -->
       <!-- CATEGORY 01: PAYMENT DETAILS (5 QUESTIONS) -->
       <!-- ======================================================== -->
+      <section class="faq-category-section reveal" id="category-dev-pricing">
+        <div class="faq-category-header" style="--category-accent:var(--gold);">
+          <div class="faq-category-meta">
+            <span class="faq-category-badge" style="background:rgba(251,191,36,0.18);color:var(--gold);">Software Engineering Rates</span>
+            <span class="faq-category-count">4 Questions</span>
+          </div>
+          <h2 class="faq-category-title">
+            <span class="faq-category-icon"></span>
+            <span>Development Pricing (Python AI, Go Cloud &amp; Rust Systems)</span>
+          </h2>
+          <p class="faq-category-desc">Standard US company baseline rates for highly modular, 100% test-coverage software projects scaled across all 6 Purchasing Power Parity tiers. Use the standalone <a class="gold-link" href="development-pricing.html">Development Pricing Calculator</a>.</p>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-card border-gold" data-category="dev-pricing"
+            data-service="Development Pricing, Python AI, Go Cloud, Rust Systems, US Baseline Rates" id="faq-67">
+            <div>
+              <div class="faq-card-header">
+                <span class="faq-category-badge" style="background:rgba(251,191,36,0.18);color:var(--gold);">Development: Rates</span>
+                <span class="faq-num-pill">FAQ #67</span>
+              </div>
+              <h3 class="faq-question">How is custom software development priced for Python AI, Go Cloud, and Rust Systems projects?</h3>
+              <div class="faq-answer">
+                <p>
+                  Custom engineering projects are priced independently of AI Training workshops on our dedicated
+                  <a class="gold-link" href="development-pricing.html">Development Pricing page</a>, using standard US company baseline rates for highly modular, 100% test-coverage codebases:
+                </p>
+                <ul class="faq-bullets">
+                  <li><strong>Python AI Engineer (<!--ssot:fmt.dev_hourly_rate(python-ai)-->$150/hr<!--/ssot--> US Baseline, 6 Focused Projects):</strong> <!--ssot:fmt.dev_tier_price(python-ai:local-llm-stack:1)-->$8,000<!--/ssot--> Local LLM Serving Stack, <!--ssot:fmt.dev_tier_price(python-ai:eval-tdd-harness:1)-->$9,000<!--/ssot--> LLM Eval &amp; TDD Suite, <!--ssot:fmt.dev_tier_price(python-ai:agent-orchestrator:1)-->$10,000<!--/ssot--> Multi-Agent &amp; MCP Server, <!--ssot:fmt.dev_tier_price(python-ai:fastapi-llm-gateway:1)-->$11,000<!--/ssot--> FastAPI Microservice, <!--ssot:fmt.dev_tier_price(python-ai:lora-finetune:1)-->$14,000<!--/ssot--> LoRA/QLoRA Pipeline, and <!--ssot:fmt.dev_tier_price(python-ai:graphrag-pipeline:1)-->$15,000<!--/ssot--> Private GraphRAG Engine.</li>
+                  <li><strong>Go Cloud Engineer (<!--ssot:fmt.dev_hourly_rate(go-cloud)-->$175/hr<!--/ssot--> US Baseline, 6 Focused Projects):</strong> <!--ssot:fmt.dev_tier_price(go-cloud:k8s-otel-service:1)-->$10,000<!--/ssot--> Distroless K8s &amp; OTel Service, <!--ssot:fmt.dev_tier_price(go-cloud:finops-budget-proxy:1)-->$12,000<!--/ssot--> AI FinOps Budget Proxy, <!--ssot:fmt.dev_tier_price(go-cloud:sse-streaming-broker:1)-->$13,000<!--/ssot--> Concurrent SSE Stream Broker, <!--ssot:fmt.dev_tier_price(go-cloud:pii-redaction-proxy:1)-->$13,500<!--/ssot--> Zero-Trust PII Proxy, <!--ssot:fmt.dev_tier_price(go-cloud:ai-edge-gateway:1)-->$14,000<!--/ssot--> TinyGo Cloudflare Workers AI Gateway, and <!--ssot:fmt.dev_tier_price(go-cloud:grpc-microservice:1)-->$15,000<!--/ssot--> High-Throughput gRPC Service.</li>
+                  <li><strong>Rust Systems Engineer (<!--ssot:fmt.dev_hourly_rate(rust-systems)-->$200/hr<!--/ssot--> US Baseline, 6 Focused Projects):</strong> <!--ssot:fmt.dev_tier_price(rust-systems:pyo3-accelerator:1)-->$12,000<!--/ssot--> PyO3 Python Accelerator, <!--ssot:fmt.dev_tier_price(rust-systems:wasm-security-engine:1)-->$14,000<!--/ssot--> WebAssembly Scanner, <!--ssot:fmt.dev_tier_price(rust-systems:tokio-agent-worker:1)-->$15,000<!--/ssot--> Async Tokio Agent Worker, <!--ssot:fmt.dev_tier_price(rust-systems:cpu-slm-runner:1)-->$16,000<!--/ssot--> Pure Rust CPU SLM Runner, <!--ssot:fmt.dev_tier_price(rust-systems:tauri-ai-desktop:1)-->$17,000<!--/ssot--> Tauri AI Desktop Shell, and <!--ssot:fmt.dev_tier_price(rust-systems:wgpu-compute-kernel:1)-->$18,000<!--/ssot--> Vendor-Neutral wgpu/WGSL Kernel.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="faq-card-footer">
+              <span class="faq-service-tag">US Baseline · Python AI · Go Cloud · Rust Systems</span>
+              <button class="copy-link-btn" data-faq-id="faq-67" title="Copy direct link to FAQ #67">Copy Link</button>
+            </div>
+          </article>
+
+          <article class="faq-card border-cyan" data-category="dev-pricing"
+            data-service="Development Pricing, 6-Tier Parity Pricing, PPP Discounts, Startups, Academia" id="faq-68">
+            <div>
+              <div class="faq-card-header">
+                <span class="faq-category-badge" style="background:rgba(56,189,248,0.18);color:var(--cyan);">Development: Parity</span>
+                <span class="faq-num-pill">FAQ #68</span>
+              </div>
+              <h3 class="faq-question">Does 6-Tier Purchasing Power Parity (PPP) apply to software development projects?</h3>
+              <div class="faq-answer">
+                <p>
+                  <strong>Yes.</strong> All 6 global Purchasing Power Parity tiers apply directly to the US company baseline development rates across 195 countries:
+                </p>
+                <ul class="faq-bullets">
+                  <li><strong>Tier 1 (High-Income: USA, UK, EU, etc.):</strong> 100% standard US baseline rate (0% off).</li>
+                  <li><strong>Tier 2 (Upper-Middle: Brazil, Malaysia, etc.):</strong> 75% rate (25% parity discount).</li>
+                  <li><strong>Tier 3 (Lower-Middle &amp; Low-Income: India, Egypt, etc.):</strong> 50% rate (50% parity discount).</li>
+                  <li><strong>Tier 4 (Early-Stage Tech Startups &lt;$1M Funding):</strong> 50% flat startup discount.</li>
+                  <li><strong>Tier 5 (Colleges, Universities &amp; Non-Profits):</strong> 25% rate (75% academic/non-profit discount).</li>
+                  <li><strong>Tier 6 (Crisis-Affected Regions &amp; UN LDCs):</strong> Custom subsidized relief quote (Tier 6 takes precedence over Tier 3).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="faq-card-footer">
+              <span class="faq-service-tag">6 PPP Tiers · 195 Countries · Tier 6 Precedence</span>
+              <button class="copy-link-btn" data-faq-id="faq-68" title="Copy direct link to FAQ #68">Copy Link</button>
+            </div>
+          </article>
+
+          <article class="faq-card border-gold" data-category="dev-pricing"
+            data-service="100% Test Coverage, Modular Architecture, pytest, go test -race, cargo test" id="faq-69">
+            <div>
+              <div class="faq-card-header">
+                <span class="faq-category-badge" style="background:rgba(251,191,36,0.18);color:var(--gold);">Development: Quality</span>
+                <span class="faq-num-pill">FAQ #69</span>
+              </div>
+              <h3 class="faq-question">What does "highly modular, 100% test coverage" include in every development project?</h3>
+              <div class="faq-answer">
+                <p>
+                  Every Python AI, Go Cloud, and Rust Systems project ships as production-grade software rather than throwaway prototypes:
+                </p>
+                <ul class="faq-bullets">
+                  <li><strong>Cohesive Modularity:</strong> Single-responsibility modules with strict static types (mypy/Pydantic in Python, typed interfaces in Go, Cargo workspaces in Rust).</li>
+                  <li><strong>100% Automated Test Coverage:</strong> Enforced CI test suites via <code>pytest</code>, <code>go test -race -cover</code>, and <code>cargo test</code> before each milestone sign-off.</li>
+                  <li><strong>Deterministic Verification:</strong> Reproducible Docker/CI builds, schema validation, and performance benchmarks so your internal team can maintain and extend the codebase immediately.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="faq-card-footer">
+              <span class="faq-service-tag">100% Coverage Gate · Modular Architecture · CI Verified</span>
+              <button class="copy-link-btn" data-faq-id="faq-69" title="Copy direct link to FAQ #69">Copy Link</button>
+            </div>
+          </article>
+
+          <article class="faq-card border-cyan" data-category="dev-pricing"
+            data-service="Development Milestones, $0 Upfront, Walkaway Guarantee, Client IP Ownership" id="faq-70">
+            <div>
+              <div class="faq-card-header">
+                <span class="faq-category-badge" style="background:rgba(56,189,248,0.18);color:var(--cyan);">Development: Billing &amp; IP</span>
+                <span class="faq-num-pill">FAQ #70</span>
+              </div>
+              <h3 class="faq-question">How do milestone payments, upfront deposits, and IP ownership work for software development?</h3>
+              <div class="faq-answer">
+                <p>
+                  Software development projects follow the same zero-risk commercial architecture as our AI Training programs:
+                </p>
+                <ul class="faq-bullets">
+                  <li><strong>$0 Upfront Deposit:</strong> Zero advance payment required before scoping and first milestone delivery.</li>
+                  <li><strong>10 Equal Milestone Installments (10% each):</strong> Invoiced strictly after each verified milestone deliverable passes its 100% test coverage gate.</li>
+                  <li><strong>Walkaway Guarantee &amp; Full IP:</strong> Walk away owing nothing more than already paid after any milestone; 100% client IP ownership / Apache 2.0 licensing upon completion.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="faq-card-footer">
+              <span class="faq-service-tag">$0 Upfront · 10x10% Milestones · 100% Client IP</span>
+              <button class="copy-link-btn" data-faq-id="faq-70" title="Copy direct link to FAQ #70">Copy Link</button>
+            </div>
+          </article>
+        </div>
+      </section>
       <section class="faq-category-section reveal" id="category-payment">
         <div class="faq-category-header" style="--category-accent:var(--pink);">
           <div class="faq-category-meta">
@@ -1084,7 +1249,7 @@
                   </li>
                 </ul>
                 <p>Every builder and business worldwide receives fair, equitable pricing. Explore our full matrix on the
-                  <a class="gold-link" href="pricing.html">Pricing Page</a>.
+                  <a class="gold-link" href="training-pricing.html">Pricing Page</a>.
                 </p>
               </div>
             </div>
@@ -1596,7 +1761,7 @@
                     deployment with attribution.</li>
                 </ul>
                 <p>This 30+30 dual guarantee ensures your organization achieves lasting capability with zero risk of
-                  implementation stall. Explore all 6 country parity tiers on the <a class="gold-link" href="pricing.html">Pricing Page</a>.</p>
+                  implementation stall. Explore all 6 country parity tiers on the <a class="gold-link" href="training-pricing.html">Pricing Page</a>.</p>
               </div>
             </div>
             <div class="faq-card-footer">
@@ -1699,7 +1864,7 @@
                       and doubt clarification</strong> ($0 extra charge, 10 days total coverage per service).</li>
                   <li><strong>Zero Lock-in:</strong> Select 1, 2, 3, or more specific services (e.g. Local LLMs + Claude
                     Agent Orchestration + Workflow Automations) and calibrate the exact fee live on our <a
-                      class="gold-link" href="pricing.html">Pricing Page</a>.</li>
+                      class="gold-link" href="training-pricing.html">Pricing Page</a>.</li>
                 </ul>
                 <p>Individual service picks allow teams to solve high-priority architectural bottlenecks with laser
                   focus.</p>
@@ -1728,7 +1893,7 @@
                 <ul class="faq-bullets">
                   <li><strong>Individual Service Pick Parity Rates (<!--ssot:fmt.tier_price(individual-service-business:1)-->$100<!--/ssot--> Tier 1 Base):</strong> <!--ssot:fmt.tier_price_list(individual-service-business)-->$100 / $75 / $50 / $50 / $25 / Custom<!--/ssot--> USD across Tiers 1 through 6 (up to <!--ssot:offerings.individual-service-business.cohort_capacity.included_seats-->10<!--/ssot--> participants included).</li>
                   <li><strong>Transparent Application:</strong> Select your country or entity category in our
-                    interactive <a class="gold-link" href="pricing.html">Pricing Page</a> calculator to instantly calibrate and lock in your parity rate.</li>
+                    interactive <a class="gold-link" href="training-pricing.html">Pricing Page</a> calculator to instantly calibrate and lock in your parity rate.</li>
                 </ul>
                 <p>No qualified engineering team or solo builder is turned away due to international exchange rate
                   disparities.</p>
@@ -3310,7 +3475,7 @@
           </div>
           <div
             style="text-align:center;display:flex;flex-direction:column;gap:1rem;justify-content:center;align-items:center;">
-            <a class="btn btn-commission btn-lg btn-full" href="pricing.html">
+            <a class="btn btn-commission btn-lg btn-full" href="training-pricing.html">
               Explore Full Parity Calculator →
             </a>
             <a class="btn btn-gold btn-lg btn-full" href="contact.html">
@@ -3775,7 +3940,7 @@
       </a>
 
       <!-- Pricing & Parity Index -->
-      <a href="https://thedigitalfuturist.com/pricing.html" class="wl" target="_blank" rel="noopener noreferrer">
+      <a href="https://thedigitalfuturist.com/training-pricing.html" class="wl" target="_blank" rel="noopener noreferrer">
         <div class="wl-head">
           <div class="wl-ic">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2"

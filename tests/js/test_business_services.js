@@ -140,7 +140,7 @@ module.exports = { run };
 
 if (typeof require !== 'undefined' && require.main === module) {
   const { createHarness } = require('./test_helpers.js');
-  const PricingCalculator = require('../../pricing-calculator.js');
+  const PricingCalculator = require('../../training-pricing-calculator.js');
   const { constants } = require('../../pricing-tests.js');
   const harness = createHarness();
   const startTime = Date.now();

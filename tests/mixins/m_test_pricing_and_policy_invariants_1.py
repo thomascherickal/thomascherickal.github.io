@@ -39,7 +39,7 @@ class TestPricingAndPolicyInvariantsMixin1:
 
     @classmethod
     def setUpClass(cls):
-        cls.pricing = load_json("pricing.json")
+        cls.pricing = load_json("training-pricing.json")
         cls.faqs = load_json("faqs.json")
         cls.guarantees = load_json("guarantees.json")
         cls.offerings_by_id = {o["id"]: o for o in cls.pricing["offerings"]}

@@ -84,7 +84,7 @@ function run(harness, PricingCalculator) {
 
   // Verify all 7 pricing pages contain calculator markup with services-checkbox-grid and All 16 button
   const pricingPages = [
-    "pricing.html",
+    "training-pricing.html",
     "pricing/pricing-tier-1-usa-uk-eu-100.html",
     "pricing/pricing-tier-2-brazil-malaysia-75.html",
     "pricing/pricing-tier-3-india-egypt-50.html",
@@ -118,7 +118,7 @@ module.exports = { run };
 
 if (typeof require !== 'undefined' && require.main === module) {
   const { createHarness } = require('./test_helpers.js');
-  const PricingCalculator = require('../../pricing-calculator.js');
+  const PricingCalculator = require('../../training-pricing-calculator.js');
   const harness = createHarness();
   const startTime = Date.now();
   run(harness, PricingCalculator);

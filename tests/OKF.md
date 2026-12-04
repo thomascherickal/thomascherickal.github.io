@@ -3,7 +3,7 @@ type: module
 title: "Unified Test Suite & Verification Harness"
 description: "Python unittest modules covering the SSOT build pipeline, pricing/policy invariants, 101 HTML UI checks across all 85+ pages, internal link integrity, build tooling, coverage reporting, and commit reporting."
 tags: [tests, unittest, verification, qa, html-ui]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Unified Test Suite & Verification Harness
@@ -13,9 +13,9 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 ## Live Directory Telemetry
 
 - **Path**: `/tests`
-- **Direct Files**: 10 (9 Python, 1 Markdown)
-- **Subdirectories**: 1
-- **Total Size**: 164.2 KB | **Text/Code Lines**: 3,128
+- **Direct Files**: 11 (10 Python, 1 Markdown)
+- **Subdirectories**: 2
+- **Total Size**: 39.3 KB | **Text/Code Lines**: 762
 - **Primary Workflow**: Run `python3 python/run_tests.py` (full Python + JS + HTML UI suite), `python3 python/run_tests.py --summary-only` (category tables), or `python3 python/run_tests.py --python-only`.
 
 ## Directory Role & Agent Invariants
@@ -28,7 +28,8 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 
 | Subdirectory | Files | Role & Scope |
 | :--- | :---: | :--- |
-| [`js/`](js/OKF.md) | 15 | Zero-dependency Node.js test harness and 13 modular test suites (200 assertions across 18 sections) verifying pricing calculators, payment schedule... |
+| [`js/`](js/OKF.md) | 16 | Zero-dependency Node.js test harness and 13 modular test suites (200 assertions across 18 sections) verifying pricing calculators, payment schedule... |
+| [`mixins/`](mixins/OKF.md) | 132 | Contains 132 files. |
 
 ## Detailed File Inventory
 
@@ -36,14 +37,15 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 | :--- | :---: | :---: | :--- |
 | [`README.md`](README.md) | Markdown | 4.0 KB / 76L | Heading: "Unit Test Suite (`tests/`)"; 4 H2 section(s), 574 words |
 | [`__init__.py`](__init__.py) | Python | 219 B / 10L | tests package for NLP-Fuzzy-Expert validation suite. |
-| [`test_check_links.py`](test_check_links.py) | Python | 4.4 KB / 113L | test_check_links.py - Unit Tests for Link and Anchor Verifier.; Classes: `TestCheckLinks` |
-| [`test_coverage_report.py`](test_coverage_report.py) | Python | 7.8 KB / 178L | test_coverage_report.py - Unit Tests for Test Coverage Reporter.; Classes: `TestCoverageReport` |
+| [`test_check_links.py`](test_check_links.py) | Python | 712 B / 29L | test_check_links.py - Unit Tests for Link and Anchor Verifier.; Classes: `TestCheckLinks` |
+| [`test_coverage_report.py`](test_coverage_report.py) | Python | 918 B / 32L | test_coverage_report.py - Unit Tests for Test Coverage Reporter.; Classes: `TestCoverageReport` |
+| [`test_developer_and_dev_pricing.py`](test_developer_and_dev_pricing.py) | Python | 5.1 KB / 89L | Tests for Developer Pages, Development Pricing SSOT Data, and Standalone Calculator.; Classes: `TestDeveloperAndDevPricing` |
 | [`test_helpers.py`](test_helpers.py) | Python | 769 B / 26L | Shared modular helpers for the repository unit test suite.; Functions: `load_json`, `get_config_json_count`, `get_disk_data_json_files` |
-| [`test_html_ui.py`](test_html_ui.py) | Python | 85.0 KB / 1454L | test_html_ui.py - Comprehensive HTML UI & DOM Structural Test Suite (BeautifulSoup4 + lxml).; Classes: `TestHTMLUISuite`; Functions: `get_html_test_category`, `discover_html_pages` |
-| [`test_last_commit_report.py`](test_last_commit_report.py) | Python | 12.2 KB / 261L | test_last_commit_report.py - Unit Tests for Pre-Commit Report Generator (LAST-COMMIT-REPORT.md).; Classes: `TestLastCommitReport` |
-| [`test_pricing_and_policy_invariants.py`](test_pricing_and_policy_invariants.py) | Python | 7.0 KB / 140L | test_pricing_and_policy_invariants.py - Authoritative Pricing, Milestone & Policy Invariant Tests.; Classes: `TestPricingAndPolicyInvariants`; Functions: `load_json`, `read_text` |
-| [`test_python_tools.py`](test_python_tools.py) | Python | 35.6 KB / 709L | test_python_tools.py - Comprehensive Unit Tests for Python Utility Tools.; Classes: `TestPythonTools` |
-| [`test_ssot.py`](test_ssot.py) | Python | 7.3 KB / 161L | Unit tests for python/ssot (load, format, validate, render idempotency).; Classes: `TestSSOTSystem` |
+| [`test_html_ui.py`](test_html_ui.py) | Python | 21.9 KB / 325L | test_html_ui.py - Comprehensive HTML UI & DOM Structural Test Suite (BeautifulSoup4 + lxml).; Classes: `TestHTMLUISuite`; Functions: `get_html_test_category`, `discover_html_pages` |
+| [`test_last_commit_report.py`](test_last_commit_report.py) | Python | 1.0 KB / 33L | test_last_commit_report.py - Unit Tests for Pre-Commit Report Generator (LAST-COMMIT-REPORT.md).; Classes: `TestLastCommitReport` |
+| [`test_pricing_and_policy_invariants.py`](test_pricing_and_policy_invariants.py) | Python | 1.7 KB / 42L | test_pricing_and_policy_invariants.py - Authoritative Pricing, Milestone & Policy Invariant Tests.; Classes: `TestPricingAndPolicyInvariants`; Functions: `load_json`, `read_text` |
+| [`test_python_tools.py`](test_python_tools.py) | Python | 2.0 KB / 59L | test_python_tools.py - Comprehensive Unit Tests for Python Utility Tools.; Classes: `TestPythonTools` |
+| [`test_ssot.py`](test_ssot.py) | Python | 1.1 KB / 41L | Unit tests for python/ssot (load, format, validate, render idempotency).; Classes: `TestSSOTSystem` |
 
 ## Context & Cross-References
 

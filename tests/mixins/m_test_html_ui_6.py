@@ -216,7 +216,7 @@ def discover_html_pages():
 class TestHTMLUISuiteMixin6:
     def test_04_open_graph_meta_cards_on_core_pages(self):
         """Verifies core pages include Open Graph og:title, og:description, and og:url metadata."""
-        core = ["index.html", "pricing.html", "guarantees.html", "faqs.html", "contact.html"]
+        core = ["index.html", "training-pricing.html", "guarantees.html", "faqs.html", "contact.html"]
         failures = []
         for rel in core:
             soup = self.soups[rel]

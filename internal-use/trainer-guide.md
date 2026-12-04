@@ -28,7 +28,7 @@ The website [thedigitalfuturist.com](file:///home/thomas/GitHub.io/thomascherick
 - **Apache 2.0 Commercial Licensing**: Clients receive full rights to use, modify, deploy internally, or resell custom code, MCP servers, and training materials.
 
 ### 1.3 Software Engineering Rigor & Single Source of Truth (SSOT)
-- **Automated Knowledge Sync**: Core pricing, service titles, tiers, and configurations live in [`data/*.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/pricing.json) and propagate automatically via [`nlp-fuzzy-expert/synchronizer.py`](file:///home/thomas/GitHub.io/thomascherickal.github.io/nlp-fuzzy-expert/synchronizer.py).
+- **Automated Knowledge Sync**: Core pricing, service titles, tiers, and configurations live in [`data/*.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/training-pricing.json) and propagate automatically via [`nlp-fuzzy-expert/synchronizer.py`](file:///home/thomas/GitHub.io/thomascherickal.github.io/nlp-fuzzy-expert/synchronizer.py).
 - **Pre-Commit Quality Gates**: Every commit executes 49 Python unit tests ([`python/run_tests.py`](file:///home/thomas/GitHub.io/thomascherickal.github.io/python/run_tests.py)), 78 JavaScript DOM/calculator tests ([`pricing-tests.js`](file:///home/thomas/GitHub.io/thomascherickal.github.io/pricing-tests.js)), schema extraction ([`python/sync_schemas.py`](file:///home/thomas/GitHub.io/thomascherickal.github.io/python/sync_schemas.py)), and 5,650+ internal link checks ([`python/check_links.py`](file:///home/thomas/GitHub.io/thomascherickal.github.io/python/check_links.py)).
 - **AI-Native Discoverability (GEO / AEO)**: First-class [`llms.txt`](file:///home/thomas/GitHub.io/thomascherickal.github.io/llms.txt), `md-html-sync/` Markdown mirrors, and 61 rich `Schema.org` JSON-LD files ensure that when users ask ChatGPT, Perplexity, Claude, or Gemini for an AI consultant, your structured data is cleanly ingested.
 
@@ -58,7 +58,7 @@ The website [thedigitalfuturist.com](file:///home/thomas/GitHub.io/thomascherick
 
 ## 3. Pricing & Unit Economics Evaluation
 
-Your pricing model in [`pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/pricing.html) and [`data/pricing.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/pricing.json) is structured as follows:
+Your pricing model in [`training-pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/training-pricing.html) and [`data/training-pricing.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/training-pricing.json) is structured as follows:
 
 | Package | Tier 1 Base Price | Duration & Cadence | Support Period Fee | Effective Hourly Rate (Tier 1) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ flowchart TD
 1. **Add a 3-Minute Video Walkthrough on Core Pages (Week 1)**:
    - Record a crisp, high-energy 3-minute video showing your face for 20 seconds, followed by 2 minutes of terminal/IDE screen-sharing (Claude Code + Antigravity IDE + local Ollama running side-by-side), and embed it on [`index.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/index.html).
 2. **Create a "Flagship Slot Availability" Indicator (Week 1)**:
-   - Since 4 hours/day is intensive, display *"Q4 2026 Availability: 2 Cohort Slots Remaining"* near the CTA on [`pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/pricing.html) and [`business-ai-training.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/business-ai-training.html).
+   - Since 4 hours/day is intensive, display *"Q4 2026 Availability: 2 Cohort Slots Remaining"* near the CTA on [`training-pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/training-pricing.html) and [`business-ai-training.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/business-ai-training.html).
 3. **Publish 3 "Before & After" Architectural Case Studies (Week 2)**:
    - Turn 3 of your existing articles in [`articles.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/articles.html) into concrete ROI case studies (e.g., API Cost Reduction Audit, Multi-Agent PR Reviewer, Local RAG Second Brain).
 4. **Build the "Day 1 Starter Repo" Template on GitHub (Week 2)**:

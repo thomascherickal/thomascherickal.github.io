@@ -37,8 +37,12 @@ PAGE_MAPPINGS = {
     "articles.html": "articles.md",
     "writing.html": "writing.md",
     "guarantees.html": "guarantees.md",
-    "pricing.html": "pricing.md",
+    "training-pricing.html": "training-pricing.md",
+    "development-pricing.html": "development-pricing.md",
     "expertise.html": "expertise.md",
+    "python-ai-engineer.html": "python-ai-engineer.md",
+    "go-cloud-engineer.html": "go-cloud-engineer.md",
+    "rust-systems-engineer.html": "rust-systems-engineer.md",
     "contact.html": "contact.md",
     "faqs.html": "faqs.md",
     "all-business-services.html": "all-business-services.md",
@@ -192,9 +196,9 @@ def sync_html_to_md(html_name: str, md_name: str):
             "1. [Articles & Case Studies](articles.html) - Detailed case studies across Generative AI Systems and Quantum Systems - the brief, the approach, and what shipped, verified in Python and Rust.",
             "2. [Publications](writing.html) - Selected work from 500+ publications across 10+ platforms since 2020, plus the book RECRUITED.",
             "3. [Capabilities & Tech Stack](expertise.html) - 10 specialized capability areas, 10 curated tech-stack chip groups, and the Python & Rust execution tooling behind every piece.",
-            "4. [Services & Commissions](pricing.html#service-rates) - Service offerings - Claude AI agent orchestration, deep dives, courses, training, mentoring, business LLM deployment, and Generative AI developer content.",
+            "4. [Services & Commissions](training-pricing.html#service-rates) - Service offerings - Claude AI agent orchestration, deep dives, courses, training, mentoring, business LLM deployment, and Generative AI developer content.",
             "5. [Workflow & Verification](expertise.html#how-this-gets-made) - Research → Build → Run → Verify → Explain. AI accelerates the workflow, while human verification owns the result.",
-            "6. [Pricing & Parity Index](pricing.html) - Transparent milestone rates and an interactive 195-country Purchasing Power Parity (PPP) calculator for global equity.",
+            "6. [Pricing & Parity Index](training-pricing.html) - Transparent milestone rates and an interactive 195-country Purchasing Power Parity (PPP) calculator for global equity.",
             "7. [Frequently Asked Questions](faqs.html) - Turnaround timelines, code verification standards, AI workflows, daily service fee calculator, and collaboration details.",
             "8. [Contact & Training](contact.html) - Commission custom emerging technologies training, Claude AI agent orchestration, developer courses, or retainer sprints directly.",
             "9. [HackerNoon Profile](https://hackernoon.com/u/thomascherickal) - Explore featured deep dives, AI exploration, and published articles on HackerNoon covering AI models and devtools.",
@@ -308,7 +312,7 @@ def sync_html_to_md(html_name: str, md_name: str):
         content = build_md_files.convert_articles(html_path)
     elif html_name == "writing.html":  # pragma: no cover
         content = build_md_files.convert_writing(html_path)
-    elif html_name == "pricing.html":
+    elif html_name == "training-pricing.html":
         content = build_md_files.convert_pricing(html_path)
     elif html_name == "expertise.html":  # pragma: no cover
         content = build_md_files.convert_expertise(html_path)
@@ -408,7 +412,7 @@ def sync_md_to_html(md_name: str, html_name: str):
                 clean_ans = clean_text(ans)
                 ans_el.string = clean_ans
                 
-    elif html_name == "pricing.html":
+    elif html_name == "training-pricing.html":
         # Sync package prices
         prices = re.findall(r'\*\*Investment\*\*:\s*`([^`]+)`', md_text)
         pkg_cards = soup.find_all("div", class_="package-card")

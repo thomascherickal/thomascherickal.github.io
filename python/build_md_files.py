@@ -17,7 +17,7 @@ os.makedirs(SYNC_DIR, exist_ok=True)
 
 
 def recruited_status_phrase() -> str:
-    """Return the RECRUITED pre-order status sentence rendered from data/pricing.json (SSOT)."""
+    """Return the RECRUITED pre-order status sentence rendered from data/training-pricing.json (SSOT)."""
     if REPO_DIR not in sys.path:
         sys.path.insert(0, REPO_DIR)
     from python.ssot.load import SSOTData
@@ -285,7 +285,7 @@ def convert_general_document(file_path: str) -> str:
     return out
 
 def convert_pricing(html_file: str = None) -> str:
-    html_file = html_file or os.path.join(REPO_DIR, "pricing.html")
+    html_file = html_file or os.path.join(REPO_DIR, "training-pricing.html")
     with open(html_file, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f.read(), "html.parser")
         
@@ -401,7 +401,7 @@ def convert_pricing(html_file: str = None) -> str:
         lines.append("- **Tier 5 (75% Off / Non-Profits & Academia)**: Non-profits, educational institutions, universities, and academia.")
         lines.append("- **Tier 6 (Custom Quote / Underprivileged)**: Customized subsidized quotes and micro-rates.")
         lines.append("")
-    lines.append("- [Check your country on the interactive calculator](pricing.html)")
+    lines.append("- [Check your country on the interactive calculator](training-pricing.html)")
     lines.append("- [Start intake conversation](contact.html)")
     
     return "\n".join(lines).strip() + "\n"
@@ -592,7 +592,7 @@ def convert_404() -> str:
 
 ### Navigation Options
 - [Return to Home →](index.html)
-- [Transparent Pricing & Parity Tiers →](pricing.html)
+- [Transparent Pricing & Parity Tiers →](training-pricing.html)
 - [Explore Publications & Deep Dives →](writing.html)
 - [Contact via Email →](contact.html)
 
@@ -821,7 +821,7 @@ def convert_agent_deepdive(file_path: str) -> str:
         
     lines.append("### Ready to Orchestrate Production Claude AI Agent Teams?")
     lines.append("- [Schedule Strategy Consultation via Email →](contact.html)")
-    lines.append("- [View Advisory Packages & Rates](pricing.html)")
+    lines.append("- [View Advisory Packages & Rates](training-pricing.html)")
     lines.append("- [Explore Claude Agents Suite](claude-101.html)")
     lines.append("")
     return "\n".join(lines).strip() + "\n"
@@ -844,7 +844,7 @@ def main(repo_dir: str = None, sync_dir: str = None):
     core_converters = {
         "articles.html": ("articles.md", lambda p: convert_articles(p)),
         "writing.html": ("writing.md", lambda p: convert_writing(p)),
-        "pricing.html": ("pricing.md", lambda p: convert_pricing(p)),
+        "training-pricing.html": ("training-pricing.md", lambda p: convert_pricing(p)),
         "expertise.html": ("expertise.md", lambda p: convert_expertise(p)),
         "contact.html": ("contact.md", lambda p: convert_contact()),
         "faqs.html": ("faqs.md", lambda p: convert_faqs(p)),

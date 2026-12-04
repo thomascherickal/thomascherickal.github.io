@@ -18,6 +18,7 @@ const testComponents = require('./test_components.js');
 const testMermaid = require('./test_mermaid.js');
 const testPaymentSchedule = require('./test_payment_schedule.js');
 const testTierCalculators = require('./test_tier_calculators.js');
+const testDevelopmentPricing = require('./test_development_pricing.js');
 
 const TEST_MODULES = [
   { name: "test_data_integrity", module: testDataIntegrity },
@@ -32,7 +33,8 @@ const TEST_MODULES = [
   { name: "test_components", module: testComponents },
   { name: "test_mermaid", module: testMermaid },
   { name: "test_payment_schedule", module: testPaymentSchedule },
-  { name: "test_tier_calculators", module: testTierCalculators }
+  { name: "test_tier_calculators", module: testTierCalculators },
+  { name: "test_development_pricing", module: testDevelopmentPricing }
 ];
 
 async function runAllModules(PricingCalculator, constants) {
@@ -82,7 +84,7 @@ module.exports = {
 };
 
 if (typeof require !== 'undefined' && require.main === module) {
-  const PricingCalculator = require('../../pricing-calculator.js');
+  const PricingCalculator = require('../../training-pricing-calculator.js');
   const { constants } = require('../../pricing-tests.js');
   runAllModules(PricingCalculator, constants);
 }

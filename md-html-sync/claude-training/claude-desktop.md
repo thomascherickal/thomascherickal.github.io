@@ -25,5 +25,5 @@ Browser tabs get buried, sessions expire, and copying files into a web upload bo
 
 ### Ready to Orchestrate Production Claude AI Agent Teams?
 - [Schedule Strategy Consultation via Email →](contact.html)
-- [View Advisory Packages & Rates](pricing.html)
+- [View Advisory Packages & Rates](training-pricing.html)
 - [Explore Claude Agents Suite](claude-101.html)

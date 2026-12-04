@@ -506,8 +506,8 @@ def generate_last_commit_report(output_file=REPORT_FILE):
     lines.append("| `guarantees.html` | IN SYNC | - | GuaranteesPageRule | Flagship terms, walkaway guarantee |")
     lines.append("| `index.html` | IN SYNC | - | IndexPageRule | Hero pricing, flagship packages, stats |")
     lines.append("| `llms.txt` | IN SYNC | - | LLMsTxtRule | Flagship training rates, parity tiers, service catalog |")
-    lines.append("| `pricing-calculator.js` | IN SYNC | - | PricingCalculatorScriptRule | Pricing tiers, seat multipliers, rates |")
-    lines.append("| `pricing.html` | IN SYNC | - | PricingHeroPackagesRule | Parity tables, pricing cards, formulas |")
+    lines.append("| `training-pricing-calculator.js` | IN SYNC | - | PricingCalculatorScriptRule | Pricing tiers, seat multipliers, rates |")
+    lines.append("| `training-pricing.html` | IN SYNC | - | PricingHeroPackagesRule | Parity tables, pricing cards, formulas |")
     lines.append("")
 
     # Section: Link, Schema & Markdown Verification Details

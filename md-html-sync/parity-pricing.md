@@ -2,7 +2,7 @@
 
 All 195 sovereign countries (193 UN member states plus Holy See and State of Palestine) are mapped to our Purchasing Power Parity (PPP) tiers based on the UN 2026 member roster and World Bank FY27 (effective July 1, 2026 - June 30, 2027) GNI per capita classifications.
 
-For full program details, payment milestones ($0 upfront, 20% in five installments), and the walkaway guarantee, see [Pricing Overview](pricing.html).
+For full program details, payment milestones ($0 upfront, 20% in five installments), and the walkaway guarantee, see [Pricing Overview](training-pricing.html).
 
 ## Pricing Summary Across All 6 Tiers
 

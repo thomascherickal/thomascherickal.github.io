@@ -3,7 +3,7 @@ type: module
 title: "Business Services Markdown Mirrors"
 description: "Synchronized Markdown mirrors for all 16 enterprise HTML pages in `business-services/`."
 tags: [md-html-sync, business-services, markdown]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Business Services Markdown Mirrors

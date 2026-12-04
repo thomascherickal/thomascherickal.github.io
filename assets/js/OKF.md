@@ -3,7 +3,7 @@ type: module
 title: "Self-Hosted Vendor JavaScript Libraries"
 description: "Vendored self-hosted Mermaid JS runtime (`mermaid.min.js`) loaded by root `mermaid.js` to render technical architecture diagrams offline without external CDN failures."
 tags: [assets, javascript, mermaid, vendored]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Self-Hosted Vendor JavaScript Libraries
@@ -31,7 +31,7 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`mermaid.min.js`](mermaid.min.js) | JS (Vendor) | 3.41 MB | Minified vendor bundle; Referenced by: `business-services/business-service-ai-second-brain.html`, `guarantees.html`, `mermaid.html` |
+| [`mermaid.min.js`](mermaid.min.js) | JS (Vendor) | 3.41 MB | Minified vendor bundle; Referenced by: `business-services/business-service-ai-second-brain.html`, `guarantees.html`, `mermaid.html` (+7 more) |
 
 ## Context & Cross-References
 

@@ -45,14 +45,14 @@ BOOK_OFFER_RE = re.compile(
 
 
 def sync_book_jsonld(text: str, data: SSOTData) -> str:
-    """Keep the RECRUITED Book Offer price and priceValidUntil in JSON-LD in sync with data/pricing.json.
+    """Keep the RECRUITED Book Offer price and priceValidUntil in JSON-LD in sync with data/training-pricing.json.
 
     JSON-LD cannot carry HTML comment markers, so this deterministic sync rule rewrites only the
     two Offer values (price, priceValidUntil) inside the Book block named RECRUITED.
     """
     if not re.search(r'"name":\s*"RECRUITED"', text):
         return text
-    book = data.raw["pricing"]["books"]["recruited"]
+    book = data.raw["training-pricing"]["books"]["recruited"]
     price = f"{float(book['preorder_price_usd']):.2f}"
     until = book["preorder_valid_until"]
     return BOOK_OFFER_RE.sub(

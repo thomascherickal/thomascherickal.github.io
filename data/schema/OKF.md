@@ -3,7 +3,7 @@ type: dataset
 title: "SSOT JSON Schemas (`data/schema/`)"
 description: "JSON Schema (Draft 2020-12 / Draft-07) definitions validating the exact structure, types, and required fields of every authoritative file in `data/*.json`."
 tags: [data, json-schema, ssot, validation]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # SSOT JSON Schemas (`data/schema/`)
@@ -15,7 +15,7 @@ JSON Schema (Draft 2020-12 / Draft-07) definitions validating the exact structur
 - **Path**: `/data/schema`
 - **Direct Files**: 12 (12 JSON)
 - **Subdirectories**: 0
-- **Total Size**: 5.2 KB | **Text/Code Lines**: 258
+- **Total Size**: 8.4 KB | **Text/Code Lines**: 401
 - **Primary Workflow**: Executed automatically by `python3 python/ssot/validate.py` on every pre-commit and pre-push check.
 
 ## Directory Role & Agent Invariants
@@ -35,14 +35,14 @@ Leaf directory (no child directories).
 | [`claude.schema.json`](claude.schema.json) | JSON | 84 B / 4L | JSON Schema: claude.schema.json |
 | [`config.schema.json`](config.schema.json) | JSON | 1.1 KB / 63L | JSON Schema: config.schema.json; Required: `author`, `email`, `domain`, `brand`, `brandStartYear` |
 | [`contact.schema.json`](contact.schema.json) | JSON | 307 B / 17L | JSON Schema: contact.schema.json; Required: `contact_metadata`, `direct_communication` |
+| [`development-pricing.schema.json`](development-pricing.schema.json) | JSON | 2.3 KB / 108L | JSON Schema: development-pricing.schema.json; Required: `currency`, `baseline_standard`, `quality_and_billing_rules`, `disciplines`, `addons` |
 | [`faqs.schema.json`](faqs.schema.json) | JSON | 84 B / 4L | JSON Schema: faqs.schema.json |
 | [`gemini.schema.json`](gemini.schema.json) | JSON | 84 B / 4L | JSON Schema: gemini.schema.json |
 | [`guarantees.schema.json`](guarantees.schema.json) | JSON | 84 B / 4L | JSON Schema: guarantees.schema.json |
-| [`personal-services.schema.json`](personal-services.schema.json) | JSON | 84 B / 4L | JSON Schema: personal-services.schema.json |
-| [`pricing.schema.json`](pricing.schema.json) | JSON | 2.1 KB / 93L | JSON Schema: pricing.schema.json; Required: `currency`, `general_payment_rules`, `ip_rules`, `offerings`, `capacity` |
 | [`publications.schema.json`](publications.schema.json) | JSON | 484 B / 16L | JSON Schema: publications.schema.json |
 | [`services.schema.json`](services.schema.json) | JSON | 84 B / 4L | JSON Schema: services.schema.json |
 | [`tiers.schema.json`](tiers.schema.json) | JSON | 789 B / 41L | JSON Schema: tiers.schema.json; Required: `tiers`, `precedence_rule` |
+| [`training-pricing.schema.json`](training-pricing.schema.json) | JSON | 3.0 KB / 132L | JSON Schema: training-pricing.schema.json; Required: `currency`, `general_payment_rules`, `ip_rules`, `offerings`, `capacity` |
 
 ## Context & Cross-References
 

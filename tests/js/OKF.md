@@ -3,7 +3,7 @@ type: module
 title: "Modular JavaScript Unit & DOM Test Suite"
 description: "Zero-dependency Node.js test harness and 13 modular test suites (200 assertions across 18 sections) verifying pricing calculators, payment schedules, tier calculators, components navigation, and Mermaid link rewriting."
 tags: [tests, javascript-tests, node, calculator-tests]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Modular JavaScript Unit & DOM Test Suite
@@ -13,9 +13,9 @@ Zero-dependency Node.js test harness and 13 modular test suites (200 assertions 
 ## Live Directory Telemetry
 
 - **Path**: `/tests/js`
-- **Direct Files**: 15 (15 JavaScript)
+- **Direct Files**: 16 (16 JavaScript)
 - **Subdirectories**: 0
-- **Total Size**: 111.7 KB | **Text/Code Lines**: 2,995
+- **Total Size**: 122.1 KB | **Text/Code Lines**: 3,254
 - **Primary Workflow**: Run `node pricing-tests.js` directly or via `python3 python/run_tests.py`.
 
 ## Directory Role & Agent Invariants
@@ -31,12 +31,13 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`runner.js`](runner.js) | JavaScript | 3.4 KB / 89L | runner.js - Modular JavaScript Test Suite Runner; Functions: `runAllModules` |
-| [`test_business_services.js`](test_business_services.js) | JavaScript | 5.7 KB / 153L | test_business_services.js - Business Pick-Services Tests (up to 10 seats); 1 section(s), 0 assertion(s) |
-| [`test_components.js`](test_components.js) | JavaScript | 16.6 KB / 543L | test_components.js - Unit Tests for components.js.; 1 section(s), 0 assertion(s) |
+| [`runner.js`](runner.js) | JavaScript | 3.6 KB / 91L | runner.js - Modular JavaScript Test Suite Runner; Functions: `runAllModules` |
+| [`test_business_services.js`](test_business_services.js) | JavaScript | 5.8 KB / 153L | test_business_services.js - Business Pick-Services Tests (up to 10 seats); 1 section(s), 0 assertion(s) |
+| [`test_components.js`](test_components.js) | JavaScript | 16.7 KB / 543L | test_components.js - Unit Tests for components.js.; 1 section(s), 0 assertion(s) |
 | [`test_custom_package.js`](test_custom_package.js) | JavaScript | 2.6 KB / 89L | test_custom_package.js - Custom Amount Package Tests; 1 section(s), 0 assertion(s) |
-| [`test_data_integrity.js`](test_data_integrity.js) | JavaScript | 5.8 KB / 132L | test_data_integrity.js - Data Integrity & Metadata Tests; 1 section(s), 0 assertion(s) |
-| [`test_dom_controller.js`](test_dom_controller.js) | JavaScript | 13.8 KB / 280L | test_dom_controller.js - DOM Controller Simulated Live-Update Tests (pricing.html Pane); 1 section(s), 0 assertion(s) |
+| [`test_data_integrity.js`](test_data_integrity.js) | JavaScript | 5.5 KB / 130L | test_data_integrity.js - Data Integrity & Metadata Tests; 1 section(s), 0 assertion(s) |
+| [`test_development_pricing.js`](test_development_pricing.js) | JavaScript | 10.4 KB / 259L | test_development_pricing.js - Unit & DOM Simulation Tests for Standalone; 1 section(s), 0 assertion(s) |
+| [`test_dom_controller.js`](test_dom_controller.js) | JavaScript | 13.8 KB / 280L | test_dom_controller.js - DOM Controller Simulated Live-Update Tests (training-pricing.html Pane); 1 section(s), 0 assertion(s) |
 | [`test_edge_cases.js`](test_edge_cases.js) | JavaScript | 1.7 KB / 43L | test_edge_cases.js - Defensive Edge Cases & Malformed Inputs Tests; 1 section(s), 0 assertion(s) |
 | [`test_extra_participants.js`](test_extra_participants.js) | JavaScript | 4.3 KB / 103L | test_extra_participants.js - Business Extra Participant Scaling Tests (+ $250/seat scaled by tier); 1 section(s), 0 assertion(s) |
 | [`test_flagship_packages.js`](test_flagship_packages.js) | JavaScript | 8.2 KB / 186L | test_flagship_packages.js - Flagship Package Tests; 1 section(s), 0 assertion(s) |

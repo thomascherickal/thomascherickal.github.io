@@ -21,7 +21,7 @@ def export_site_data(out_path=None):
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     data = SSOTData()
     payload = {
-        "pricing": data.raw["pricing"],
+        "training-pricing": data.raw["training-pricing"],
         "tiers": data.raw["tiers"],
         "contact": data.raw["contact"],
         "config": data.raw["config"],

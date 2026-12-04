@@ -3,7 +3,7 @@ type: dataset
 title: "AI Agent Orchestration Visual Assets"
 description: "Compressed multi-agent topology diagrams and visual assets for orchestration service pages."
 tags: [assets, orchestration, swarms, mcp]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # AI Agent Orchestration Visual Assets
@@ -37,5 +37,5 @@ No direct files yet (ready for new files matching this directory's workflow).
 - Canonical Specification: [`AGENTS.md`](../../AGENTS.md) (`CLAUDE.md` and `GEMINI.md` symlink to `AGENTS.md`)
 - Repository Telemetry: [`METRICS.md`](../../METRICS.md)
 - Related: [`business-services/`](../../business-services/OKF.md) - Enterprise & Business AI Services Catalog (16 Services)
-- Related: [`personal-services/`](../../personal-services/OKF.md) - Personal AI Training Services Catalog (16 Services)
+- Related: [`personal-services/`](../../personal-services/OKF.md) - Personal AI Training Services Catalog (0 Services)
 - Related: [`assets/`](../../assets/OKF.md) - Global Site Assets, Branding & Generated Data Hub

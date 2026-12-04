@@ -55,7 +55,7 @@ def extract_meta(rel_path: str) -> tuple:
 
 def generate_rss():
     targets = (
-        ["index.html", "articles.html", "writing.html", "pricing.html", "guarantees.html", "faqs.html"]
+        ["index.html", "articles.html", "writing.html", "training-pricing.html", "development-pricing.html", "python-ai-engineer.html", "go-cloud-engineer.html", "rust-systems-engineer.html", "guarantees.html", "faqs.html"]
         + sorted(glob.glob("claude-training/*.html", root_dir=REPO_DIR))
         + sorted(glob.glob("gemini-training/*.html", root_dir=REPO_DIR))
         + sorted(glob.glob("business-services/*.html", root_dir=REPO_DIR))

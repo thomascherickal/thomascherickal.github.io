@@ -218,7 +218,7 @@ class TestHTMLUISuiteMixin20:
         """Verifies 10 equal 10% milestone installment copy renders across index, pricing, contact, and tier pages."""
         targets = [
             "index.html",
-            "pricing.html",
+            "training-pricing.html",
             "contact.html",
             "pricing/pricing-tier-1-usa-uk-eu-100.html",
             "pricing/pricing-tier-2-brazil-malaysia-75.html",

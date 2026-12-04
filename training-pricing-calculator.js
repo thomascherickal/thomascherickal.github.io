@@ -1,8 +1,8 @@
 /**
- * pricing-calculator.js
+ * training-pricing-calculator.js
  * Purchasing Power Parity (PPP) & Tier Rate Calculator Engine
  * Handles parity tier multipliers, client mode (individual vs business),
- * multi-service selection, extra seat calculations, and dynamic UI updates across pricing.html.
+ * multi-service selection, extra seat calculations, and dynamic UI updates across training-pricing.html.
  */
 
 (function (root, factory) {
@@ -198,7 +198,7 @@
   }
 
   /**
-   * DOM Controller for pricing.html
+   * DOM Controller for training-pricing.html
    */
   function initDOMController() {
     if (typeof document === 'undefined') return;

@@ -192,5 +192,5 @@ Official documentation, research papers, and developer guides referenced in this
 
 ### Ready to Orchestrate Production Claude AI Agent Teams?
 - [Schedule Strategy Consultation via Email →](contact.html)
-- [View Advisory Packages & Rates](pricing.html)
+- [View Advisory Packages & Rates](training-pricing.html)
 - [Explore Claude Agents Suite](claude-101.html)

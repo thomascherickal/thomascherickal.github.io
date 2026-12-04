@@ -224,7 +224,7 @@ class TestHTMLUISuiteMixin89:
                 failures.append(f"{rel}: missing section.cta-banner")
                 continue
             bhtml = str(banner)
-            if "pricing.html" not in bhtml or "linkedin.com/in/thomascherickal" not in bhtml:
-                failures.append(f"{rel}: cta-banner missing pricing.html or LinkedIn link")
+            if "training-pricing.html" not in bhtml or "linkedin.com/in/thomascherickal" not in bhtml:
+                failures.append(f"{rel}: cta-banner missing training-pricing.html or LinkedIn link")
         self.assertEqual(failures, [], "Training guide CTA banner failures:\n" + "\n".join(failures[:15]))
 

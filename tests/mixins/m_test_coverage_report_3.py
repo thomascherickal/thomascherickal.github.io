@@ -41,8 +41,8 @@ class TestCoverageReportMixin3:
             }
         }
         mock_js = {
-            "pricing-calculator.js": {
-                "path": os.path.join(REPO_DIR, "pricing-calculator.js"),
+            "training-pricing-calculator.js": {
+                "path": os.path.join(REPO_DIR, "training-pricing-calculator.js"),
                 "executable_lines": 600,
                 "covered_lines": 590,
                 "missed_lines": 10,
@@ -62,7 +62,7 @@ class TestCoverageReportMixin3:
                 self.assertIn("# Git Commit Report", content)
                 self.assertIn("## Test Coverage Report (Python & JavaScript)", content)
                 self.assertIn("### Coverage Executive Summary", content)
-                self.assertIn("pricing-calculator.js", content)
+                self.assertIn("training-pricing-calculator.js", content)
                 self.assertIn("check_links.py", content)
                 self.assertNotIn(chr(0x2014), content)
 

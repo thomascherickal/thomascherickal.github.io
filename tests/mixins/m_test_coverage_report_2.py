@@ -31,7 +31,7 @@ class TestCoverageReportMixin2:
         os.makedirs(v8_dir, exist_ok=True)
 
         # Create a tiny JS file in temp_dir
-        js_file = os.path.join(self.temp_dir, "pricing-calculator.js")
+        js_file = os.path.join(self.temp_dir, "training-pricing-calculator.js")
         js_src = "// Comment line\nconst a = 1;\nconst b = 2;\n"
         with open(js_file, "w", encoding="utf-8") as f:
             f.write(js_src)
@@ -42,7 +42,7 @@ class TestCoverageReportMixin2:
             with open(v8_valid, "w", encoding="utf-8") as f:
                 json.dump({
                     "result": [{
-                        "url": "file:///path/pricing-calculator.js",
+                        "url": "file:///path/training-pricing-calculator.js",
                         "functions": [{
                             "ranges": [
                                 {"startOffset": 0, "endOffset": 28, "count": 1},
@@ -57,8 +57,8 @@ class TestCoverageReportMixin2:
         with patch.object(cov_reporter, "REPO_DIR", self.temp_dir), \
              patch("subprocess.run", side_effect=fake_node_run):
             results = cov_reporter.run_javascript_coverage(v8_dir)
-            self.assertIn("pricing-calculator.js", results)
-            info = results["pricing-calculator.js"]
+            self.assertIn("training-pricing-calculator.js", results)
+            info = results["training-pricing-calculator.js"]
             self.assertEqual(info["executable_lines"], 2)
             self.assertEqual(info["covered_lines"], 1)
             self.assertEqual(info["missed_lines"], 1)

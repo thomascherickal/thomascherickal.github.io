@@ -3,7 +3,7 @@ type: module
 title: "Claude Training Markdown Mirrors"
 description: "Synchronized Markdown mirrors for all Anthropic Claude engineering guides in `claude-training/`."
 tags: [md-html-sync, claude-training, markdown]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Claude Training Markdown Mirrors
@@ -15,7 +15,7 @@ Synchronized Markdown mirrors for all Anthropic Claude engineering guides in `cl
 - **Path**: `/md-html-sync/claude-training`
 - **Direct Files**: 18 (18 Markdown)
 - **Subdirectories**: 0
-- **Total Size**: 30.2 KB | **Text/Code Lines**: 532
+- **Total Size**: 30.4 KB | **Text/Code Lines**: 532
 - **Primary Workflow**: Synchronized automatically from `claude-training/*.html` via `python3 python/md_html_sync.py`.
 
 ## Directory Role & Agent Invariants

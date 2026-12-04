@@ -78,7 +78,7 @@ class TestPythonToolsMixin6:
                 '</div></body></html>'
             )
 
-        with open(os.path.join(self.temp_dir, "pricing.html"), "w", encoding="utf-8") as f:
+        with open(os.path.join(self.temp_dir, "training-pricing.html"), "w", encoding="utf-8") as f:
             f.write(
                 '<html><body>'
                 '<div class="package-card"><h2>Pkg 1</h2><div>$3000 USD</div>'
@@ -158,7 +158,7 @@ class TestPythonToolsMixin6:
 
         self.assertTrue(os.path.exists(os.path.join(sync_out, "articles.md")))
         self.assertTrue(os.path.exists(os.path.join(sync_out, "writing.md")))
-        self.assertTrue(os.path.exists(os.path.join(sync_out, "pricing.md")))
+        self.assertTrue(os.path.exists(os.path.join(sync_out, "training-pricing.md")))
         self.assertTrue(os.path.exists(os.path.join(sync_out, "expertise.md")))
         self.assertTrue(os.path.exists(os.path.join(sync_out, "faqs.md")))
         self.assertTrue(os.path.exists(os.path.join(sync_out, "all-business-services.md")))

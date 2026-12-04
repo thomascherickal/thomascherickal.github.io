@@ -112,7 +112,7 @@ def tier_precedence_phrase(data: SSOTData) -> str:
 def _book_price_value(data: SSOTData, spec: str) -> float:
     """Resolve 'book_id:preorder' or 'book_id:release' to a numeric USD price."""
     book_id, kind = [p.strip() for p in spec.split(":", 1)]
-    book = data.raw["pricing"]["books"][book_id]
+    book = data.raw["training-pricing"]["books"][book_id]
     key = {"preorder": "preorder_price_usd", "release": "release_price_usd"}[kind]
     return float(book[key])
 
@@ -142,14 +142,14 @@ def book_discount_pct(data: SSOTData, book_id: str) -> str:
 def book_valid_until(data: SSOTData, spec: str) -> str:
     """Return the pre-order deadline for 'book_id:short' ('Dec 31, 2026') or 'book_id:long' ('December 31, 2026')."""
     book_id, style = [p.strip() for p in spec.split(":", 1)]
-    d = datetime.date.fromisoformat(data.raw["pricing"]["books"][book_id]["preorder_valid_until"])
+    d = datetime.date.fromisoformat(data.raw["training-pricing"]["books"][book_id]["preorder_valid_until"])
     month = d.strftime("%B") if style == "long" else d.strftime("%b")
     return f"{month} {d.day}, {d.year}"
 
 
 def book_preorder_status(data: SSOTData, book_id: str) -> str:
     """Return the full pre-order status sentence used in Markdown mirrors."""
-    perk = data.raw["pricing"]["books"][book_id]["patreon_perk"]
+    perk = data.raw["training-pricing"]["books"][book_id]["patreon_perk"]
     return (
         f"Pre-Order Status - {book_price(data, f'{book_id}:preorder')} USD pre-release until "
         f"{book_valid_until(data, f'{book_id}:long')} ({book_price(data, f'{book_id}:release')} USD after release)"
@@ -159,8 +159,37 @@ def book_preorder_status(data: SSOTData, book_id: str) -> str:
 
 def quarterly_cap_phrase(data: SSOTData) -> str:
     """Return canonical quarterly flagship cohort cap."""
-    cap = data.raw["pricing"]["capacity"]["flagship_cohorts_per_quarter"]
+    cap = data.raw["training-pricing"]["capacity"]["flagship_cohorts_per_quarter"]
     return f"{cap} flagship cohorts per quarter"
+
+
+def dev_hourly_rate(data: SSOTData, discipline_id: str) -> str:
+    """Return US baseline hourly rate for a development discipline, e.g. '$150/hr'."""
+    rate = data.raw["development-pricing"]["disciplines"][discipline_id]["hourly_rate_usd"]
+    return f"{money(rate)}/hr"
+
+
+def dev_tier_price(data: SSOTData, spec: str) -> str:
+    """Return single-tier development price for 'discipline:scope:tier', e.g. '$28,000' or 'Custom'."""
+    disc_id, scope_id, tier_str = [p.strip() for p in spec.split(":", 2)]
+    base = float(data.raw["development-pricing"]["disciplines"][disc_id]["scopes"][scope_id]["base_usd"])
+    tier = data.tiers[tier_str]
+    if int(tier["tier"]) == 6:
+        return "Custom"
+    return money(base * float(tier["multiplier"]))
+
+
+def dev_tier_price_list(data: SSOTData, spec: str) -> str:
+    """Return 6-tier parity list for 'discipline:scope', e.g. '$12,000 / $9,000 / ... / Custom'."""
+    disc_id, scope_id = [p.strip() for p in spec.split(":", 1)]
+    base = float(data.raw["development-pricing"]["disciplines"][disc_id]["scopes"][scope_id]["base_usd"])
+    parts = []
+    for t in data.tiers_list:
+        if t["tier"] == 6:
+            parts.append("Custom")
+        else:
+            parts.append(money(base * float(t["multiplier"])))
+    return " / ".join(parts)
 
 
 FORMATTERS = {
@@ -182,6 +211,9 @@ FORMATTERS = {
     "book_discount_pct": book_discount_pct,
     "book_valid_until": book_valid_until,
     "book_preorder_status": book_preorder_status,
+    "dev_hourly_rate": dev_hourly_rate,
+    "dev_tier_price": dev_tier_price,
+    "dev_tier_price_list": dev_tier_price_list,
 }
 
 

@@ -205,7 +205,7 @@ async function run(harness) {
     const navUl = new MockElement('ul', 'nav-links');
     const li1 = new MockElement('li');
     const link1 = new MockElement('a');
-    link1.setAttribute('href', 'pricing.html');
+    link1.setAttribute('href', 'training-pricing.html');
     link1.textContent = 'Pricing';
     li1.appendChild(link1);
 
@@ -231,14 +231,14 @@ async function run(harness) {
       body: body
     };
     global.window = {
-      location: { pathname: '/pricing.html' },
+      location: { pathname: '/training-pricing.html' },
       innerWidth: 1200
     };
 
     components.syncActiveNav();
 
     assert(
-      "Navigation Highlighting: Matches active page 'pricing.html'",
+      "Navigation Highlighting: Matches active page 'training-pricing.html'",
       link1.classList.contains('active') && link1.getAttribute('aria-current') === 'page',
       "link1 should have active class and aria-current=page"
     );

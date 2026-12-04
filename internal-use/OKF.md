@@ -3,7 +3,7 @@ type: module
 title: "Internal Trainer Mastery & Operational Runbooks"
 description: "Private internal trainer documentation, delivery sprint protocols, and full-catalog teaching preparation materials (excluded from public navigation and sitemaps)."
 tags: [internal-use, trainer-guide, playbooks, delivery]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Internal Trainer Mastery & Operational Runbooks
@@ -15,7 +15,7 @@ Private internal trainer documentation, delivery sprint protocols, and full-cata
 - **Path**: `/internal-use`
 - **Direct Files**: 2 (1 DOCX, 1 Markdown)
 - **Subdirectories**: 0
-- **Total Size**: 43.8 KB | **Text/Code Lines**: 210
+- **Total Size**: 43.9 KB | **Text/Code Lines**: 210
 - **Primary Workflow**: Keep excluded from `header.html` and `sitemap.xml`; preserve zero emojis and zero em-dashes.
 
 ## Directory Role & Agent Invariants
@@ -31,7 +31,7 @@ Leaf directory (no child directories).
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
 | [`Proof of Value Proposition - Final Version.docx`](Proof of Value Proposition - Final Version.docx) | DOCX | 18.5 KB | Plain-text Word syndication footer template |
-| [`trainer-guide.md`](trainer-guide.md) | Markdown | 25.3 KB / 210L | Heading: "Comprehensive Website Evaluation & Trainer Mastery Report: `thedigitalfuturist.com`"; 8 H2 section(s), 3,305 words |
+| [`trainer-guide.md`](trainer-guide.md) | Markdown | 25.4 KB / 210L | Heading: "Comprehensive Website Evaluation & Trainer Mastery Report: `thedigitalfuturist.com`"; 8 H2 section(s), 3,305 words |
 
 ## Context & Cross-References
 

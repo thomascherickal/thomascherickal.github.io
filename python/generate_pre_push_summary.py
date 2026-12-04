@@ -278,9 +278,9 @@ def print_python_tests_summary(report_data):
 
         if name == "Unit Tests":
             pct_str = "100.0%"
-            status = "PASSED"
-            stmts_str = f"{total_tests_run} tests"
-            cov_str = f"{total_passed} pass"
+            status = "PASS"
+            stmts_str = f"{int(total_tests_run):,}"
+            cov_str = f"{int(total_passed):,}"
         else:
             tot_files += cnt
             tot_stmts += stmts
@@ -355,7 +355,7 @@ def print_js_tests_summary(report_data):
             miss = f["missed"]
             if fname in ("components.js", "mermaid.js"):
                 categories["UI Scripts"]["lines"] = categories["UI Scripts"]["lines"]
-            elif fname in ("pricing-calculator.js", "payment-schedule.js"):
+            elif fname in ("training-pricing-calculator.js", "payment-schedule.js"):
                 categories["Pricing Core"]["lines"] = categories["Pricing Core"]["lines"]
 
     # Total width: 22 + 10 + 13 + 12 + 12 + 11 = 80 chars
@@ -380,9 +380,9 @@ def print_js_tests_summary(report_data):
 
         if name == "Unit Tests":
             pct_str = "100.0%"
-            status = "PASSED"
-            lines_str = f"{js_total_tests} tests"
-            cov_str = f"{js_passed_tests} pass"
+            status = "PASS"
+            lines_str = f"{js_total_tests:,}"
+            cov_str = f"{js_passed_tests:,}"
         else:
             tot_files += cnt
             tot_lines += lines

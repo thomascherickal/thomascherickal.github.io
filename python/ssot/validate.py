@@ -92,14 +92,14 @@ def validate_all(data_dir=DATA_DIR, schema_dir=SCHEMA_DIR):
                     errors.append(f"{fname} ({path}): forbidden LLM version number '{m.group(0)}'")
 
     # Cross-file & pricing invariants
-    pricing = loaded.get("pricing.json", {})
+    pricing = loaded.get("training-pricing.json", loaded.get("pricing.json", {}))
     for off in pricing.get("offerings", []):
         oid = off.get("id", "<unknown>")
         cap = off.get("cohort_capacity", {})
         inc = cap.get("included_seats", 0)
         mx = cap.get("max_seats", 0)
         if inc > mx:
-            errors.append(f"pricing.json ({oid}): included_seats ({inc}) > max_seats ({mx})")
+            errors.append(f"training-pricing.json ({oid}): included_seats ({inc}) > max_seats ({mx})")
 
         sched = off.get("schedule", {})
         total_days = sched.get("total_calendar_duration_days", 0)
@@ -107,24 +107,24 @@ def validate_all(data_dir=DATA_DIR, schema_dir=SCHEMA_DIR):
         if ms:
             pct_sum = sum(m.get("percentage", 0) for m in ms)
             if pct_sum != 100:
-                errors.append(f"pricing.json ({oid}): milestone percentages sum to {pct_sum}, expected 100")
+                errors.append(f"training-pricing.json ({oid}): milestone percentages sum to {pct_sum}, expected 100")
             for idx, m in enumerate(ms, 1):
                 if m.get("installment") != idx:
-                    errors.append(f"pricing.json ({oid}): milestone installment {m.get('installment')} != {idx}")
+                    errors.append(f"training-pricing.json ({oid}): milestone installment {m.get('installment')} != {idx}")
                 day = m.get("due_after_day", 0)
                 if day <= 0 or day > total_days:
-                    errors.append(f"pricing.json ({oid}): due_after_day ({day}) outside 1..{total_days}")
+                    errors.append(f"training-pricing.json ({oid}): due_after_day ({day}) outside 1..{total_days}")
 
     # Book pricing invariants (pre-order must be below release price; valid ISO deadline)
     for book_id, book in pricing.get("books", {}).items():
         pre = book.get("preorder_price_usd")
         rel = book.get("release_price_usd")
         if isinstance(pre, (int, float)) and isinstance(rel, (int, float)) and pre >= rel:
-            errors.append(f"pricing.json (books.{book_id}): preorder_price_usd ({pre}) must be below release_price_usd ({rel})")
+            errors.append(f"training-pricing.json (books.{book_id}): preorder_price_usd ({pre}) must be below release_price_usd ({rel})")
         try:
             datetime.date.fromisoformat(book.get("preorder_valid_until", ""))
         except (TypeError, ValueError):
-            errors.append(f"pricing.json (books.{book_id}): preorder_valid_until is not a valid ISO date")
+            errors.append(f"training-pricing.json (books.{book_id}): preorder_valid_until is not a valid ISO date")
 
     # Tier invariants: consistent multipliers & no duplicate countries unless precedence_rule exists
     tiers_data = loaded.get("tiers.json", {})

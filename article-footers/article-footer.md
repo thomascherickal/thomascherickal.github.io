@@ -36,7 +36,7 @@ Thomas writes and codes for power users, developers, businesses, and executive a
 
 ### Action Links & Consulting
 - **Personal AI Transformation**: [https://thomascherickal.github.io/personal-ai-training.html](https://thomascherickal.github.io/personal-ai-training.html)
-- **Pricing & Parity Index**: [https://thedigitalfuturist.com/pricing.html](https://thedigitalfuturist.com/pricing.html)
+- **Pricing & Parity Index**: [https://thedigitalfuturist.com/training-pricing.html](https://thedigitalfuturist.com/training-pricing.html)
 - **View Articles & Case Studies**: [https://thomascherickal.github.io/articles.html](https://thomascherickal.github.io/articles.html)
 - **Browse Published Articles**: [https://thomascherickal.github.io/writing.html](https://thomascherickal.github.io/writing.html)
 - **Book 1:1 Consulting**: [https://topmate.io/thomascherickal](https://topmate.io/thomascherickal)

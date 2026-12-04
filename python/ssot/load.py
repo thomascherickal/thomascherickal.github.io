@@ -22,8 +22,9 @@ class SSOTData:
                 with open(os.path.join(data_dir, fname), encoding="utf-8") as f:
                     self.raw[key] = json.load(f)
 
+        pricing_raw = self.raw.get("training-pricing", self.raw.get("pricing", {}))
         self.offerings = {
-            o["id"]: o for o in self.raw.get("pricing", {}).get("offerings", []) if "id" in o
+            o["id"]: o for o in pricing_raw.get("offerings", []) if "id" in o
         }
         self.tiers = {
             str(t["tier"]): t for t in self.raw.get("tiers", {}).get("tiers", []) if "tier" in t
@@ -41,10 +42,12 @@ class SSOTData:
             cur = self.offerings
         elif head == "tiers":
             cur = self.tiers
+        elif head == "pricing" and "training-pricing" in self.raw:
+            cur = self.raw["training-pricing"]
         elif head in self.raw:
             cur = self.raw[head]
-        elif head in self.raw.get("pricing", {}):
-            cur = self.raw["pricing"][head]
+        elif head in self.raw.get("training-pricing", self.raw.get("pricing", {})):
+            cur = self.raw.get("training-pricing", self.raw.get("pricing", {}))[head]
         elif head in self.raw.get("config", {}):
             cur = self.raw["config"][head]
         else:

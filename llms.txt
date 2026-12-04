@@ -16,10 +16,14 @@ Thomas Cherickal trains individuals, freshers, developers, corporate teams, engi
 
 ## Authoritative Offers, Pricing & Purchasing Power Parity (PPP)
 
-All pricing below is rendered deterministically from `data/pricing.json` and `data/tiers.json` across 6 global Purchasing Power Parity (PPP) tiers (Tier 1: 100%, Tier 2: 75%, Tier 3: 50%, Tier 4 Startups: 50%, Tier 5 Universities & Non-Profits: 25%, Tier 6 UN LDCs & Relief: Custom). When a country appears in both Tier 3 and Tier 6, Tier 6 takes precedence.
+All pricing below is rendered deterministically from `data/training-pricing.json` and `data/tiers.json` across 6 global Purchasing Power Parity (PPP) tiers (Tier 1: 100%, Tier 2: 75%, Tier 3: 50%, Tier 4 Startups: 50%, Tier 5 Universities & Non-Profits: 25%, Tier 6 UN LDCs & Relief: Custom). When a country appears in both Tier 3 and Tier 6, Tier 6 takes precedence.
 
 - **AI Training Flagship (Teams & Individuals)**: <!--ssot:fmt.tier_price_list(flagship-business-training)-->$1,000 / $750 / $500 / $500 / $250 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(flagship-business-training)-->2 calendar months (includes weekends as holidays)<!--/ssot--> (30 days live engineering training + 30 calendar days dedicated support included at $0 extra charge). Covers <!--ssot:fmt.seats_phrase(flagship-business-training)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot--> (extra seats scaled by PPP). Quarterly cap: <!--ssot:fmt.quarterly_cap_phrase()-->2 flagship cohorts per quarter<!--/ssot-->.
 - **Individual Service Picks (16 Standalone Services)**: <!--ssot:fmt.tier_price_list(individual-service-business)-->$100 / $75 / $50 / $50 / $25 / Custom<!--/ssot--> USD for <!--ssot:fmt.duration_phrase(individual-service-business)-->10 calendar days (includes weekends as holidays)<!--/ssot-->. Covers <!--ssot:fmt.seats_phrase(individual-service-business)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot-->.
+- **Software Development Pricing (18 Focused Niche Projects, Modular, 100% Test Coverage - 6-Tier PPP Applied)**:
+  - **Python AI Engineer Projects (<!--ssot:fmt.dev_hourly_rate(python-ai)-->$150/hr<!--/ssot--> US Tier 1 Baseline, 6 Projects)**: Local LLM Stack <!--ssot:fmt.dev_tier_price_list(python-ai:local-llm-stack)-->$8,000 / $6,000 / $4,000 / $4,000 / $2,000 / Custom<!--/ssot--> USD | Eval & TDD Suite <!--ssot:fmt.dev_tier_price_list(python-ai:eval-tdd-harness)-->$9,000 / $6,750 / $4,500 / $4,500 / $2,250 / Custom<!--/ssot--> USD | Multi-Agent & MCP Server <!--ssot:fmt.dev_tier_price_list(python-ai:agent-orchestrator)-->$10,000 / $7,500 / $5,000 / $5,000 / $2,500 / Custom<!--/ssot--> USD | FastAPI Microservice <!--ssot:fmt.dev_tier_price_list(python-ai:fastapi-llm-gateway)-->$11,000 / $8,250 / $5,500 / $5,500 / $2,750 / Custom<!--/ssot--> USD | LoRA Pipeline <!--ssot:fmt.dev_tier_price_list(python-ai:lora-finetune)-->$14,000 / $10,500 / $7,000 / $7,000 / $3,500 / Custom<!--/ssot--> USD | Private GraphRAG <!--ssot:fmt.dev_tier_price_list(python-ai:graphrag-pipeline)-->$15,000 / $11,250 / $7,500 / $7,500 / $3,750 / Custom<!--/ssot--> USD.
+  - **Go Cloud Engineer Projects (<!--ssot:fmt.dev_hourly_rate(go-cloud)-->$175/hr<!--/ssot--> US Tier 1 Baseline, 6 Projects)**: Distroless K8s/OTel Service <!--ssot:fmt.dev_tier_price_list(go-cloud:k8s-otel-service)-->$10,000 / $7,500 / $5,000 / $5,000 / $2,500 / Custom<!--/ssot--> USD | AI FinOps Budget Proxy <!--ssot:fmt.dev_tier_price_list(go-cloud:finops-budget-proxy)-->$12,000 / $9,000 / $6,000 / $6,000 / $3,000 / Custom<!--/ssot--> USD | SSE Stream Broker <!--ssot:fmt.dev_tier_price_list(go-cloud:sse-streaming-broker)-->$13,000 / $9,750 / $6,500 / $6,500 / $3,250 / Custom<!--/ssot--> USD | Zero-Trust PII Proxy <!--ssot:fmt.dev_tier_price_list(go-cloud:pii-redaction-proxy)-->$13,500 / $10,125 / $6,750 / $6,750 / $3,375 / Custom<!--/ssot--> USD | TinyGo Workers AI Gateway <!--ssot:fmt.dev_tier_price_list(go-cloud:ai-edge-gateway)-->$14,000 / $10,500 / $7,000 / $7,000 / $3,500 / Custom<!--/ssot--> USD | gRPC Service <!--ssot:fmt.dev_tier_price_list(go-cloud:grpc-microservice)-->$15,000 / $11,250 / $7,500 / $7,500 / $3,750 / Custom<!--/ssot--> USD.
+  - **Rust Systems Engineer Projects (<!--ssot:fmt.dev_hourly_rate(rust-systems)-->$200/hr<!--/ssot--> US Tier 1 Baseline, 6 Projects)**: PyO3 Accelerator <!--ssot:fmt.dev_tier_price_list(rust-systems:pyo3-accelerator)-->$12,000 / $9,000 / $6,000 / $6,000 / $3,000 / Custom<!--/ssot--> USD | WASM Scanner <!--ssot:fmt.dev_tier_price_list(rust-systems:wasm-security-engine)-->$14,000 / $10,500 / $7,000 / $7,000 / $3,500 / Custom<!--/ssot--> USD | Tokio Agent Worker <!--ssot:fmt.dev_tier_price_list(rust-systems:tokio-agent-worker)-->$15,000 / $11,250 / $7,500 / $7,500 / $3,750 / Custom<!--/ssot--> USD | CPU SLM Runner <!--ssot:fmt.dev_tier_price_list(rust-systems:cpu-slm-runner)-->$16,000 / $12,000 / $8,000 / $8,000 / $4,000 / Custom<!--/ssot--> USD | Tauri AI Desktop Shell <!--ssot:fmt.dev_tier_price_list(rust-systems:tauri-ai-desktop)-->$17,000 / $12,750 / $8,500 / $8,500 / $4,250 / Custom<!--/ssot--> USD | wgpu/WGSL Kernel <!--ssot:fmt.dev_tier_price_list(rust-systems:wgpu-compute-kernel)-->$18,000 / $13,500 / $9,000 / $9,000 / $4,500 / Custom<!--/ssot--> USD.
 - **Payment Structure & Guarantees**: Strictly **$0 upfront**, billed in <!--ssot:fmt.installment_phrase(flagship-business-training)-->10 equal installments of 10%<!--/ssot--> due strictly after completed milestone blocks (Days 5-50 for Flagships; Days 1-10 for Service Picks). Includes the **Walkaway Guarantee** (walk away owing nothing more than already paid after any milestone, including the first) and **Apache 2.0 Licensing** with 100% client IP ownership.
 
 ---
@@ -27,7 +31,11 @@ All pricing below is rendered deterministically from `data/pricing.json` and `da
 ## Core Portal Pages & Markdown Mirrors
 
 - **Home**: https://thedigitalfuturist.com/ | Mirror: https://thedigitalfuturist.com/md-html-sync/home.md
-- **Pricing & 195-Country PPP Calculator**: https://thedigitalfuturist.com/pricing.html | Mirror: https://thedigitalfuturist.com/md-html-sync/pricing.md
+- **AI Training Pricing & 195-Country PPP Calculator**: https://thedigitalfuturist.com/training-pricing.html | Mirror: https://thedigitalfuturist.com/md-html-sync/training-pricing.md
+- **Development Pricing (Python AI, Go Cloud, Rust Systems)**: https://thedigitalfuturist.com/development-pricing.html | Mirror: https://thedigitalfuturist.com/md-html-sync/development-pricing.md
+- **Python AI Engineer**: https://thedigitalfuturist.com/python-ai-engineer.html | Mirror: https://thedigitalfuturist.com/md-html-sync/python-ai-engineer.md
+- **Go Cloud Engineer**: https://thedigitalfuturist.com/go-cloud-engineer.html | Mirror: https://thedigitalfuturist.com/md-html-sync/go-cloud-engineer.md
+- **Rust Systems Engineer**: https://thedigitalfuturist.com/rust-systems-engineer.html | Mirror: https://thedigitalfuturist.com/md-html-sync/rust-systems-engineer.md
 - **Global Parity Pricing Guide**: https://thedigitalfuturist.com/parity-pricing.html | Mirror: https://thedigitalfuturist.com/md-html-sync/parity-pricing.md
 - **Service Guarantees & Trust Architecture**: https://thedigitalfuturist.com/guarantees.html | Mirror: https://thedigitalfuturist.com/md-html-sync/guarantees.md
 - **All Business Services (16)**: https://thedigitalfuturist.com/all-business-services.html | Mirror: https://thedigitalfuturist.com/md-html-sync/all-business-services.md
@@ -68,11 +76,6 @@ All pricing below is rendered deterministically from `data/pricing.json` and `da
 - **Local AI for Sensitive Data**: https://thedigitalfuturist.com/business-services/business-service-local-ai-for-sensitive-data.html
 - **Local LLMs & Cost Slashing**: https://thedigitalfuturist.com/business-services/business-service-local-llms-cost-slashing.html
 - **Workflow Automations**: https://thedigitalfuturist.com/business-services/business-service-workflow-automations.html
-
----
-
-## 16 Personal AI Training Services
-
 
 ---
 

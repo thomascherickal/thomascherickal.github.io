@@ -55,7 +55,7 @@ class TestPythonToolsMixin7:
         os.makedirs(os.path.join(self.temp_dir, "claude-training"), exist_ok=True)
         state_file = os.path.join(sync_dir, ".sync-state.json")
 
-        # Create index.html, faqs.html, pricing.html, service page, and claude page
+        # Create index.html, faqs.html, training-pricing.html, service page, and claude page
         index_html = os.path.join(self.temp_dir, "index.html")
         with open(index_html, "w", encoding="utf-8") as f:
             f.write(
@@ -78,7 +78,7 @@ class TestPythonToolsMixin7:
                 '<p class="faq-answer">Old answer</p></div></main></body></html>'
             )
 
-        pricing_html = os.path.join(self.temp_dir, "pricing.html")
+        pricing_html = os.path.join(self.temp_dir, "training-pricing.html")
         with open(pricing_html, "w", encoding="utf-8") as f:
             f.write(
                 '<html><body><main><div class="package-card"><h2>Pkg</h2>'
@@ -100,7 +100,7 @@ class TestPythonToolsMixin7:
         mappings = {
             "index.html": "home.md",
             "faqs.html": "faqs.md",
-            "pricing.html": "pricing.md",
+            "training-pricing.html": "training-pricing.md",
             "business-services/svc.html": "business-services/svc.md",
             "claude-training/c1.html": "claude-training/c1.md"
         }

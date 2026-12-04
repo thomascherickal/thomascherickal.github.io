@@ -3,7 +3,7 @@ type: dataset
 title: "Agentic AI Systems Visual Assets"
 description: "Compressed architecture visuals supporting Agentic Assistants and persistent-memory agentic systems service pages."
 tags: [assets, agentic-systems, diagrams]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Agentic AI Systems Visual Assets
@@ -38,5 +38,5 @@ No direct files yet (ready for new files matching this directory's workflow).
 - Canonical Specification: [`AGENTS.md`](../../AGENTS.md) (`CLAUDE.md` and `GEMINI.md` symlink to `AGENTS.md`)
 - Repository Telemetry: [`METRICS.md`](../../METRICS.md)
 - Related: [`business-services/`](../../business-services/OKF.md) - Enterprise & Business AI Services Catalog (16 Services)
-- Related: [`personal-services/`](../../personal-services/OKF.md) - Personal AI Training Services Catalog (16 Services)
+- Related: [`personal-services/`](../../personal-services/OKF.md) - Personal AI Training Services Catalog (0 Services)
 - Related: [`assets/`](../../assets/OKF.md) - Global Site Assets, Branding & Generated Data Hub

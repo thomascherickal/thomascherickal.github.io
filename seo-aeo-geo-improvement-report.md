@@ -61,7 +61,7 @@ flowchart TD
 ### Action Item 1: Fix `llms.txt` Pricing Hallucinations, Broken URLs & Generate `llms-full.txt` (GEO)
 
 #### Why This Matters
-Generative engines (`ChatGPT`, `Claude`, `Perplexity`, `Gemini`) and coding agents increasingly fetch `/llms.txt` first to summarize a business. Right now, your live `llms.txt` contradicts `data/pricing.json`:
+Generative engines (`ChatGPT`, `Claude`, `Perplexity`, `Gemini`) and coding agents increasingly fetch `/llms.txt` first to summarize a business. Right now, your live `llms.txt` contradicts `data/training-pricing.json`:
 - Lines 38-45 quote **`$250 USD`** per individual service and **`Tier 1: $2,500`** for flagships, while the actual rates are **`$1,000 / $750 / $500 / $500 / $250 / Custom USD`** for Flagships and **`$100 / $75 / $50 / $50 / $25 / Custom USD`** for Individual Service Picks (both with 10 seats included, `+$100 / +$75 / +$50 / +$50 / +$25 / Custom USD` per extra seat up to 20 max, `$0` upfront, 10 equal 10% milestone installments).
 - Line 137 points to a broken URL: `personal-service-ai-budget-cost-limits-training.html` (the real file is `personal-service-ai-budget-cost-control.html`).
 - It lists only 12 Business and 12 Personal services instead of all 16 + 16.
@@ -85,10 +85,10 @@ Open `llms.txt` and replace the hardcoded pricing and service summary blocks wit
 1. Replace `personal-service-ai-budget-cost-limits-training.html` with `personal-service-ai-budget-cost-control.html`.
 2. Add the 4 missing Business services and 4 missing Personal services from `data/business-services.json` and `data/personal-services.json`.
 3. Remove LLM version numbers from prose (`Gemini 4 Argon` -> `Gemini Argon`, `Gemini 4 Carbon` -> `Gemini Carbon`, `Agentic 3` -> `Agentic Assistants`).
-4. Add direct Markdown mirror links under each section (e.g., `https://thedigitalfuturist.com/md-html-sync/pricing.md`), which LLMs parse with near-zero HTML boilerplate noise.
+4. Add direct Markdown mirror links under each section (e.g., `https://thedigitalfuturist.com/md-html-sync/training-pricing.md`), which LLMs parse with near-zero HTML boilerplate noise.
 
 **Step 1.3: Create `python/generate_llms_full.py` to build `llms-full.txt`**
-Create a small generator script that reads `data/*.json` and concatenates clean summaries of core pages (`index.html`, `pricing.html`, `guarantees.html`, `faqs.html`, `contact.html`, all 32 services, and all 36 guides) into `/llms-full.txt`:
+Create a small generator script that reads `data/*.json` and concatenates clean summaries of core pages (`index.html`, `training-pricing.html`, `guarantees.html`, `faqs.html`, `contact.html`, all 32 services, and all 36 guides) into `/llms-full.txt`:
 
 ```python
 #!/usr/bin/env python3
@@ -150,7 +150,7 @@ Search engines demote pages that compete for the exact same `<title>` tag (keywo
 - (Plus 11 more identical pairs: Advanced AI Agents, AI Budget & Cost Control, AI Second Brain, Claude Research Training, Continuous Learning & Synthesis, Gemini Research Training, Generative AI Transformation, Knowledge Graphs, Local AI for Sensitive Data, Local LLMs & Cost Slashing, Workflow Automations.)
 
 In addition:
-- **All 6 PPP tier pages** (`pricing/pricing-tier-1-*.html` through `pricing/pricing-tier-6-*.html`) copy the exact same `<meta name="description">` from `pricing.html`.
+- **All 6 PPP tier pages** (`pricing/pricing-tier-1-*.html` through `pricing/pricing-tier-6-*.html`) copy the exact same `<meta name="description">` from `training-pricing.html`.
 - **43 pages** exceed 60 characters in `<title>` (Google truncates around 580-600px / ~55-60 chars), and **42 pages** exceed 160 characters in `<meta name="description">`.
 
 #### Step-by-Step Tutorial
@@ -444,7 +444,7 @@ In every `claude-training/*.html` and `gemini-training/*.html` `TechArticle` nod
 ```bash
 python3 python/sync_schemas.py
 ```
-Validate key URLs (`index.html`, `pricing.html`, a business service page, and a Claude/Gemini guide) using Google's Rich Results Test (`https://search.google.com/test/rich-results`) and Schema Markup Validator (`https://validator.schema.org/`).
+Validate key URLs (`index.html`, `training-pricing.html`, a business service page, and a Claude/Gemini guide) using Google's Rich Results Test (`https://search.google.com/test/rich-results`) and Schema Markup Validator (`https://validator.schema.org/`).
 
 ---
 
@@ -534,7 +534,7 @@ On service and guide pages, turn vague headings into exact questions users ask A
 **Step 9.3: Complete SSOT Marker Migration across Commercial Pages**
 Only **4/87 pages** currently use `<!--ssot:...-->` markers (`docs/ssot-inventory.csv` tracks the remaining literals). Prioritize migrating:
 1. `llms.txt`
-2. `pricing.html` & `parity-pricing.html` & `pricing/pricing-tier-*.html`
+2. `training-pricing.html` & `parity-pricing.html` & `pricing/pricing-tier-*.html`
 3. `all-business-services.html` & `all-personal-services.html`
 4. All 32 pages in `business-services/` and `personal-services/`
 
@@ -645,11 +645,11 @@ Whenever you publish a deep guide on `thedigitalfuturist.com` first and syndicat
 2. On **Dev.to**: Set `canonical_url: https://thedigitalfuturist.com/<guide-path>` in the article frontmatter.
 3. On **Hashnode**: Set **Original Article URL** in post settings to `https://thedigitalfuturist.com/<guide-path>`.
 4. On **Medium**: Use **Import a story** (`medium.com/p/import`) or set Settings -> Advanced -> **Customize canonical link** to `https://thedigitalfuturist.com/<guide-path>`.
-5. Always include your standardized `article-footers/article-footer.md` linking to `https://thedigitalfuturist.com/pricing.html` and `https://thedigitalfuturist.com`.
+5. Always include your standardized `article-footers/article-footer.md` linking to `https://thedigitalfuturist.com/training-pricing.html` and `https://thedigitalfuturist.com`.
 
 **Step 11.2: Align `thomascherickal.com` and `thedigitalfuturist.com` Entity Signals**
 1. On `thomascherickal.com`, link prominently to `https://thedigitalfuturist.com` as your **Business Website** (`rel="me"`) and match the exact `Person` JSON-LD `sameAs` array on both domains.
-2. On your GitHub profile (`github.com/thomascherickal`) and pinned repository READMEs, set the website URL to `https://thedigitalfuturist.com` and include natural links to your flagship guides (`claude-training/claude-code.html`, `gemini-training/google-antigravity-ide.html`, `pricing.html`).
+2. On your GitHub profile (`github.com/thomascherickal`) and pinned repository READMEs, set the website URL to `https://thedigitalfuturist.com` and include natural links to your flagship guides (`claude-training/claude-code.html`, `gemini-training/google-antigravity-ide.html`, `training-pricing.html`).
 
 **Step 11.3: Publish Open-Source Companion Repositories & Benchmark Datasets (GEO Link Magnets)**
 AI search engines heavily cite original benchmarks and open-source repos:

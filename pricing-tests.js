@@ -10,7 +10,7 @@
  */
 
 const PricingCalculator = typeof require !== 'undefined'
-  ? require('./pricing-calculator.js')
+  ? require('./training-pricing-calculator.js')
   : window.PricingCalculator;
 
 // --- AUTHORITATIVE SYNCHRONIZED PRICING FACTS ---

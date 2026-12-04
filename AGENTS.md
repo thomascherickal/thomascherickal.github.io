@@ -38,11 +38,11 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 ## Call to Action (CTA) & Free LinkedIn Consultation Rule
 - **ALWAYS include the Free LinkedIn Consultation** link/button in **every Call to Action (CTA)** block, banner, or section created or updated across any page:
   `<a class="btn btn-linkedin" href="https://linkedin.com/in/thomascherickal" rel="noopener" target="_blank">Free LinkedIn Consultation ↗</a>`
-- Ensure it is prominently featured alongside other primary actions (such as `pricing.html` or `contact.html`).
+- Ensure it is prominently featured alongside other primary actions (such as `training-pricing.html` or `contact.html`).
 
 ## No New Offers, Services, or Custom CTAs in Training Guides (`gemini-training/` & `claude-training/`)
 - **DO NOT create new offers, new services, or new custom CTAs** in files added to `gemini-training/` or `claude-training/`.
-- Use appropriate existing CTAs only (the standard `section.cta-banner` linking to existing pages such as `../pricing.html`, `../contact.html`, and `https://linkedin.com/in/thomascherickal` with `Free LinkedIn Consultation ↗`, matching the established guides in those directories).
+- Use appropriate existing CTAs only (the standard `section.cta-banner` linking to existing pages such as `../training-pricing.html`, `../contact.html`, and `https://linkedin.com/in/thomascherickal` with `Free LinkedIn Consultation ↗`, matching the established guides in those directories).
 
 ## Model Version Numbers Rule (Claude, Gemini, and all LLMs)
 - **DO NOT include version numbers for any LLM models** (e.g., avoid Claude 3, Claude 3.5, Gemini 1.5, Gemini 2.5, Llama 3, Qwen 2.5, DeepSeek V3, etc.) anywhere across general website prose, documentation, or schemas.
@@ -148,7 +148,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
   - **10% in Ten Installments**: Invoiced in ten equal installments (10% each) due strictly after completed milestone blocks of training progress (Days 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 for Flagships; Days 1-10 for Service Picks).
   - **Walkaway Guarantee**: Walk away owing nothing more than already paid if not satisfied after any completed milestone training phase, including the first.
 - **Purchasing Power Parity (PPP) Explanation**:
-  - Every page mentioning pricing must provide a short explanation of the six 195-country Purchasing Power Parity (PPP) tiers and include a prominent link to `pricing.html`.
+  - Every page mentioning pricing must provide a short explanation of the six 195-country Purchasing Power Parity (PPP) tiers and include a prominent link to `training-pricing.html`.
 - **Global Parity Pricing Display Everywhere Rule**:
   - Wherever pricing is presented across the website (including Hero banners, package summaries, guarantee blocks, service pages, and guides), always display the full Purchasing Power Parity range to prominently highlight global parity access:
     - **Flagship Tiers**: `$1,000 / $750 / $500 / $500 / $250 / Custom USD` (representing Tier 1 through Tier 6).
@@ -179,7 +179,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 - **Tracked in Source Control (Included in Git)**: The `data/` directory is tracked in Git (never listed in `.gitignore`). All files within `data/*.json` are included in commits, pushes, and clones, ensuring authoritative project knowledge is versioned and preserved across repository clones.
 - **Strict Read-Only to Source Control Operations**: The `data/` directory is strictly read-only against all source control commands, scripts, and automated tooling. Commands from source control do not touch the `data/` directory. The `data/` directory is included in commits, pushes, and clones, but NEVER in reverts, rebase, resets, merges, checkouts, or other source control commands that could alter, undo, or overwrite user edits.
 - **Direct User Editing Only**: Only direct manual editing by the user works. No file in any other folder, no script, and no source control command is permitted to undo, overwrite, or modify the contents of the `data/` directory.
-- **Authoritative Data Directory (`data/*.json`)**: All JSON files residing in `data/*.json` (`pricing.json`, `tiers.json`, `business-services.json`, `config.json`, `publications.json`, `faqs.json`, `gemini.json`, `claude.json`) model the authoritative data specified by `GEMINI.md`.
+- **Authoritative Data Directory (`data/*.json`)**: All JSON files residing in `data/*.json` (`training-pricing.json`, `tiers.json`, `business-services.json`, `config.json`, `publications.json`, `faqs.json`, `gemini.json`, `claude.json`) model the authoritative data specified by `GEMINI.md`.
 - **Strict One-Way Data Propagation**: Data flows strictly outward in one direction: `data/*.json` -> `python/ssot/render.py` & `export_site_data.py` -> HTML / JS / Markdown / Schema files. Reverse writes, automatic modifications, or overwriting of `data/*.json` files by sync scripts or testing suites are strictly forbidden.
 - **Test Isolation & Sandbox Execution**: Tests that simulate or verify changes to data must never mutate repository files under `data/*.json`. Such tests must operate within isolated temporary sandboxes (e.g. `tempfile.mkdtemp()`).
 - **Pre-Test and Post-Test SHA-256 Integrity Verification**: `python/run_tests.py` computes cryptographic SHA-256 hashes of all `data/*.json` files prior to test execution and validates them immediately following execution. If any file in `data/` is altered, mutated, or created, the test suite aborts with exit code 1.
@@ -187,7 +187,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 
 ## New Files & Source Control Integrity Rule
 - **Mandatory Pricing & PPP Parity Audit**: Whenever any new file (HTML, Markdown, script, or documentation) is created, updated, or added to source control:
-  - All pricing mentions, rates, and Purchasing Power Parity (PPP) numbers across all 6 tiers must strictly conform to the authoritative figures specified in `GEMINI.md` and `data/pricing.json`.
+  - All pricing mentions, rates, and Purchasing Power Parity (PPP) numbers across all 6 tiers must strictly conform to the authoritative figures specified in `GEMINI.md` and `data/training-pricing.json`.
   - Flagships must be specified at **$1000 USD** for **2 calendar months** (30 days live + 30 calendar days dedicated support), with 10 seats included and additional seats at **$100 USD per seat** up to 20 seats max (scaled by Purchasing Power Parity).
   - Service picks must be specified at **$100 USD** base rate for **10 seats included**, with additional seats at **$100 USD per seat** up to 20 seats max (covering 5 days live + 5 days dedicated support, scaled by Purchasing Power Parity).
   - Advance deposit must strictly be **$0 upfront** (never corrupted strings or omitted dollar signs).
@@ -224,7 +224,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 
 ## Test Coverage Report Rule (Appended to LAST-COMMIT-REPORT.md)
 - **Automated Test Coverage Generation**: The repository-wide test coverage report for Python and JavaScript must be automatically generated and appended to `LAST-COMMIT-REPORT.md` before every commit, and staged as part of that commit.
-- **Comprehensive Dual-Stack Assessment**: Evaluates Python code coverage (using coverage tracer across `python/` and `python/ssot/`) and JavaScript code coverage (using native Node.js V8 code coverage `NODE_V8_COVERAGE` across `pricing-calculator.js`, `components.js`, and `mermaid.js`).
+- **Comprehensive Dual-Stack Assessment**: Evaluates Python code coverage (using coverage tracer across `python/` and `python/ssot/`) and JavaScript code coverage (using native Node.js V8 code coverage `NODE_V8_COVERAGE` across `training-pricing-calculator.js`, `components.js`, and `mermaid.js`).
 - **100% Coverage Target**: Enforces 100% test coverage across both Python and JavaScript codebases.
 
 ## Repository Metrics Rule (`METRICS.md`)

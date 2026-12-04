@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "currency",
+    "baseline_standard",
+    "quality_and_billing_rules",
+    "disciplines",
+    "addons"
+  ],
+  "properties": {
+    "currency": {
+      "type": "string",
+      "const": "USD"
+    },
+    "baseline_standard": {
+      "type": "string",
+      "minLength": 10
+    },
+    "quality_and_billing_rules": {
+      "type": "object",
+      "required": [
+        "test_coverage_target_percent",
+        "upfront_deposit_usd",
+        "installments_count",
+        "installment_percentage"
+      ],
+      "properties": {
+        "test_coverage_target_percent": {
+          "type": "integer",
+          "const": 100
+        },
+        "upfront_deposit_usd": {
+          "type": "integer",
+          "const": 0
+        },
+        "installments_count": {
+          "type": "integer",
+          "const": 10
+        },
+        "installment_percentage": {
+          "type": "integer",
+          "const": 10
+        }
+      }
+    },
+    "disciplines": {
+      "type": "object",
+      "required": [
+        "python-ai",
+        "go-cloud",
+        "rust-systems"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "page",
+          "hourly_rate_usd",
+          "scopes"
+        ],
+        "properties": {
+          "hourly_rate_usd": {
+            "type": "number",
+            "minimum": 1
+          },
+          "scopes": {
+            "type": "object",
+            "minProperties": 6,
+            "maxProperties": 6,
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "label",
+                "base_usd",
+                "duration",
+                "summary"
+              ],
+              "properties": {
+                "base_usd": {
+                  "type": "number",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "addons": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "label",
+          "base_usd"
+        ],
+        "properties": {
+          "base_usd": {
+            "type": "number",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

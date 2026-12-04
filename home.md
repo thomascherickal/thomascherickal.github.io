@@ -52,9 +52,9 @@ HackerNoon · Medium · Hashnode · Substack · LinkedIn · Reddit · Quora · W
 1. [Articles & Case Studies](https://thedigitalfuturist.com/articles.html) - Detailed case studies across Generative AI Systems and Quantum Systems - the brief, the approach, and what shipped, verified in Python and Rust.
 2. [Publications](https://thedigitalfuturist.com/writing.html) - Selected work from 500+ publications across 10+ platforms since 2020, plus the book RECRUITED.
 3. [Capabilities & Tech Stack](https://thedigitalfuturist.com/expertise.html) - 10 specialized capability areas, 10 curated tech-stack chip groups, and the Python & Rust execution tooling behind every piece.
-4. [Services & Commissions](https://thedigitalfuturist.com/pricing.html#service-rates) - Service offerings - Claude AI agent orchestration, deep dives, courses, training, mentoring, business LLM deployment, and Generative AI developer content.
+4. [Services & Commissions](https://thedigitalfuturist.com/training-pricing.html#service-rates) - Service offerings - Claude AI agent orchestration, deep dives, courses, training, mentoring, business LLM deployment, and Generative AI developer content.
 5. [Workflow & Verification](https://thedigitalfuturist.com/expertise.html) - Research → Build → Run → Verify → Explain. AI accelerates the workflow, while human verification owns the result.
-6. [Pricing & Parity Index](https://thedigitalfuturist.com/pricing.html) - Transparent milestone rates and an interactive 195-country Purchasing Power Parity (PPP) calculator for global equity.
+6. [Pricing & Parity Index](https://thedigitalfuturist.com/training-pricing.html) - Transparent milestone rates and an interactive 195-country Purchasing Power Parity (PPP) calculator for global equity.
 7. [Frequently Asked Questions](https://thedigitalfuturist.com/faqs.html) - Turnaround timelines, code verification standards, AI workflows, daily service fee calculator, and collaboration details.
 8. [Contact & Training](https://thedigitalfuturist.com/contact.html) - Commission custom emerging technologies training, Claude AI agent orchestration, developer courses, or retainer sprints directly.
 9. [HackerNoon Profile](https://hackernoon.com/u/thomascherickal) - Explore featured deep dives, AI exploration, and published articles on HackerNoon covering AI models and devtools.
@@ -96,7 +96,7 @@ All services are backed by transparent flat rates and our full 195-country Purch
 - **AI Training Flagship (Up to 10 seats included, max 20)**: $1,000 / $750 / $500 / $500 / $250 / Custom USD across Tiers 1-6 for 2 calendar months (30 days live training + 30 calendar days dedicated support at $0 extra charge, 4 hours/day Mon-Fri).
 - **Individual Service Pick (16 Standalone Services)**: $100 / $75 / $50 / $50 / $25 / Custom USD per service (5 days live training + 5 days dedicated support at $0 extra charge, up to 10 seats included, max 20).
 - **Additional Seats**: +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per extra seat above 10 participants (max 20).
-- **Details**: [All 16 AI Services](https://thedigitalfuturist.com/all-business-services.html) · [Pricing & Parity Calculator](https://thedigitalfuturist.com/pricing.html) · [Free LinkedIn Consultation ↗](https://linkedin.com/in/thomascherickal)
+- **Details**: [All 16 AI Services](https://thedigitalfuturist.com/all-business-services.html) · [Pricing & Parity Calculator](https://thedigitalfuturist.com/training-pricing.html) · [Free LinkedIn Consultation ↗](https://linkedin.com/in/thomascherickal)
 
 ---
 

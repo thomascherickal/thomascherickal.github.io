@@ -24,5 +24,5 @@ Many teams first meet Claude as a chat window for drafting emails or summarizing
 
 ### Ready to Orchestrate Production Claude AI Agent Teams?
 - [Schedule Strategy Consultation via Email →](contact.html)
-- [View Advisory Packages & Rates](pricing.html)
+- [View Advisory Packages & Rates](training-pricing.html)
 - [Explore Claude Agents Suite](claude-101.html)

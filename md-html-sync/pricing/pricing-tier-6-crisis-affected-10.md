@@ -190,15 +190,51 @@ You retain 100%
  intellectual
  property, guide ownership, sample projects, and training assets upon milestone completion.
 
+// SOFTWARE DEVELOPMENT PARITY PRICING · TIER 6 UN LDCS & RELIEF (CUSTOM SUBSIDIZED QUOTE)
+
+## Focused Software Development: Tier 6 UN LDCs & Relief (Custom Subsidized Quote)
+
+Eighteen tightly scoped engineering deliverables (six each in Python AI, Go Cloud, and Rust Systems) built with modular architecture and 100% test coverage, scaled to Tier 6 UN LDCs & Relief (Custom Subsidized Quote). Every build uses $0 upfront, 10 equal verified milestones, and Apache 2.0 client IP ownership. Use the interactive Development Pricing Calculator for custom add-ons and milestone schedules.
+
+### Python AI Engineer Projects ($150/hr US Base)
+
+| Focused Project (100% Test Coverage) | Timeline | US Base (Tier 1) | Tier 6 Rate | Per Milestone (10%) |
+| :--- | :--- | :--- | :--- | :--- |
+| Local LLM Serving Stack (Ollama / vLLM) | 1-2 Weeks (~55 hrs) | $8,000 | Custom | Custom |
+| Deterministic LLM Evaluation & TDD Suite | 1-2 Weeks (~60 hrs) | $9,000 | Custom | Custom |
+| Multi-Agent Orchestrator & MCP Server | 2 Weeks (~65 hrs) | $10,000 | Custom | Custom |
+| Typed FastAPI AI Microservice | 2 Weeks (~75 hrs) | $11,000 | Custom | Custom |
+| LoRA / QLoRA Fine-Tuning & Eval Pipeline | 2-3 Weeks (~95 hrs) | $14,000 | Custom | Custom |
+| Private GraphRAG & Citation Engine | 3 Weeks (~100 hrs) | $15,000 | Custom | Custom |
+
+### Go Cloud Engineer Projects ($175/hr US Base)
+
+| Focused Project (100% Test Coverage) | Timeline | US Base (Tier 1) | Tier 6 Rate | Per Milestone (10%) |
+| :--- | :--- | :--- | :--- | :--- |
+| Distroless Kubernetes & OpenTelemetry Service | 1-2 Weeks (~55 hrs) | $10,000 | Custom | Custom |
+| Per-Team AI FinOps & Budget Control Proxy | 2 Weeks (~70 hrs) | $12,000 | Custom | Custom |
+| Concurrent SSE & WebSocket Stream Broker | 2 Weeks (~75 hrs) | $13,000 | Custom | Custom |
+| Zero-Trust PII & Secret Redaction Proxy | 2 Weeks (~78 hrs) | $13,500 | Custom | Custom |
+| TinyGo Cloudflare Workers AI Gateway | 2-3 Weeks (~80 hrs) | $14,000 | Custom | Custom |
+| High-Throughput gRPC & Protobuf Service | 2-3 Weeks (~85 hrs) | $15,000 | Custom | Custom |
+
+### Rust Systems Engineer Projects ($200/hr US Base)
+
+| Focused Project (100% Test Coverage) | Timeline | US Base (Tier 1) | Tier 6 Rate | Per Milestone (10%) |
+| :--- | :--- | :--- | :--- | :--- |
+| PyO3 / Maturin Native Python Accelerator | 2 Weeks (~60 hrs) | $12,000 | Custom | Custom |
+| Zero-Egress WebAssembly (wasm32) Scanner | 2 Weeks (~70 hrs) | $14,000 | Custom | Custom |
+| Async Tokio Agent Runtime & Sandbox Worker | 2-3 Weeks (~75 hrs) | $15,000 | Custom | Custom |
+| Pure Rust CPU SLM Runner & GGUF CLI | 2-3 Weeks (~80 hrs) | $16,000 | Custom | Custom |
+| Tauri Local-First AI Desktop Shell | 3 Weeks (~85 hrs) | $17,000 | Custom | Custom |
+| Vendor-Neutral wgpu / WGSL Compute Kernel | 3 Weeks (~90 hrs) | $18,000 | Custom | Custom |
+
 // TRAINING MATERIALS & APACHE 2.0 LICENSING
 
 ## Zero Charge Training Materials
 
 All high-quality training materials, curriculum guides, architectural blueprints, and custom client code are provided at strictly $0 additional charge upon milestone completion and licensed under the Apache 2.0 license for commercial deployment, internal reuse, and adaptation. Training materials are not provided if the training ends early.
 
-## Ready to Master Claude Agent Orchestration & Google Gemini AI Ecosystem?
+## Ready for Tier 6 UN LDCs & Relief (Custom Subsidized Quote) AI Training or Modular Software Development?
 
-Whether you need AI Agent Mastery (teams of Claude Agents), Google Gemini AI Ecosystem enablement (Google AI
- Studio, Google Antigravity, Gemini Deep Think, Gemini Agents & Gemini 4 Argon), live or remote workforce
- training, Local LLM cost optimization, startup enablement, or a parity quote, initiate a
- consultation today.
+Whether you are commissioning a focused Python AI, Go Cloud, or Rust Systems project with 100% test coverage, or upskilling your team in Claude Agent Orchestration, Google Gemini, and Local LLMs, every Tier 6 engagement starts with $0 upfront and 10 equal verified milestones.

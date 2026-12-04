@@ -1,0 +1,177 @@
+{
+  "currency": "USD",
+  "baseline_standard": "Standard US company engineering rates for focused, highly modular, 100% automated test-coverage production software projects",
+  "purchasing_power_parity_framework": "6-tier Purchasing Power Parity (PPP) across 195 countries (Tier 6 UN LDCs & Relief takes precedence over Tier 3)",
+  "quality_and_billing_rules": {
+    "test_coverage_target_percent": 100,
+    "modularity_standard": "Cohesive, single-responsibility modules with strict static typing and CI coverage enforcement",
+    "upfront_deposit_usd": 0,
+    "installments_count": 10,
+    "installment_percentage": 10,
+    "walkaway_guarantee": "Walk away owing nothing more than already paid after any verified milestone deliverable",
+    "ip_licensing": "100% client IP ownership / Apache 2.0 upon completion"
+  },
+  "disciplines": {
+    "python-ai": {
+      "id": "python-ai",
+      "name": "Python AI Engineer Project",
+      "page": "python-ai-engineer.html",
+      "hourly_rate_usd": 150,
+      "portfolio_projects": [
+        "portfolio/valkyrie-studio.html",
+        "portfolio/ai-roi-simulator.html",
+        "portfolio/ferrum-cpu.html"
+      ],
+      "scopes": {
+        "local-llm-stack": {
+          "label": "Local LLM Serving Stack (Ollama / vLLM)",
+          "base_usd": 8000,
+          "duration": "1-2 Weeks (~55 hrs)",
+          "summary": "Private quantized model hosting, OpenAI-compatible router, fallback logic, and latency benchmarks cutting cloud API spend."
+        },
+        "eval-tdd-harness": {
+          "label": "Deterministic LLM Evaluation & TDD Suite",
+          "base_usd": 9000,
+          "duration": "1-2 Weeks (~60 hrs)",
+          "summary": "Automated pytest regression harness, Pydantic schema assertions, hallucination checks, and mocked CI provider gates."
+        },
+        "agent-orchestrator": {
+          "label": "Multi-Agent Orchestrator & MCP Server",
+          "base_usd": 10000,
+          "duration": "2 Weeks (~65 hrs)",
+          "summary": "LangGraph or Claude/Gemini orchestrator-worker workflow paired with a typed custom Python Model Context Protocol server."
+        },
+        "fastapi-llm-gateway": {
+          "label": "Typed FastAPI AI Microservice",
+          "base_usd": 11000,
+          "duration": "2 Weeks (~75 hrs)",
+          "summary": "Async FastAPI inference service with streaming SSE, Pydantic v2 contracts, token caps, semantic caching, and full pytest coverage."
+        },
+        "lora-finetune": {
+          "label": "LoRA / QLoRA Fine-Tuning & Eval Pipeline",
+          "base_usd": 14000,
+          "duration": "2-3 Weeks (~95 hrs)",
+          "summary": "Reproducible PyTorch, PEFT, TRL, and Unsloth fine-tuning workflow for Qwen, Gemma, or Mistral with GGUF export."
+        },
+        "graphrag-pipeline": {
+          "label": "Private GraphRAG & Citation Engine",
+          "base_usd": 15000,
+          "duration": "3 Weeks (~100 hrs)",
+          "summary": "Hybrid vector, BM25, and Neo4j knowledge-graph retrieval pipeline with strict source citation grounding and zero data egress."
+        }
+      }
+    },
+    "go-cloud": {
+      "id": "go-cloud",
+      "name": "Go Cloud Engineer Project",
+      "page": "go-cloud-engineer.html",
+      "hourly_rate_usd": 175,
+      "portfolio_projects": [
+        "portfolio/enterprise-ai-gateway.html",
+        "portfolio/enterprise-data-guard.html",
+        "portfolio/valkyrie-studio.html"
+      ],
+      "scopes": {
+        "k8s-otel-service": {
+          "label": "Distroless Kubernetes & OpenTelemetry Service",
+          "base_usd": 10000,
+          "duration": "1-2 Weeks (~55 hrs)",
+          "summary": "Lean single-binary Go microservice packaged in distroless Docker with slog JSON logs, Prometheus metrics, and health probes."
+        },
+        "finops-budget-proxy": {
+          "label": "Per-Team AI FinOps & Budget Control Proxy",
+          "base_usd": 12000,
+          "duration": "2 Weeks (~70 hrs)",
+          "summary": "Atomic micro-dollar budget enforcement, per-key token metering, hard spend ceilings, and real-time cost reconciliation logs."
+        },
+        "sse-streaming-broker": {
+          "label": "Concurrent SSE & WebSocket Stream Broker",
+          "base_usd": 13000,
+          "duration": "2 Weeks (~75 hrs)",
+          "summary": "Bounded goroutine worker pools, backpressure-aware LLM token fan-out, context cancellation, and race-verified shutdowns."
+        },
+        "pii-redaction-proxy": {
+          "label": "Zero-Trust PII & Secret Redaction Proxy",
+          "base_usd": 13500,
+          "duration": "2 Weeks (~78 hrs)",
+          "summary": "Inline HTTP proxy intercepting credentials, API keys, and PII before outbound LLM requests with immutable compliance trails."
+        },
+        "ai-edge-gateway": {
+          "label": "TinyGo Cloudflare Workers AI Gateway",
+          "base_usd": 14000,
+          "duration": "2-3 Weeks (~80 hrs)",
+          "summary": "TinyGo WebAssembly edge gateway on Cloudflare Workers + D1 routing OpenAI, Anthropic, and Gemini SDKs with failover."
+        },
+        "grpc-microservice": {
+          "label": "High-Throughput gRPC & Protobuf Service",
+          "base_usd": 15000,
+          "duration": "2-3 Weeks (~85 hrs)",
+          "summary": "Contract-first Protocol Buffer RPC service with bidirectional streaming, interceptors, pprof profiling, and table-driven tests."
+        }
+      }
+    },
+    "rust-systems": {
+      "id": "rust-systems",
+      "name": "Rust Systems Engineer Project",
+      "page": "rust-systems-engineer.html",
+      "hourly_rate_usd": 200,
+      "portfolio_projects": [
+        "portfolio/ferrum-cpu.html",
+        "portfolio/ferrum-gpu.html",
+        "portfolio/valkyrie-studio.html"
+      ],
+      "scopes": {
+        "pyo3-accelerator": {
+          "label": "PyO3 / Maturin Native Python Accelerator",
+          "base_usd": 12000,
+          "duration": "2 Weeks (~60 hrs)",
+          "summary": "Drop-in compiled Rust wheel for Python AI pipelines accelerating tokenizers, parsers, vector math, and validation loops."
+        },
+        "wasm-security-engine": {
+          "label": "Zero-Egress WebAssembly (wasm32) Scanner",
+          "base_usd": 14000,
+          "duration": "2 Weeks (~70 hrs)",
+          "summary": "Deterministic wasm32 browser and edge module for client-side secret detection, schema validation, and local rule evaluation."
+        },
+        "tokio-agent-worker": {
+          "label": "Async Tokio Agent Runtime & Sandbox Worker",
+          "base_usd": 15000,
+          "duration": "2-3 Weeks (~75 hrs)",
+          "summary": "Memory-safe Tokio worker crate executing typed YAML agent contracts, structured tool calls, and isolated subprocess sandboxes."
+        },
+        "cpu-slm-runner": {
+          "label": "Pure Rust CPU SLM Runner & GGUF CLI",
+          "base_usd": 16000,
+          "duration": "2-3 Weeks (~80 hrs)",
+          "summary": "Air-gapped small language model inference engine in safe Rust with GGUF checkpoint loading, HTTP API, and zero GPU dependency."
+        },
+        "tauri-ai-desktop": {
+          "label": "Tauri Local-First AI Desktop Shell",
+          "base_usd": 17000,
+          "duration": "3 Weeks (~85 hrs)",
+          "summary": "Lightweight native desktop app pairing a Rust IPC backend and local model/file orchestration with a clean dark-mode UI."
+        },
+        "wgpu-compute-kernel": {
+          "label": "Vendor-Neutral wgpu / WGSL Compute Kernel",
+          "base_usd": 18000,
+          "duration": "3 Weeks (~90 hrs)",
+          "summary": "Cross-platform GPU tensor or inference kernel in safe Rust + WGSL (Vulkan, Metal, DX12, WebGPU) verified against CPU parity."
+        }
+      }
+    }
+  },
+  "addons": {
+    "security-audit": {
+      "label": "Zero-Trust Security & PII Redaction Hardening",
+      "base_usd": 2500
+    },
+    "perf-benchmark": {
+      "label": "Load Testing, Profiling & Latency Benchmarks",
+      "base_usd": 2000
+    },
+    "handover-training": {
+      "label": "Team Handover & Architecture Runbook Workshops",
+      "base_usd": 1500
+    }
+  }
+}

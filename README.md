@@ -6,8 +6,8 @@
   <a href="https://github.com/thomascherickal/thomascherickal.github.io"><img src="https://img.shields.io/badge/Deployment-GitHub%20Pages-blue?style=for-the-badge&logo=githubpages&logoColor=white" alt="Deployment" /></a>
   <img src="https://img.shields.io/badge/Architecture-Zero--Framework%20HTML5%2FCSS3-00d26a?style=for-the-badge&logo=html5&logoColor=white" alt="Architecture" />
   <img src="https://img.shields.io/badge/SSOT%20Engine-Python%20%2B%20JSON%20Schema-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python SSOT Engine" />
-  <a href="https://thedigitalfuturist.com/pricing.html"><img src="https://img.shields.io/badge/Flagships-2--Month%20Program%20(30d%2B30d)-f59e0b?style=for-the-badge" alt="2-Month Flagship Program" /></a>
-  <a href="https://thedigitalfuturist.com/pricing.html"><img src="https://img.shields.io/badge/Service%20Picks-10--Day%20Sprints%20(5d%2B5d)-14b8a6?style=for-the-badge" alt="10-Day Service Picks" /></a>
+  <a href="https://thedigitalfuturist.com/training-pricing.html"><img src="https://img.shields.io/badge/Flagships-2--Month%20Program%20(30d%2B30d)-f59e0b?style=for-the-badge" alt="2-Month Flagship Program" /></a>
+  <a href="https://thedigitalfuturist.com/training-pricing.html"><img src="https://img.shields.io/badge/Service%20Picks-10--Day%20Sprints%20(5d%2B5d)-14b8a6?style=for-the-badge" alt="10-Day Service Picks" /></a>
   <a href="https://thedigitalfuturist.com/parity-pricing.html"><img src="https://img.shields.io/badge/Global%20Equity-6%20Parity%20Tiers%20(195%20Countries)-8b5cf6?style=for-the-badge" alt="6 Parity Tiers" /></a>
   <a href="https://thedigitalfuturist.com/guarantees.html"><img src="https://img.shields.io/badge/License-Apache%202.0-fbbf24?style=for-the-badge&logo=apache&logoColor=black" alt="Apache 2.0 License" /></a>
   <img src="https://img.shields.io/badge/SSOT%20Pipeline-JSON%20Schema%20Validated-06b6d4?style=for-the-badge&logo=json&logoColor=white" alt="SSOT Pipeline JSON Schema Validated" />
@@ -44,7 +44,7 @@ Core practice pillars:
 flowchart TD
   Root["Thomas Cherickal<br/>The Digital Futurist - The Future Is Now"]
 
-  Root --> Offerings["Engagement Offerings (data/pricing.json)"]
+  Root --> Offerings["Engagement Offerings (data/training-pricing.json)"]
   Root --> Ecosystems["Technical Ecosystems (data/claude.json & data/gemini.json)"]
   Root --> Governance["Trust & Parity Guarantees (data/guarantees.json & data/tiers.json)"]
 
@@ -75,7 +75,7 @@ Every flagship program and individual service pick in this practice is indexed a
 
 ## Engagement Models, Pricing & Trust Guarantees
 
-All commercial figures below are synchronized directly from [`data/pricing.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/pricing.json), [`data/tiers.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/tiers.json), and [`data/guarantees.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/guarantees.json):
+All commercial figures below are synchronized directly from [`data/training-pricing.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/training-pricing.json), [`data/tiers.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/tiers.json), and [`data/guarantees.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/guarantees.json):
 
 ### 1. Flagship Transformation Program (2 Calendar Months / 60 Days)
 - **AI Training Flagship (Teams & Individuals)**: **<!--ssot:fmt.tier_price_list(flagship-business-training)-->$1,000 / $750 / $500 / $500 / $250 / Custom<!--/ssot--> USD** across Tiers 1-6 for **<!--ssot:fmt.duration_phrase(flagship-business-training)-->2 calendar months (includes weekends as holidays)<!--/ssot-->** (<!--ssot:offerings.flagship-business-training.schedule.live_training_days-->30<!--/ssot--> days live engineering training, <!--ssot:offerings.flagship-business-training.schedule.live_hours_per_day-->4<!--/ssot--> hours/day Mon-Fri + <!--ssot:offerings.flagship-business-training.schedule.support_phase_days-->30<!--/ssot--> days dedicated support, billed in 10 evenly spaced payment milestones over 60 days at Days 5, 10, 15, 20, 25, 30, 35, 40, 45, and 50, on completion of which Apache 2.0 license to all training materials is granted). Covers **<!--ssot:fmt.seats_phrase(flagship-business-training)-->up to 10 participants (+$100 per extra seat, max 20)<!--/ssot-->**, with extra seats scaled across parity tiers at **<!--ssot:fmt.extra_seat_price_list(flagship-business-training)-->+$100 / +$75 / +$50 / +$50 / +$25 / Custom<!--/ssot--> USD**.
@@ -97,7 +97,7 @@ All commercial figures below are synchronized directly from [`data/pricing.json`
 
 ## The Six Global Equity & Parity Tiers
 
-Interactive calculator and full 195-country index: [https://thedigitalfuturist.com/pricing.html](https://thedigitalfuturist.com/pricing.html)
+Interactive calculator and full 195-country index: [https://thedigitalfuturist.com/training-pricing.html](https://thedigitalfuturist.com/training-pricing.html)
 
 | Tier | Classification | Representative Coverage | Multiplier | Discount | Flagship (2 Months) | Service Pick (10 Days) | Extra Seat (11-20) |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -138,7 +138,8 @@ flowchart TD
 | **Home** | [`index.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/index.html) | Practice overview, flagship & service pick summaries, role enablement tracks, and featured research. |
 | **Expertise** | [`expertise.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/expertise.html) | Technical stack radar across agent orchestration, local inference, languages, and hybrid quantum systems. |
 | **All Services** | [`all-business-services.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/all-business-services.html) | Complete directory of the <!--ssot:business-services.count-->16<!--/ssot--> AI services and 2-month AI Training Flagship program. |
-| **Pricing & Calculator** | [`pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/pricing.html) | Interactive 6-tier PPP calculator, cohort seat scaler, and 10-milestone payment schedule generator. |
+| **AI Training Pricing** | [`training-pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/training-pricing.html) | Interactive 6-tier PPP calculator for AI Training Flagship & Service Picks, cohort seat scaler, and 10-milestone schedule. |
+| **Development Pricing** | [`development-pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/development-pricing.html) | Standalone 6-tier PPP development pricing calculator and US baseline rate tables for Python AI, Go Cloud, and Rust Systems projects (100% test coverage). |
 | **Parity Pricing Overview** | [`parity-pricing.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/parity-pricing.html) | World Bank & institutional parity methodology across 195 countries, plus links to [`pricing/`](file:///home/thomas/GitHub.io/thomascherickal.github.io/pricing) Tier 1-6 pages. |
 | **Trust Guarantees** | [`guarantees.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/guarantees.html) | $0 upfront policy, 10x10% milestones, walkaway guarantee, agency comparison, and Apache 2.0 commercial rights. |
 | **FAQs** | [`faqs.html`](file:///home/thomas/GitHub.io/thomascherickal.github.io/faqs.html) | 66 searchable, filterable technical and commercial FAQs with synchronized `FAQPage` JSON-LD. |
@@ -261,7 +262,7 @@ Any failing runner writes its diagnostic report into `failed-tests/` and automat
 ## Contact & Free Consultation
 
 - **Free LinkedIn Consultation**: [Book a free intro consultation on LinkedIn](https://linkedin.com/in/thomascherickal)
-- **Interactive Parity Pricing Calculator**: [https://thedigitalfuturist.com/pricing.html](https://thedigitalfuturist.com/pricing.html)
+- **Interactive Parity Pricing Calculator**: [https://thedigitalfuturist.com/training-pricing.html](https://thedigitalfuturist.com/training-pricing.html)
 - **Project Intake & Contact Portal**: [https://thedigitalfuturist.com/contact.html](https://thedigitalfuturist.com/contact.html)
 - **Direct Email**: [<!--ssot:config.email-->thomascherickal@gmail.com<!--/ssot-->](mailto:thomascherickal@gmail.com)
 - **1-on-1 Video Consultations**: [topmate.io/thomascherickal](https://topmate.io/thomascherickal)

@@ -218,7 +218,7 @@ class TestHTMLUISuiteMixin7:
         """Verifies interactive core pages have zero duplicate DOM element IDs."""
         interactive = [
             "index.html",
-            "pricing.html",
+            "training-pricing.html",
             "guarantees.html",
             "faqs.html",
             "contact.html",

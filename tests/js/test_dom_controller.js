@@ -1,5 +1,5 @@
 /**
- * test_dom_controller.js - DOM Controller Simulated Live-Update Tests (pricing.html Pane)
+ * test_dom_controller.js - DOM Controller Simulated Live-Update Tests (training-pricing.html Pane)
  * Verifies that the price listed changes as soon as a change is made in ANY UI element.
  * Strict Repo Compliance: Zero emojis, zero em-dashes.
  */
@@ -267,7 +267,7 @@ module.exports = { run };
 
 if (typeof require !== 'undefined' && require.main === module) {
   const { createHarness } = require('./test_helpers.js');
-  const PricingCalculator = require('../../pricing-calculator.js');
+  const PricingCalculator = require('../../training-pricing-calculator.js');
   const { constants } = require('../../pricing-tests.js');
   const harness = createHarness();
   const startTime = Date.now();

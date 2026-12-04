@@ -55,9 +55,9 @@ HackerNoon · Medium · Hashnode · Substack · LinkedIn · Reddit · Quora · W
 1. [Articles & Case Studies](articles.html) - Detailed case studies across Generative AI Systems and Quantum Systems - the brief, the approach, and what shipped, verified in Python and Rust.
 2. [Publications](writing.html) - Selected work from 500+ publications across 10+ platforms since 2020, plus the book RECRUITED.
 3. [Capabilities & Tech Stack](expertise.html) - 10 specialized capability areas, 10 curated tech-stack chip groups, and the Python & Rust execution tooling behind every piece.
-4. [Services & Commissions](pricing.html#service-rates) - Service offerings - Claude AI agent orchestration, deep dives, courses, training, mentoring, business LLM deployment, and Generative AI developer content.
+4. [Services & Commissions](training-pricing.html#service-rates) - Service offerings - Claude AI agent orchestration, deep dives, courses, training, mentoring, business LLM deployment, and Generative AI developer content.
 5. [Workflow & Verification](expertise.html#how-this-gets-made) - Research → Build → Run → Verify → Explain. AI accelerates the workflow, while human verification owns the result.
-6. [Pricing & Parity Index](pricing.html) - Transparent milestone rates and an interactive 195-country Purchasing Power Parity (PPP) calculator for global equity.
+6. [Pricing & Parity Index](training-pricing.html) - Transparent milestone rates and an interactive 195-country Purchasing Power Parity (PPP) calculator for global equity.
 7. [Frequently Asked Questions](faqs.html) - Turnaround timelines, code verification standards, AI workflows, daily service fee calculator, and collaboration details.
 8. [Contact & Training](contact.html) - Commission custom emerging technologies training, Claude AI agent orchestration, developer courses, or retainer sprints directly.
 9. [HackerNoon Profile](https://hackernoon.com/u/thomascherickal) - Explore featured deep dives, AI exploration, and published articles on HackerNoon covering AI models and devtools.

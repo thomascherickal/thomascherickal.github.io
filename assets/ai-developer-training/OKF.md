@@ -3,7 +3,7 @@ type: dataset
 title: "AI Developer Training Visual Assets"
 description: "Compressed workflow diagrams and illustrations for AI Developer Training business and personal service pages."
 tags: [assets, developer-training, tdd, coding-agents]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # AI Developer Training Visual Assets
@@ -41,5 +41,5 @@ Leaf directory (no child directories).
 - Canonical Specification: [`AGENTS.md`](../../AGENTS.md) (`CLAUDE.md` and `GEMINI.md` symlink to `AGENTS.md`)
 - Repository Telemetry: [`METRICS.md`](../../METRICS.md)
 - Related: [`business-services/`](../../business-services/OKF.md) - Enterprise & Business AI Services Catalog (16 Services)
-- Related: [`personal-services/`](../../personal-services/OKF.md) - Personal AI Training Services Catalog (16 Services)
+- Related: [`personal-services/`](../../personal-services/OKF.md) - Personal AI Training Services Catalog (0 Services)
 - Related: [`assets/`](../../assets/OKF.md) - Global Site Assets, Branding & Generated Data Hub

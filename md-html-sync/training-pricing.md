@@ -49,5 +49,5 @@ Rates are automatically indexed across 195 countries to ensure fair pricing worl
 *TIER 06 · CRISIS-AFFECTED & UNDER-RESOURCED* - Crisis-Affected Regions, Displaced Builders & Under-Resourced Tech Collectives  
 **Rate**: `Custom Subsidized Quotes` (MICRO-RATES & UP TO 90%+ SUBSIDIZED RELIEF)  
 
-- [Check your country on the interactive calculator](pricing.html)
+- [Check your country on the interactive calculator](training-pricing.html)
 - [Start intake conversation](contact.html)

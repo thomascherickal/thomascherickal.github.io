@@ -1178,3 +1178,136 @@
     font-size: 1.35rem;
   }
 }
+
+/* Autoformatted 6-project development pricing tables (20% smaller font, track-colored dark header & first column) */
+.dev-pricing-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.8em;
+  background: #000000;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid rgba(251, 191, 36, 0.45);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65);
+}
+
+.dev-pricing-table th,
+.dev-pricing-table td {
+  padding: 0.62rem 0.78rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-variant-numeric: tabular-nums;
+  vertical-align: middle;
+}
+
+.dev-pricing-table thead th {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 2px solid rgba(251, 191, 36, 0.55);
+}
+
+.dev-pricing-table tbody td {
+  font-size: 0.78rem;
+  color: #e2e8f0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.dev-pricing-table tbody td:first-child {
+  text-align: left;
+  white-space: normal;
+  font-weight: 700;
+  color: #f8fafc;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dev-pricing-table tbody td.tier-price-col {
+  color: var(--gold, #fbbf24);
+  font-weight: 800;
+}
+
+.dev-pricing-table tbody tr:nth-child(even) td:not(:first-child) {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.dev-pricing-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.dev-table-python {
+  border-color: rgba(56, 189, 248, 0.5);
+}
+
+.dev-table-python thead th {
+  background: linear-gradient(180deg, #071929 0%, #040d16 100%);
+  color: #38bdf8;
+  border-bottom-color: #38bdf8;
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+
+.dev-table-python tbody td:first-child {
+  background: #061320;
+  border-left: 3px solid #38bdf8;
+  border-right-color: rgba(56, 189, 248, 0.28);
+}
+
+.dev-table-python tbody tr:nth-child(even) td:first-child {
+  background: #08192a;
+}
+
+.dev-table-python tbody tr:hover td {
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.dev-table-go {
+  border-color: rgba(52, 211, 153, 0.5);
+}
+
+.dev-table-go thead th {
+  background: linear-gradient(180deg, #062118 0%, #03110c 100%);
+  color: #34d399;
+  border-bottom-color: #34d399;
+  text-shadow: 0 0 12px rgba(52, 211, 153, 0.35);
+}
+
+.dev-table-go tbody td:first-child {
+  background: #051811;
+  border-left: 3px solid #34d399;
+  border-right-color: rgba(52, 211, 153, 0.28);
+}
+
+.dev-table-go tbody tr:nth-child(even) td:first-child {
+  background: #072017;
+}
+
+.dev-table-go tbody tr:hover td {
+  background: rgba(52, 211, 153, 0.1);
+}
+
+.dev-table-rust {
+  border-color: rgba(244, 114, 182, 0.5);
+}
+
+.dev-table-rust thead th {
+  background: linear-gradient(180deg, #240a1a 0%, #12050d 100%);
+  color: #f472b6;
+  border-bottom-color: #f472b6;
+  text-shadow: 0 0 12px rgba(244, 114, 182, 0.35);
+}
+
+.dev-table-rust tbody td:first-child {
+  background: #1a0713;
+  border-left: 3px solid #f472b6;
+  border-right-color: rgba(244, 114, 182, 0.28);
+}
+
+.dev-table-rust tbody tr:nth-child(even) td:first-child {
+  background: #220a19;
+}
+
+.dev-table-rust tbody tr:hover td {
+  background: rgba(244, 114, 182, 0.1);
+}

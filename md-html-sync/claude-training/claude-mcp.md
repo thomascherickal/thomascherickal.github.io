@@ -26,5 +26,5 @@ Before the Model Context Protocol, connecting an AI assistant to five internal t
 
 ### Ready to Orchestrate Production Claude AI Agent Teams?
 - [Schedule Strategy Consultation via Email →](contact.html)
-- [View Advisory Packages & Rates](pricing.html)
+- [View Advisory Packages & Rates](training-pricing.html)
 - [Explore Claude Agents Suite](claude-101.html)

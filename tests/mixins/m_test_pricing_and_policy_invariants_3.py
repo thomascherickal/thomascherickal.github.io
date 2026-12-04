@@ -39,7 +39,7 @@ class TestPricingAndPolicyInvariantsMixin3:
         """Verifies core and tier pages display Zero Charge Training Materials with early-exit clause."""
         pages = [
             "index.html",
-            "pricing.html",
+            "training-pricing.html",
             "contact.html",
             "guarantees.html",
             "faqs.html",

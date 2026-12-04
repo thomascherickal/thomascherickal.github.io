@@ -6,7 +6,7 @@ Designed to run inside the Git pre-commit hook, AFTER generate_last_commit_repor
 (that script overwrites LAST-COMMIT-REPORT.md; this one appends to it).
 
 Executes Python coverage analysis across nlp-fuzzy-expert/ and python/ modules,
-and native Node.js V8 code coverage across pricing-calculator.js, components.js,
+and native Node.js V8 code coverage across training-pricing-calculator.js, components.js,
 and mermaid.js. Computes granular line-level metrics, and appends a structured
 Test Coverage Report section directly to LAST-COMMIT-REPORT.md, deleting TEST_COVERAGE_REPORT.md.
 
@@ -163,7 +163,8 @@ def run_javascript_coverage(v8_dir):
     subprocess.run(node_cmd, cwd=REPO_DIR, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
     target_files = {
-        "pricing-calculator.js": os.path.join(REPO_DIR, "pricing-calculator.js"),
+        "training-pricing-calculator.js": os.path.join(REPO_DIR, "training-pricing-calculator.js"),
+        "development-pricing-calculator.js": os.path.join(REPO_DIR, "development-pricing-calculator.js"),
         "components.js": os.path.join(REPO_DIR, "components.js"),
         "mermaid.js": os.path.join(REPO_DIR, "mermaid.js")
     }

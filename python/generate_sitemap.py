@@ -22,7 +22,7 @@ CORE_ORDER = [
     "index.html",
     "articles.html",
     "writing.html",
-    "pricing.html",
+    "training-pricing.html",
     "parity-pricing.html",
     "expertise.html",
     "contact.html",

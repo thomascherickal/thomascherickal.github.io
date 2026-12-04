@@ -215,8 +215,8 @@ def discover_html_pages():
 
 class TestHTMLUISuiteMixin22:
     def test_21_pricing_calculator_dom_contract(self):
-        """Verifies pricing.html contains all required interactive pricing calculator and payment schedule DOM IDs."""
-        soup = self.soups["pricing.html"]
+        """Verifies training-pricing.html contains all required interactive pricing calculator and payment schedule DOM IDs."""
+        soup = self.soups["training-pricing.html"]
         required_ids = [
             "calc-package",
             "calc-tier-badge",
@@ -237,5 +237,5 @@ class TestHTMLUISuiteMixin22:
             "sched-upfront-display",
         ]
         missing = [el_id for el_id in required_ids if not soup.find(id=el_id)]
-        self.assertEqual(missing, [], f"pricing.html missing calculator/schedule DOM IDs: {missing}")
+        self.assertEqual(missing, [], f"training-pricing.html missing calculator/schedule DOM IDs: {missing}")
 

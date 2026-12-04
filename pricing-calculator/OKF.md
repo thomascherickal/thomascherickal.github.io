@@ -3,7 +3,7 @@ type: module
 title: "Tier-Specific Interactive Pricing Calculator Modules"
 description: "Modular JavaScript calculator implementations (`pricing-calculator-tier-1.js` through `pricing-calculator-tier-6.js`) powering the 6 PPP tier landing pages."
 tags: [pricing-calculator, javascript-modules, parity-calc]
-timestamp: 2026-11-28T05:16:04Z
+timestamp: 2026-12-03T23:49:51Z
 ---
 
 # Tier-Specific Interactive Pricing Calculator Modules
@@ -20,7 +20,7 @@ Modular JavaScript calculator implementations (`pricing-calculator-tier-1.js` th
 
 ## Directory Role & Agent Invariants
 
-- Each tier module mirrors the multiplier and seat rules in `data/tiers.json` and `data/pricing.json`.
+- Each tier module mirrors the multiplier and seat rules in `data/tiers.json` and `data/training-pricing.json`.
 - Tested by 36 dedicated assertions in `tests/js/test_tier_calculators.js`.
 
 ## Subdirectories
