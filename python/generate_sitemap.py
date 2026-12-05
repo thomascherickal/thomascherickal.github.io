@@ -89,7 +89,12 @@ def discover_core_html() -> list:
 
 
 def _fmt_entry(rel_path: str) -> str:
-    loc = f"{BASE_URL}/" if rel_path == "index.html" else f"{BASE_URL}/{rel_path}"
+    if rel_path == "index.html":
+        loc = f"{BASE_URL}/"
+    elif rel_path.endswith("/index.html"):
+        loc = f"{BASE_URL}/{rel_path[:-len('index.html')]}"
+    else:
+        loc = f"{BASE_URL}/{rel_path}"
     lastmod = get_git_lastmod(rel_path)
     return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>"
 

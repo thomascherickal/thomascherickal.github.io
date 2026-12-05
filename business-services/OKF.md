@@ -3,7 +3,7 @@ type: module
 title: "Enterprise & Business AI Services Catalog (16 Services)"
 description: "Dedicated specification pages for all 16 enterprise AI training services, including architecture blueprints, hands-on curricula, deliverables, and PPP pricing links."
 tags: [business-services, enterprise-ai, service-catalog, syllabi]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Enterprise & Business AI Services Catalog (16 Services)
@@ -33,22 +33,22 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`business-service-advanced-ai-agents.html`](business-service-advanced-ai-agents.html) | HTML | 103.0 KB / 1097L | Title: "Advanced AI Agents (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-agentic-assistants.html`](business-service-agentic-assistants.html) | HTML | 94.6 KB / 999L | Title: "Agentic Assistants Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-ai-assisted-leads-magnet.html`](business-service-ai-assisted-leads-magnet.html) | HTML | 97.3 KB / 1017L | Title: "AI Leads Magnet &amp; Conversion Systems (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-ai-budget-cost-control.html`](business-service-ai-budget-cost-control.html) | HTML | 97.0 KB / 1016L | Title: "AI Budget &amp; Cost Control (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-ai-developer-training.html`](business-service-ai-developer-training.html) | HTML | 97.2 KB / 1011L | Title: "AI Developer Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-ai-second-brain.html`](business-service-ai-second-brain.html) | HTML | 100.2 KB / 1070L | Title: "AI Second Brain (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-claude-agents-orchestration.html`](business-service-claude-agents-orchestration.html) | HTML | 99.6 KB / 1072L | Title: "Claude Agent Orchestration (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-claude-research-training.html`](business-service-claude-research-training.html) | HTML | 94.7 KB / 1005L | Title: "Claude Research Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-competitor-research.html`](business-service-competitor-research.html) | HTML | 96.5 KB / 1063L | Title: "Competitor Research &amp; Intelligence (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-continuous-learning.html`](business-service-continuous-learning.html) | HTML | 101.3 KB / 1219L | Title: "Continuous Learning &amp; Synthesis (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-gemini-research-training.html`](business-service-gemini-research-training.html) | HTML | 96.8 KB / 1012L | Title: "Gemini Research Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-generative-ai-transformation.html`](business-service-generative-ai-transformation.html) | HTML | 98.4 KB / 1055L | Title: "Generative AI Transformation (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-knowledge-graphs.html`](business-service-knowledge-graphs.html) | HTML | 92.2 KB / 985L | Title: "Knowledge Graphs (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-local-ai-for-sensitive-data.html`](business-service-local-ai-for-sensitive-data.html) | HTML | 99.3 KB / 1072L | Title: "Local AI for Sensitive Data (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
-| [`business-service-local-llms-cost-slashing.html`](business-service-local-llms-cost-slashing.html) | HTML | 92.2 KB / 984L | Title: "Local LLMs &amp; Cost Slashing (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
-| [`business-service-workflow-automations.html`](business-service-workflow-automations.html) | HTML | 94.9 KB / 1050L | Title: "Workflow Automations (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-advanced-ai-agents.html`](business-service-advanced-ai-agents.html) | HTML | 102.8 KB / 1097L | Title: "Advanced AI Agents (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-agentic-assistants.html`](business-service-agentic-assistants.html) | HTML | 94.4 KB / 999L | Title: "Agentic Assistants Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-ai-assisted-leads-magnet.html`](business-service-ai-assisted-leads-magnet.html) | HTML | 97.1 KB / 1017L | Title: "AI Leads Magnet &amp; Conversion Systems (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-ai-budget-cost-control.html`](business-service-ai-budget-cost-control.html) | HTML | 96.8 KB / 1016L | Title: "AI Budget &amp; Cost Control (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-ai-developer-training.html`](business-service-ai-developer-training.html) | HTML | 97.0 KB / 1011L | Title: "AI Developer Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-ai-second-brain.html`](business-service-ai-second-brain.html) | HTML | 100.0 KB / 1070L | Title: "AI Second Brain (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-claude-agents-orchestration.html`](business-service-claude-agents-orchestration.html) | HTML | 99.4 KB / 1072L | Title: "Claude Agent Orchestration (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-claude-research-training.html`](business-service-claude-research-training.html) | HTML | 94.5 KB / 1005L | Title: "Claude Research Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-competitor-research.html`](business-service-competitor-research.html) | HTML | 96.3 KB / 1063L | Title: "Competitor Research &amp; Intelligence (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-continuous-learning.html`](business-service-continuous-learning.html) | HTML | 101.1 KB / 1219L | Title: "Continuous Learning &amp; Synthesis (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-gemini-research-training.html`](business-service-gemini-research-training.html) | HTML | 96.6 KB / 1012L | Title: "Gemini Research Training (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-generative-ai-transformation.html`](business-service-generative-ai-transformation.html) | HTML | 98.2 KB / 1055L | Title: "Generative AI Transformation (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-knowledge-graphs.html`](business-service-knowledge-graphs.html) | HTML | 92.0 KB / 985L | Title: "Knowledge Graphs (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-local-ai-for-sensitive-data.html`](business-service-local-ai-for-sensitive-data.html) | HTML | 99.1 KB / 1072L | Title: "Local AI for Sensitive Data (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`business-service-local-llms-cost-slashing.html`](business-service-local-llms-cost-slashing.html) | HTML | 92.0 KB / 984L | Title: "Local LLMs &amp; Cost Slashing (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, Service |
+| [`business-service-workflow-automations.html`](business-service-workflow-automations.html) | HTML | 94.7 KB / 1050L | Title: "Workflow Automations (Business) / Thomas Cherickal"; 1 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
 
 ## Context & Cross-References
 

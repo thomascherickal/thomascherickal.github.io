@@ -188,7 +188,7 @@ flowchart TD
 | :--- | :--- | :--- |
 | **Business Website** | [thedigitalfuturist.com](https://thedigitalfuturist.com) | Official Generative AI Consulting & Training Practice |
 | **The Blog of Thomas Cherickal** | [thomascherickal.com](https://thomascherickal.com) | Personal Domain, Long-Form Essays & Executive Hub |
-| **Portfolio** | [portfolio.thedigitalfuturist.com](https://portfolio.thedigitalfuturist.com) | Selected Engineering Projects & Systems Showcase |
+| **Portfolio** | [thedigitalfuturist.com/portfolio/](https://thedigitalfuturist.com/portfolio/) | Selected Engineering Projects & Systems Showcase |
 
 ### Core Developer & Social Profiles
 | Platform | URL | Focus |

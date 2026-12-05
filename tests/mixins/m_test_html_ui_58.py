@@ -224,7 +224,8 @@ class TestHTMLUISuiteMixin58:
             if href.startswith(("http://", "https://", "mailto:", "#")):
                 continue
             clean = href.split("?")[0].split("#")[0]
-            if not os.path.exists(os.path.join(REPO_DIR, clean)):
+            target = os.path.join(REPO_DIR, clean.lstrip("/"))
+            if not (os.path.isfile(target) or os.path.isfile(os.path.join(target, "index.html"))):
                 failures.append(f"Navbar broken target: {href}")
         self.assertEqual(failures, [], "Broken navbar dropdown links:\n" + "\n".join(failures))
 

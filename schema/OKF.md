@@ -3,7 +3,7 @@ type: dataset
 title: "Structured Data & Schema.org JSON-LD Definitions"
 description: "Standalone JSON-LD Schema.org graphs extracted from live HTML pages to support search engines, rich snippets, and Generative Engine Optimization (GEO/AEO)."
 tags: [schema, json-ld, structured-data, schema-org, geo-aeo]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Structured Data & Schema.org JSON-LD Definitions
@@ -13,9 +13,9 @@ Standalone JSON-LD Schema.org graphs extracted from live HTML pages to support s
 ## Live Directory Telemetry
 
 - **Path**: `/schema`
-- **Direct Files**: 80 (80 JSON)
+- **Direct Files**: 81 (81 JSON)
 - **Subdirectories**: 0
-- **Total Size**: 706.5 KB | **Text/Code Lines**: 15,790
+- **Total Size**: 717.6 KB | **Text/Code Lines**: 16,094
 - **Primary Workflow**: Live HTML `<script type="application/ld+json">` blocks are the source of truth; synchronize into `schema/` before committing via `python3 python/sync_schemas.py`.
 
 ## Directory Role & Agent Invariants
@@ -77,7 +77,7 @@ Leaf directory (no child directories).
 | [`faqs-schema.json`](faqs-schema.json) | JSON | 71.6 KB / 518L | JSON-LD `@type`: FAQPage |
 | [`ferrum-cpu-schema.json`](ferrum-cpu-schema.json) | JSON | 6.0 KB / 157L | JSON-LD `@type`: WebPage, BreadcrumbList, SoftwareApplication, SoftwareSourceCode, FAQPage; Entity: "Ferrum SLM Studio (CPU) / Thomas Cherickal" |
 | [`ferrum-gpu-schema.json`](ferrum-gpu-schema.json) | JSON | 5.9 KB / 157L | JSON-LD `@type`: WebPage, BreadcrumbList, SoftwareApplication, SoftwareSourceCode, FAQPage; Entity: "Ferrum SLM Studio (GPU) / Thomas Cherickal" |
-| [`go-cloud-engineer-schema.json`](go-cloud-engineer-schema.json) | JSON | 13.2 KB / 274L | JSON-LD `@type`: WebPage, BreadcrumbList, Service, ProfessionalService, ItemList; Entity: "Go Cloud Engineer / Thomas Cherickal" |
+| [`go-cloud-engineer-schema.json`](go-cloud-engineer-schema.json) | JSON | 13.2 KB / 274L | JSON-LD `@type`: WebPage, BreadcrumbList, Service, ProfessionalService, ItemList; Entity: "Go Cloud AI Engineer / Thomas Cherickal" |
 | [`google-ai-studio-schema.json`](google-ai-studio-schema.json) | JSON | 8.3 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google AI Studio: Rapid Prototyping and System Instructions" |
 | [`google-antigravity-chat-schema.json`](google-antigravity-chat-schema.json) | JSON | 8.4 KB / 222L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Antigravity Chat: Agentic Workspace Conversations and Tool O..." |
 | [`google-antigravity-ide-schema.json`](google-antigravity-ide-schema.json) | JSON | 8.5 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Antigravity IDE: Autonomous Multi-Agent Development" |
@@ -99,6 +99,7 @@ Leaf directory (no child directories).
 | [`guarantees-schema.json`](guarantees-schema.json) | JSON | 6.2 KB / 167L | JSON-LD `@type`: WebPage, AboutPage, BreadcrumbList, Service, ItemList; Entity: "Service Guarantees & Zero-Risk Terms / Thomas Cherickal" |
 | [`home-schema.json`](home-schema.json) | JSON | 10.4 KB / 265L | JSON-LD `@type`: WebSite, Organization, ProfilePage, ImageObject, Person; Entity: "Thomas Cherickal - The Digital Futurist" |
 | [`parity-pricing-schema.json`](parity-pricing-schema.json) | JSON | 4.3 KB / 115L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog; Entity: "Country-Wise Parity Pricing (195 Countries) / The Digital Futurist" |
+| [`portfolio-index-schema.json`](portfolio-index-schema.json) | JSON | 10.9 KB / 304L | JSON-LD `@type`: Person, WebSite, ProfilePage, ItemList; Entity: "Thomas Cherickal" |
 | [`pricing-tier-1-usa-uk-eu-100-schema.json`](pricing-tier-1-usa-uk-eu-100-schema.json) | JSON | 7.7 KB / 154L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog, FAQPage; Entity: "Services Pricing & Engagement Packages - Thomas Cherickal" |
 | [`pricing-tier-2-brazil-malaysia-75-schema.json`](pricing-tier-2-brazil-malaysia-75-schema.json) | JSON | 7.7 KB / 154L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog, FAQPage; Entity: "Services Pricing & Engagement Packages - Thomas Cherickal" |
 | [`pricing-tier-3-india-egypt-50-schema.json`](pricing-tier-3-india-egypt-50-schema.json) | JSON | 7.7 KB / 154L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog, FAQPage; Entity: "Services Pricing & Engagement Packages - Thomas Cherickal" |
@@ -106,7 +107,7 @@ Leaf directory (no child directories).
 | [`pricing-tier-5-colleges-non-profits-25-schema.json`](pricing-tier-5-colleges-non-profits-25-schema.json) | JSON | 7.7 KB / 154L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog, FAQPage; Entity: "Services Pricing & Engagement Packages - Thomas Cherickal" |
 | [`pricing-tier-6-crisis-affected-10-schema.json`](pricing-tier-6-crisis-affected-10-schema.json) | JSON | 7.7 KB / 154L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog, FAQPage; Entity: "Services Pricing & Engagement Packages - Thomas Cherickal" |
 | [`python-ai-engineer-schema.json`](python-ai-engineer-schema.json) | JSON | 13.3 KB / 274L | JSON-LD `@type`: WebPage, BreadcrumbList, Service, ProfessionalService, ItemList; Entity: "Python AI Engineer / Thomas Cherickal" |
-| [`rust-systems-engineer-schema.json`](rust-systems-engineer-schema.json) | JSON | 13.8 KB / 281L | JSON-LD `@type`: WebPage, BreadcrumbList, Service, ProfessionalService, ItemList; Entity: "Rust Systems Engineer / Thomas Cherickal" |
+| [`rust-systems-engineer-schema.json`](rust-systems-engineer-schema.json) | JSON | 13.9 KB / 281L | JSON-LD `@type`: WebPage, BreadcrumbList, Service, ProfessionalService, ItemList; Entity: "Rust Systems AI Engineer / Thomas Cherickal" |
 | [`the-intelligence-repository-schema.json`](the-intelligence-repository-schema.json) | JSON | 6.1 KB / 158L | JSON-LD `@type`: WebPage, BreadcrumbList, SoftwareApplication, SoftwareSourceCode, FAQPage; Entity: "The Intelligence Repository / Thomas Cherickal" |
 | [`training-pricing-schema.json`](training-pricing-schema.json) | JSON | 6.6 KB / 133L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog; Entity: "Services Pricing & Engagement Packages - Thomas Cherickal" |
 | [`valkyrie-studio-schema.json`](valkyrie-studio-schema.json) | JSON | 6.0 KB / 158L | JSON-LD `@type`: WebPage, BreadcrumbList, SoftwareApplication, SoftwareSourceCode, FAQPage; Entity: "Valkyrie Agent Studio / Thomas Cherickal" |

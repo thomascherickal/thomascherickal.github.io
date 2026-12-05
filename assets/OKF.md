@@ -3,7 +3,7 @@ type: dataset
 title: "Global Site Assets, Branding & Generated Data Hub"
 description: "Site-wide branding assets (logos, favicons, OG cards, profile portraits), generated client-side JSON (`assets/data/`), self-hosted Mermaid JS (`assets/js/`), and 11 topic-specific visual subfolders."
 tags: [assets, branding, media, favicons, opengraph]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Global Site Assets, Branding & Generated Data Hub
@@ -55,7 +55,7 @@ Site-wide branding assets (logos, favicons, OG cards, profile portraits), genera
 | [`favicon-32x32.png`](favicon-32x32.png) | PNG | 2.0 KB | 32x32px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+33 more) |
 | [`favicon-96x96.png`](favicon-96x96.png) | PNG | 13.8 KB | 96x96px, Referenced by: unreferenced |
 | [`favicon.ico`](favicon.ico) | ICO | 6.7 KB | 48x48px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+70 more) |
-| [`favicon.svg`](favicon.svg) | SVG | 32.0 KB / 4L | viewBox `0 0 128 128`; Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+70 more) |
+| [`favicon.svg`](favicon.svg) | SVG | 32.0 KB / 4L | viewBox `0 0 128 128`; Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+72 more) |
 | [`og-card.png`](og-card.png) | PNG | 149.9 KB | 1200x630px, Referenced by: unreferenced |
 | [`site-icon.jpeg`](site-icon.jpeg) | JPEG | 152.4 KB | 1024x1024px, Referenced by: unreferenced |
 | [`site-icon.webp`](site-icon.webp) | WEBP | 163.9 KB | 1024x1024px, Referenced by: unreferenced |

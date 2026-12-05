@@ -3,7 +3,7 @@ type: module
 title: "Google Gemini & Gemma Engineering Guides"
 description: "Technical architecture guides covering Google AI Studio, Google Antigravity IDE & Chat, Gemini Deep Research, DeepMind, NotebookLM, Skills, Spark, Multimodality, Gemma local models, and Gemini model tracks."
 tags: [gemini-training, gemini, gemma, antigravity-ide, multimodal]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Google Gemini & Gemma Engineering Guides
@@ -32,24 +32,24 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`google-ai-studio.html`](google-ai-studio.html) | HTML | 102.5 KB / 1212L | Title: "Google AI Studio Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-antigravity-chat.html`](google-antigravity-chat.html) | HTML | 100.6 KB / 1178L | Title: "Google Antigravity Chat Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-antigravity-ide.html`](google-antigravity-ide.html) | HTML | 101.2 KB / 1168L | Title: "Google Antigravity IDE Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-deep-research.html`](google-deep-research.html) | HTML | 102.8 KB / 1237L | Title: "Google Deep Research Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-deepmind.html`](google-deepmind.html) | HTML | 103.3 KB / 1203L | Title: "Google DeepMind Systems Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-101.html`](google-gemini-101.html) | HTML | 100.5 KB / 1173L | Title: "Google Gemini 101 Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-4-argon.html`](google-gemini-4-argon.html) | HTML | 103.6 KB / 1223L | Title: "Google Gemini Argon Reasoning Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-4-carbon.html`](google-gemini-4-carbon.html) | HTML | 105.1 KB / 1236L | Title: "Google Gemini Carbon Agentic Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-4-helium.html`](google-gemini-4-helium.html) | HTML | 103.2 KB / 1214L | Title: "Google Gemini Helium Speed Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-4-hydrogen.html`](google-gemini-4-hydrogen.html) | HTML | 103.0 KB / 1206L | Title: "Google Gemini Hydrogen Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-4-krypton.html`](google-gemini-4-krypton.html) | HTML | 103.8 KB / 1219L | Title: "Google Gemini Krypton Engineering / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-4-neon.html`](google-gemini-4-neon.html) | HTML | 102.6 KB / 1205L | Title: "Google Gemini Neon Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-desktop.html`](google-gemini-desktop.html) | HTML | 100.5 KB / 1178L | Title: "Google Gemini Desktop Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-notebook.html`](google-gemini-notebook.html) | HTML | 102.5 KB / 1216L | Title: "Google Gemini NotebookLM Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-skills.html`](google-gemini-skills.html) | HTML | 102.0 KB / 1193L | Title: "Google Gemini Skills Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemini-spark.html`](google-gemini-spark.html) | HTML | 101.8 KB / 1199L | Title: "Google Gemini Spark Agents Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-gemma-local-models.html`](google-gemma-local-models.html) | HTML | 101.3 KB / 1196L | Title: "Google Gemma Local Models Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`google-multimodality.html`](google-multimodality.html) | HTML | 102.9 KB / 1214L | Title: "Google Gemini Multimodality Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-ai-studio.html`](google-ai-studio.html) | HTML | 102.3 KB / 1212L | Title: "Google AI Studio Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-antigravity-chat.html`](google-antigravity-chat.html) | HTML | 100.4 KB / 1178L | Title: "Google Antigravity Chat Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-antigravity-ide.html`](google-antigravity-ide.html) | HTML | 101.0 KB / 1168L | Title: "Google Antigravity IDE Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-deep-research.html`](google-deep-research.html) | HTML | 102.6 KB / 1237L | Title: "Google Deep Research Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-deepmind.html`](google-deepmind.html) | HTML | 103.1 KB / 1203L | Title: "Google DeepMind Systems Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-101.html`](google-gemini-101.html) | HTML | 100.3 KB / 1173L | Title: "Google Gemini 101 Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-4-argon.html`](google-gemini-4-argon.html) | HTML | 103.4 KB / 1223L | Title: "Google Gemini Argon Reasoning Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-4-carbon.html`](google-gemini-4-carbon.html) | HTML | 104.9 KB / 1236L | Title: "Google Gemini Carbon Agentic Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-4-helium.html`](google-gemini-4-helium.html) | HTML | 103.0 KB / 1214L | Title: "Google Gemini Helium Speed Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-4-hydrogen.html`](google-gemini-4-hydrogen.html) | HTML | 102.8 KB / 1206L | Title: "Google Gemini Hydrogen Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-4-krypton.html`](google-gemini-4-krypton.html) | HTML | 103.6 KB / 1219L | Title: "Google Gemini Krypton Engineering / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-4-neon.html`](google-gemini-4-neon.html) | HTML | 102.4 KB / 1205L | Title: "Google Gemini Neon Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-desktop.html`](google-gemini-desktop.html) | HTML | 100.3 KB / 1178L | Title: "Google Gemini Desktop Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-notebook.html`](google-gemini-notebook.html) | HTML | 102.3 KB / 1216L | Title: "Google Gemini NotebookLM Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-skills.html`](google-gemini-skills.html) | HTML | 101.8 KB / 1193L | Title: "Google Gemini Skills Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemini-spark.html`](google-gemini-spark.html) | HTML | 101.6 KB / 1199L | Title: "Google Gemini Spark Agents Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-gemma-local-models.html`](google-gemma-local-models.html) | HTML | 101.1 KB / 1196L | Title: "Google Gemma Local Models Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`google-multimodality.html`](google-multimodality.html) | HTML | 102.7 KB / 1214L | Title: "Google Gemini Multimodality Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 
 ## Context & Cross-References
 

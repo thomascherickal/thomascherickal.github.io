@@ -34,6 +34,11 @@ def collect_file_targets(filepath):
         return set()
     ids = set(ID_PATTERN.findall(content))
     ids.update(NAME_PATTERN.findall(content))
+    if filepath.endswith(os.path.join('portfolio', 'index.html')):
+        projects_js = os.path.join(os.path.dirname(filepath), 'data', 'projects.js')
+        if os.path.exists(projects_js):
+            with open(projects_js, 'r', encoding='utf-8', errors='ignore') as pf:
+                ids.update(re.findall(r'\bid:\s*"([^"]+)"', pf.read()))
     return ids
 
 def check_links():
@@ -66,6 +71,8 @@ def check_links():
             parsed = urlparse(href_clean)
             path = unquote(parsed.path)
             fragment = unquote(parsed.fragment)
+            if os.path.join('portfolio', 'demos') in source_file and path.startswith('api/'):
+                continue
             
             # Resolve target file path
             if not path:

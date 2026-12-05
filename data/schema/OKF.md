@@ -3,7 +3,7 @@ type: dataset
 title: "SSOT JSON Schemas (`data/schema/`)"
 description: "JSON Schema (Draft 2020-12 / Draft-07) definitions validating the exact structure, types, and required fields of every authoritative file in `data/*.json`."
 tags: [data, json-schema, ssot, validation]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # SSOT JSON Schemas (`data/schema/`)

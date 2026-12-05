@@ -3,7 +3,7 @@ type: module
 title: "SSOT Jinja2 Block Templates Root"
 description: "Root directory for reusable Jinja2 HTML templates rendered into `<!--ssot:block.<name>-->` markers by `python/ssot/render.py`."
 tags: [templates, jinja2, ssot, blocks]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # SSOT Jinja2 Block Templates Root

@@ -135,7 +135,11 @@ def sync_html_to_schemas(check_only: bool = False, verbose: bool = False) -> dic
                 continue
 
             cat_total += 1
-            target_filename = get_target_schema_filename(filename)
+            target_filename = (
+                "portfolio-index-schema.json"
+                if html_path.parent.name == "portfolio" and filename == "index.html"
+                else get_target_schema_filename(filename)
+            )
             target_path = SCHEMA_DIR / target_filename
             formatted_json = json.dumps(schema_data, indent=2, ensure_ascii=False) + "\n"
 

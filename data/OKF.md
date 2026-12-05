@@ -3,7 +3,7 @@ type: dataset
 title: "Authoritative Data Directory (Single Source of Truth)"
 description: "The sole authoritative JSON data store (`data/*.json`) mastering pricing, parity tiers, business/personal services, site config, contact SLA, guarantees, FAQs, publications, and Claude/Gemini guide registries."
 tags: [data, ssot, read-only, pricing, services, authoritative]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Authoritative Data Directory (Single Source of Truth)

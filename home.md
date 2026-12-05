@@ -172,7 +172,7 @@ A comprehensive transformation system showing professionals how to use frontier 
 - [TakeUForward (takeuforward.org/profile/thomascherickal)](https://takeuforward.org/profile/thomascherickal)
 - [Carrd (thomascherickal.carrd.co)](https://thomascherickal.carrd.co/)
 - [About.me (about.me/thomascherickal)](https://about.me/thomascherickal/)
-- [Portfolio (portfolio.thedigitalfuturist.com)](https://portfolio.thedigitalfuturist.com)
+- [Portfolio (thedigitalfuturist.com/portfolio/)](/portfolio/)
 - [Kit (thomascherickal.kit.com)](https://thomascherickal.kit.com)
 - [Linktree (linktr.ee/thomascherickal)](https://linktr.ee/thomascherickal)
 - [Telegram (t.me/thomascherickal)](https://t.me/thomascherickal)

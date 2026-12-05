@@ -3,7 +3,7 @@ type: module
 title: "Operational Documentation & SSOT Literal Inventory"
 description: "Reference playbooks for delivery economics, 195-country World Bank PPP tiers, service catalog summaries, historical fixes, and the generated `ssot-inventory.csv` literal-fact audit."
 tags: [docs, playbooks, pricing-reference, ssot-inventory]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Operational Documentation & SSOT Literal Inventory

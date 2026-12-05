@@ -3,7 +3,7 @@ type: dataset
 title: "Generated Client-Side Site Data Bundle"
 description: "Auto-generated JSON data exported from `data/*.json` by `python/ssot/export_site_data.py` for browser-side JavaScript consumption."
 tags: [assets, data, ssot, generated, javascript]
-timestamp: 2026-12-05T21:59:44Z
+timestamp: 2026-12-05T22:27:59Z
 ---
 
 # Generated Client-Side Site Data Bundle

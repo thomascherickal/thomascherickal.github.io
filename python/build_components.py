@@ -90,7 +90,8 @@ def build():
     )
     excluded = {
         os.path.abspath(HEADER_SRC),
-        os.path.abspath(FOOTER_SRC)
+        os.path.abspath(FOOTER_SRC),
+        os.path.abspath(os.path.join(REPO_DIR, "portfolio", "index.html")),
     }
 
     updated_count = 0
@@ -108,16 +109,16 @@ def build():
             # Adjust paths in nav and footer for pages in subdirectories
             subdir_nav = nav_html
             # Replace assets/, css/, and root html links that don't already have ../
-            subdir_nav = re.sub(r'src="(?!https?://|\.\./|data:)([^"]+)"', r'src="../\1"', subdir_nav)
-            subdir_nav = re.sub(r'href="(?!(?:https?://|mailto:|#|\.\./|business-services/|google/|claude/))([^"]+)"', r'href="../\1"', subdir_nav)
+            subdir_nav = re.sub(r'src="(?!https?://|/|\.\./|data:)([^"]+)"', r'src="../\1"', subdir_nav)
+            subdir_nav = re.sub(r'href="(?!(?:https?://|mailto:|#|/|\.\./|business-services/|google/|claude/))([^"]+)"', r'href="../\1"', subdir_nav)
             subdir_nav = subdir_nav.replace('href="business-services/', 'href="../business-services/')
             subdir_nav = subdir_nav.replace('href="gemini-training/', 'href="../gemini-training/')
             subdir_nav = subdir_nav.replace('href="claude-training/', 'href="../claude-training/')
             subdir_nav = subdir_nav.replace('href="portfolio/', 'href="../portfolio/')
 
             subdir_footer = footer_html
-            subdir_footer = re.sub(r'src="(?!https?://|\.\./|data:)([^"]+)"', r'src="../\1"', subdir_footer)
-            subdir_footer = re.sub(r'href="(?!(?:https?://|mailto:|#|\.\./))([^"]+)"', r'href="../\1"', subdir_footer)
+            subdir_footer = re.sub(r'src="(?!https?://|/|\.\./|data:)([^"]+)"', r'src="../\1"', subdir_footer)
+            subdir_footer = re.sub(r'href="(?!(?:https?://|mailto:|#|/|\.\./))([^"]+)"', r'href="../\1"', subdir_footer)
 
             file_header_block = f"  <!-- START:HEADER -->\n  {subdir_nav}\n  <!-- END:HEADER -->"
             file_footer_block = f"    <!-- START:FOOTER -->\n    {subdir_footer}\n    <!-- END:FOOTER -->"
