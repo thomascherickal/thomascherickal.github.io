@@ -3,7 +3,7 @@ type: module
 title: "Modular JavaScript Unit & DOM Test Suite"
 description: "Zero-dependency Node.js test harness and 13 modular test suites (200 assertions across 18 sections) verifying pricing calculators, payment schedules, tier calculators, components navigation, and Mermaid link rewriting."
 tags: [tests, javascript-tests, node, calculator-tests]
-timestamp: 2026-12-05T22:27:59Z
+timestamp: 2026-12-05T22:56:52Z
 ---
 
 # Modular JavaScript Unit & DOM Test Suite
@@ -15,7 +15,7 @@ Zero-dependency Node.js test harness and 13 modular test suites (200 assertions 
 - **Path**: `/tests/js`
 - **Direct Files**: 16 (16 JavaScript)
 - **Subdirectories**: 0
-- **Total Size**: 122.1 KB | **Text/Code Lines**: 3,254
+- **Total Size**: 126.5 KB | **Text/Code Lines**: 3,357
 - **Primary Workflow**: Run `node pricing-tests.js` directly or via `python3 python/run_tests.py`.
 
 ## Directory Role & Agent Invariants
@@ -31,9 +31,9 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`runner.js`](runner.js) | JavaScript | 3.6 KB / 91L | runner.js - Modular JavaScript Test Suite Runner; Functions: `runAllModules` |
+| [`runner.js`](runner.js) | JavaScript | 3.7 KB / 93L | runner.js - Modular JavaScript Test Suite Runner; Functions: `runAllModules` |
 | [`test_business_services.js`](test_business_services.js) | JavaScript | 5.8 KB / 153L | test_business_services.js - Business Pick-Services Tests (up to 10 seats); 1 section(s), 0 assertion(s) |
-| [`test_components.js`](test_components.js) | JavaScript | 16.7 KB / 543L | test_components.js - Unit Tests for components.js.; 1 section(s), 0 assertion(s) |
+| [`test_components.js`](test_components.js) | JavaScript | 20.9 KB / 644L | test_components.js - Unit Tests for components.js.; 1 section(s), 0 assertion(s) |
 | [`test_custom_package.js`](test_custom_package.js) | JavaScript | 2.6 KB / 89L | test_custom_package.js - Custom Amount Package Tests; 1 section(s), 0 assertion(s) |
 | [`test_data_integrity.js`](test_data_integrity.js) | JavaScript | 5.5 KB / 130L | test_data_integrity.js - Data Integrity & Metadata Tests; 1 section(s), 0 assertion(s) |
 | [`test_development_pricing.js`](test_development_pricing.js) | JavaScript | 10.4 KB / 259L | test_development_pricing.js - Unit & DOM Simulation Tests for Standalone; 1 section(s), 0 assertion(s) |

@@ -3,7 +3,7 @@ type: module
 title: "Internal Trainer Mastery & Operational Runbooks"
 description: "Private internal trainer documentation, delivery sprint protocols, and full-catalog teaching preparation materials (excluded from public navigation and sitemaps)."
 tags: [internal-use, trainer-guide, playbooks, delivery]
-timestamp: 2026-12-05T22:27:59Z
+timestamp: 2026-12-05T22:56:52Z
 ---
 
 # Internal Trainer Mastery & Operational Runbooks

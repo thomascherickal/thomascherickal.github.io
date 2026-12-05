@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html#webpage",
+      "url": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html",
+      "name": "AI Adoption Business Case Simulator - Interactive What-If Sliders Lab",
+      "description": "Interactive What-If sensitivity lab allowing leadership to adjust AI adoption velocity, rework overhead, license spend, and token budgets to stress-test 36-month enterprise ROI.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-06",
+      "isPartOf": {
+        "@id": "https://thedigitalfuturist.com/portfolio/#website"
+      },
+      "about": {
+        "@id": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html#app"
+      },
+      "breadcrumb": {
+        "@id": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html#breadcrumb"
+      },
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thedigitalfuturist.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://thedigitalfuturist.com/portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Adoption Business Case Simulator",
+          "item": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "AI Adoption Business Case Simulator - Interactive What-If Sliders Lab",
+          "item": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html#app",
+      "name": "AI Adoption Business Case Simulator - Interactive What-If Sliders Lab",
+      "description": "Interactive What-If sensitivity lab allowing leadership to adjust AI adoption velocity, rework overhead, license spend, and token budgets to stress-test 36-month enterprise ROI.",
+      "url": "https://thedigitalfuturist.com/portfolio/demos/julia-roi/lab.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Julia",
+      "browserRequirements": "Requires modern HTML5 browser with JavaScript (WebAssembly/WebGPU where applicable).",
+      "programmingLanguage": [
+        "Julia",
+        "JavaScript",
+        "HTML5"
+      ],
+      "featureList": [
+        "Real-time sensitivity sliders across adoption, rework, and AI API cost drivers",
+        "Instant cross-scenario P10/P50/P90 financial recalculation",
+        "Board-ready assumption testing directly in the browser",
+        "Companion interactive lab to the 5-lens Julia ROI simulator"
+      ],
+      "isAccessibleForFree": true,
+      "codeRepository": "https://github.com/thomascherickal/julia-ai-roi-simulation",
+      "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedigitalfuturist.com/#person",
+      "name": "Thomas Cherickal",
+      "alternateName": [
+        "Thomas Mathew Cherickal",
+        "The Digital Futurist"
+      ],
+      "jobTitle": "Generative AI Consultant & AI-First Systems Engineer",
+      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "url": "https://thomascherickal.com",
+      "image": "https://thedigitalfuturist.com/portfolio/assets/logo-dark.jpg",
+      "email": "mailto:thomascherickal@gmail.com",
+      "knowsAbout": [
+        "Generative AI",
+        "Claude Agent SDK",
+        "Local LLMs",
+        "Retrieval-Augmented Generation (RAG)",
+        "Rust",
+        "Go",
+        "Python",
+        "C++17",
+        "Julia",
+        "WebAssembly",
+        "WebGPU",
+        "Cloudflare Workers"
+      ],
+      "sameAs": [
+        "https://thedigitalfuturist.com",
+        "https://thedigitalfuturist.com/portfolio/",
+        "https://thomascherickal.com",
+        "https://github.com/thomascherickal",
+        "https://www.linkedin.com/in/thomascherickal",
+        "https://dev.to/thomascherickal",
+        "https://x.com/thomazcherickal",
+        "https://thomascherickal.medium.com",
+        "https://thomascherickal.hashnode.dev",
+        "https://hackernoon.com/u/thomascherickal",
+        "https://thesingularitypoint.substack.com",
+        "https://www.kaggle.com/thomascherickal",
+        "https://linktr.ee/thomascherickal"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thedigitalfuturist.com/#organization",
+      "name": "The Digital Futurist",
+      "alternateName": "Thomas Cherickal - The Digital Futurist",
+      "url": "https://thedigitalfuturist.com",
+      "foundingDate": "2020",
+      "founder": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/site-icon.webp",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ]
+}

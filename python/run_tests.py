@@ -216,7 +216,7 @@ def run_all_tests():
         }
         cat_stats = {}
         for rec in getattr(result, "test_records", []):
-            cat = cat_map.get(rec["module"], "Other Unit Tests")
+            cat = "Portfolio Verification (8 Types)" if rec["module"].startswith("portfolio.") else cat_map.get(rec["module"], "Other Unit Tests")
             if cat not in cat_stats:
                 cat_stats[cat] = {"total": 0, "passed": 0, "failed": 0}
             cat_stats[cat]["total"] += 1

@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html#webpage",
+      "url": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html",
+      "name": "Ferrum SLM (CPU) - Minimal WebAssembly Inference Demo",
+      "description": "Lightweight pure Rust Small Language Model inference runtime compiled to WebAssembly running GGUF checkpoints directly on CPU inside the browser.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-06",
+      "isPartOf": {
+        "@id": "https://thedigitalfuturist.com/portfolio/#website"
+      },
+      "about": {
+        "@id": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html#app"
+      },
+      "breadcrumb": {
+        "@id": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html#breadcrumb"
+      },
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thedigitalfuturist.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://thedigitalfuturist.com/portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ferrum SLM Studio (CPU)",
+          "item": "https://thedigitalfuturist.com/portfolio/ferrum-cpu.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Ferrum SLM (CPU) - Minimal WebAssembly Inference Demo",
+          "item": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html#app",
+      "name": "Ferrum SLM (CPU) - Minimal WebAssembly Inference Demo",
+      "description": "Lightweight pure Rust Small Language Model inference runtime compiled to WebAssembly running GGUF checkpoints directly on CPU inside the browser.",
+      "url": "https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu/index.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "WebAssembly, Modern Web Browsers",
+      "browserRequirements": "Requires modern HTML5 browser with JavaScript (WebAssembly/WebGPU where applicable).",
+      "programmingLanguage": [
+        "Rust",
+        "WebAssembly",
+        "JavaScript"
+      ],
+      "featureList": [
+        "Zero-GPU Rust Transformer execution via WebAssembly Web Worker",
+        "Preloaded GGUF small language model checkpoint",
+        "Real-time token streaming with configurable temperature and top-k sampling",
+        "100% offline client-side inference with zero cloud API calls"
+      ],
+      "isAccessibleForFree": true,
+      "codeRepository": "https://github.com/thomascherickal/ferrum-cpu",
+      "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedigitalfuturist.com/#person",
+      "name": "Thomas Cherickal",
+      "alternateName": [
+        "Thomas Mathew Cherickal",
+        "The Digital Futurist"
+      ],
+      "jobTitle": "Generative AI Consultant & AI-First Systems Engineer",
+      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "url": "https://thomascherickal.com",
+      "image": "https://thedigitalfuturist.com/portfolio/assets/logo-dark.jpg",
+      "email": "mailto:thomascherickal@gmail.com",
+      "knowsAbout": [
+        "Generative AI",
+        "Claude Agent SDK",
+        "Local LLMs",
+        "Retrieval-Augmented Generation (RAG)",
+        "Rust",
+        "Go",
+        "Python",
+        "C++17",
+        "Julia",
+        "WebAssembly",
+        "WebGPU",
+        "Cloudflare Workers"
+      ],
+      "sameAs": [
+        "https://thedigitalfuturist.com",
+        "https://thedigitalfuturist.com/portfolio/",
+        "https://thomascherickal.com",
+        "https://github.com/thomascherickal",
+        "https://www.linkedin.com/in/thomascherickal",
+        "https://dev.to/thomascherickal",
+        "https://x.com/thomazcherickal",
+        "https://thomascherickal.medium.com",
+        "https://thomascherickal.hashnode.dev",
+        "https://hackernoon.com/u/thomascherickal",
+        "https://thesingularitypoint.substack.com",
+        "https://www.kaggle.com/thomascherickal",
+        "https://linktr.ee/thomascherickal"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thedigitalfuturist.com/#organization",
+      "name": "The Digital Futurist",
+      "alternateName": "Thomas Cherickal - The Digital Futurist",
+      "url": "https://thedigitalfuturist.com",
+      "foundingDate": "2020",
+      "founder": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/site-icon.webp",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ]
+}

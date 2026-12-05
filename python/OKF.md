@@ -3,7 +3,7 @@ type: module
 title: "Repository Python Automation & Build Tooling"
 description: "Core Python 3 automation suite for header/footer component inlining, SSOT validation/rendering (`python/ssot/`), link checking, JSON-LD schema extraction, Markdown mirroring, metrics, OKF generation, and unified test execution."
 tags: [python, build-system, automation, tooling, ssot]
-timestamp: 2026-12-05T22:27:59Z
+timestamp: 2026-12-05T22:56:52Z
 ---
 
 # Repository Python Automation & Build Tooling
@@ -15,7 +15,7 @@ Core Python 3 automation suite for header/footer component inlining, SSOT valida
 - **Path**: `/python`
 - **Direct Files**: 23 (22 Python, 1 Markdown)
 - **Subdirectories**: 2
-- **Total Size**: 329.4 KB | **Text/Code Lines**: 7,575
+- **Total Size**: 330.0 KB | **Text/Code Lines**: 7,581
 - **Primary Workflow**: Run `python3 python/run_tests.py` (executes Python, JS, and HTML UI suites; `--summary-only` for category tables; `--python-only` for Python only).
 
 ## Directory Role & Agent Invariants
@@ -51,13 +51,13 @@ Core Python 3 automation suite for header/footer component inlining, SSOT valida
 | [`generate_pre_push_summary.py`](generate_pre_push_summary.py) | Python | 18.1 KB / 436L | generate_pre_push_summary.py - Formatted Terminal Reporter for Git pre-push.; Functions: `print_banner`, `parse_last_commit_report`, `print_sync_summary`, `print_python_tests_summary`, `print_js_tests_summary` (+1) |
 | [`generate_rss.py`](generate_rss.py) | Python | 4.0 KB / 104L | generate_rss.py - Generates rss.xml (RSS 2.0) for thedigitalfuturist.com.; Functions: `get_git_rfc2822`, `extract_meta`, `generate_rss` |
 | [`generate_sitemap.py`](generate_sitemap.py) | Python | 4.2 KB / 138L | generate_sitemap.py - Dynamically regenerates sitemap.xml from the repository file tree.; Functions: `is_noindex`, `get_git_lastmod`, `discover_dir_html`, `discover_core_html`, `generate_sitemap` |
-| [`generate_test_coverage_report.py`](generate_test_coverage_report.py) | Python | 14.8 KB / 409L | generate_test_coverage_report.py - Comprehensive Test Coverage Engine & Reporter.; Functions: `get_git_info`, `run_python_coverage`, `format_line_ranges`, `run_javascript_coverage`, `generate_coverage_report` |
+| [`generate_test_coverage_report.py`](generate_test_coverage_report.py) | Python | 15.0 KB / 411L | generate_test_coverage_report.py - Comprehensive Test Coverage Engine & Reporter.; Functions: `get_git_info`, `run_python_coverage`, `format_line_ranges`, `run_javascript_coverage`, `generate_coverage_report` |
 | [`md_html_sync.py`](md_html_sync.py) | Python | 30.5 KB / 628L | md_html_sync.py - Bidirectional Synchronization Engine for HTML and Markdown.; Functions: `get_html_path`, `get_file_hash`, `get_file_mtime`, `load_state`, `save_state` (+6) |
 | [`precommit_auto_loop.py`](precommit_auto_loop.py) | Python | 12.3 KB / 290L | precommit_auto_loop.py - Repo-Scoped Autonomous Pre-Commit Test & Fix Loop.; Functions: `compute_data_hashes`, `verify_data_immutable`, `parse_failures`, `run_all_tests`, `print_category_test_summaries` (+2) |
 | [`run_html_tests.py`](run_html_tests.py) | Python | 7.1 KB / 207L | run_html_tests.py - Dedicated HTML UI Test Suite Runner & Metrics Cache Generator.; Classes: `HTMLUITestResult`; Functions: `run_html_ui_tests` |
-| [`run_tests.py`](run_tests.py) | Python | 14.7 KB / 363L | run_tests.py - Comprehensive Unit Test Suite Runner.; Classes: `RecordingTestResult`; Functions: `get_data_dir_hashes`, `run_all_tests`, `run_js_and_html_suites`, `run_full_test_suite` |
+| [`run_tests.py`](run_tests.py) | Python | 14.8 KB / 363L | run_tests.py - Comprehensive Unit Test Suite Runner.; Classes: `RecordingTestResult`; Functions: `get_data_dir_hashes`, `run_all_tests`, `run_js_and_html_suites`, `run_full_test_suite` |
 | [`sync_og_card.py`](sync_og_card.py) | Python | 4.3 KB / 120L | sync_og_card.py - Synchronizes assets/og-card.png with the factual stats in index.html.; Functions: `extract_index_stats`, `update_generate_script`, `regenerate_og_card`, `sync_og_card` |
-| [`sync_schemas.py`](sync_schemas.py) | Python | 9.9 KB / 270L | sync_schemas.py - HTML to JSON Schema Synchronization Engine.; Functions: `get_target_schema_filename`, `extract_schema_from_html`, `sync_html_to_schemas`, `main` |
+| [`sync_schemas.py`](sync_schemas.py) | Python | 10.3 KB / 274L | sync_schemas.py - HTML to JSON Schema Synchronization Engine.; Functions: `get_target_schema_filename`, `extract_schema_from_html`, `sync_html_to_schemas`, `main` |
 | [`update_readme_commit_summary.py`](update_readme_commit_summary.py) | Python | 5.2 KB / 150L | update_readme_commit_summary.py - Extracts the summary of updates from; Functions: `extract_section`, `extract_subsection`, `build_summary_from_report`, `update_readme_with_commit_summary` |
 
 ## Context & Cross-References

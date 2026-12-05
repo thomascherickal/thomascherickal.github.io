@@ -3,22 +3,26 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://thomascherickal.com/#person",
+      "@id": "https://thedigitalfuturist.com/#person",
       "name": "Thomas Cherickal",
-      "alternateName": "The Digital Futurist",
-      "jobTitle": "Generative AI Consultant",
-      "description": "Generative AI Consultant and AI-First Systems Engineer building production software in Rust, Go, C++, Julia, Python, and WebAssembly.",
+      "alternateName": [
+        "Thomas Mathew Cherickal",
+        "The Digital Futurist"
+      ],
+      "jobTitle": "Generative AI Consultant & AI-First Systems Engineer",
+      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
       "url": "https://thomascherickal.com",
       "image": "https://thedigitalfuturist.com/portfolio/assets/logo-dark.jpg",
       "email": "mailto:thomascherickal@gmail.com",
       "knowsAbout": [
         "Generative AI",
         "Claude Agent SDK",
-        "Retrieval-Augmented Generation (RAG)",
         "Local LLMs",
+        "Retrieval-Augmented Generation (RAG)",
         "Rust",
         "Go",
-        "C++",
+        "Python",
+        "C++17",
         "Julia",
         "WebAssembly",
         "WebGPU",
@@ -27,18 +31,35 @@
       "sameAs": [
         "https://thedigitalfuturist.com",
         "https://thedigitalfuturist.com/portfolio/",
-        "https://thedigitalfuturist.com/portfolio/the-intelligence-repository.html",
+        "https://thomascherickal.com",
         "https://github.com/thomascherickal",
         "https://www.linkedin.com/in/thomascherickal",
+        "https://dev.to/thomascherickal",
         "https://x.com/thomazcherickal",
-        "https://www.patreon.com/thomascherickal",
-        "https://thomascherickal.kit.com",
-        "https://thesingularitypoint.substack.com",
         "https://thomascherickal.medium.com",
+        "https://thomascherickal.hashnode.dev",
         "https://hackernoon.com/u/thomascherickal",
+        "https://thesingularitypoint.substack.com",
         "https://www.kaggle.com/thomascherickal",
         "https://linktr.ee/thomascherickal"
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thedigitalfuturist.com/#organization",
+      "name": "The Digital Futurist",
+      "alternateName": "Thomas Cherickal - The Digital Futurist",
+      "url": "https://thedigitalfuturist.com",
+      "foundingDate": "2020",
+      "founder": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/site-icon.webp",
+        "width": 512,
+        "height": 512
+      }
     },
     {
       "@type": "WebSite",
@@ -47,12 +68,18 @@
       "name": "Thomas Cherickal | AI-First Engineering Portfolio",
       "description": "Live demos from Thomas Cherickal, Generative AI Consultant: AI-first engineering systems in Rust, Go, Python, Web, C++ and Julia.",
       "publisher": {
-        "@id": "https://thomascherickal.com/#person"
+        "@id": "https://thedigitalfuturist.com/#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      }
     },
     {
-      "@type": "ProfilePage",
+      "@type": [
+        "ProfilePage",
+        "CollectionPage"
+      ],
       "@id": "https://thedigitalfuturist.com/portfolio/#profilepage",
       "url": "https://thedigitalfuturist.com/portfolio/",
       "name": "Thomas Cherickal | AI-First Engineering Portfolio | The Digital Futurist",
@@ -60,23 +87,36 @@
         "@id": "https://thedigitalfuturist.com/portfolio/#website"
       },
       "mainEntity": {
-        "@id": "https://thomascherickal.com/#person"
+        "@id": "https://thedigitalfuturist.com/#person"
       },
       "about": {
-        "@id": "https://thomascherickal.com/#person"
+        "@id": "https://thedigitalfuturist.com/#person"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://thedigitalfuturist.com/portfolio/assets/og-card.png",
         "width": 1200,
         "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://thedigitalfuturist.com/portfolio/#breadcrumb"
+      },
+      "dateModified": "2026-12-06",
+      "inLanguage": "en-US",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".intro",
+          "h2"
+        ]
       }
     },
     {
       "@type": "ItemList",
       "@id": "https://thedigitalfuturist.com/portfolio/#projects",
       "name": "AI-First Engineering Projects & Installable Web Apps",
-      "numberOfItems": 11,
+      "numberOfItems": 13,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -89,7 +129,7 @@
             "description": "A Rust studio to create, train, fine-tune and run small Transformer language models on the CPU with GGUF export and WebAssembly browser execution.",
             "url": "https://github.com/thomascherickal/ferrum-cpu",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
             "offers": {
@@ -110,7 +150,7 @@
             "description": "Train, fine-tune and run small Transformer language models on any GPU in safe Rust with wgpu, WGSL, GGUF, and WebGPU.",
             "url": "https://github.com/thomascherickal/ferrum-gpu",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
             "offers": {
@@ -125,13 +165,13 @@
           "position": 3,
           "item": {
             "@type": "SoftwareApplication",
-            "name": "Go AI Gateway — AI Traffic Control Plane",
+            "name": "Go AI Gateway - AI Traffic Control Plane",
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "Cloudflare Workers, Linux, macOS, Windows",
             "description": "TinyGo AI gateway on Cloudflare Workers with D1 per-team micro-dollar budgets, multi-vendor LLM routing, PII/secret redaction, and audit logs.",
             "url": "https://github.com/thomascherickal/go-ai-gateway",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
             "offers": {
@@ -152,7 +192,7 @@
             "description": "Client-side C++17 / WebAssembly secret and personal-data scanner with GTK+ 3 Admin Control Centre and zero-trust browser prompt guard.",
             "url": "https://github.com/thomascherickal/cpp-enterprise-data-guard",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
             "offers": {
@@ -173,7 +213,7 @@
             "description": "Models a 325-employee AI rollout over 36 months using 5 forecasting lenses in Julia with P10/P50/P90 ranges and interactive What-If lab.",
             "url": "https://github.com/thomascherickal/julia-ai-roi-simulation",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
             "offers": {
@@ -194,7 +234,7 @@
             "description": "Versioned registry of AI agent skills and 8 prompt-engineering frameworks with semantic versioning and evaluation checks.",
             "url": "https://thedigitalfuturist.com/portfolio/the-intelligence-repository.html",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "offers": {
               "@type": "Offer",
@@ -213,7 +253,7 @@
             "operatingSystem": "Web, PWA",
             "url": "https://thomascherickal.github.io/Budget-Tracker/",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "offers": {
               "@type": "Offer",
@@ -232,7 +272,7 @@
             "operatingSystem": "Web, PWA",
             "url": "https://thomascherickal.github.io/LinkedIn-Profile-Score-App/",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "offers": {
               "@type": "Offer",
@@ -251,7 +291,7 @@
             "operatingSystem": "Web, PWA",
             "url": "https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "offers": {
               "@type": "Offer",
@@ -270,7 +310,7 @@
             "operatingSystem": "Web, PWA",
             "url": "https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "offers": {
               "@type": "Offer",
@@ -289,13 +329,95 @@
             "operatingSystem": "Web, PWA",
             "url": "https://thomascherickal.github.io/inbound-signal-scorer/",
             "author": {
-              "@id": "https://thomascherickal.com/#person"
+              "@id": "https://thedigitalfuturist.com/#person"
             },
             "offers": {
               "@type": "Offer",
               "price": "0",
               "priceCurrency": "USD"
             }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Valkyrie Agent Studio",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Linux, macOS, Windows, Web",
+            "description": "Standalone desktop platform (Tauri Rust Shell, React, FastAPI, 242-crate Cargo Workspace) orchestrating 240 specialized AI agents across 12 enterprise roles.",
+            "url": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html",
+            "codeRepository": "https://github.com/thomascherickal/valkyrie-ai-agent-studio",
+            "author": {
+              "@id": "https://thedigitalfuturist.com/#person"
+            },
+            "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "WebApplication",
+            "name": "ATS Resume Builder Pro",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web, PWA",
+            "url": "https://thomascherickal.github.io/ats-resume-builder-pro/",
+            "codeRepository": "https://github.com/thomascherickal/ats-resume-builder-pro",
+            "author": {
+              "@id": "https://thedigitalfuturist.com/#person"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thedigitalfuturist.com/portfolio/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thedigitalfuturist.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://thedigitalfuturist.com/portfolio/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/portfolio/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I run the AI-first engineering projects directly in the browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Ferrum SLM Studio (CPU and GPU), Enterprise AI Gateway, Enterprise Data Guard, Valkyrie Agent Studio, and the AI Adoption Business Case Simulator include live browser demos powered by WebAssembly, WebGPU, and static JSON."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What commercial guarantees apply when commissioning similar custom AI systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every custom Python, Go, or Rust AI development engagement starts with $0 upfront deposit, is billed in ten equal 10% milestones backed by the Walkaway Guarantee, delivers 100% automated CI test coverage, and transfers full Apache 2.0 IP rights upon completion."
           }
         }
       ]

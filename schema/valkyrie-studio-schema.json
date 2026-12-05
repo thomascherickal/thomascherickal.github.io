@@ -8,16 +8,20 @@
       "name": "Valkyrie Agent Studio | Thomas Cherickal",
       "description": "Valkyrie Agent Studio - Standalone desktop platform (Tauri Rust Shell, TypeScript, React, FastAPI, and 242-crate Cargo Workspace) with 240 focused agents a",
       "inLanguage": "en-US",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-06",
       "isPartOf": {
-        "@id": "https://thedigitalfuturist.com/#website"
+        "@id": "https://thedigitalfuturist.com/portfolio/#website"
       },
       "about": {
         "@id": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html#software"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+        "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-01-secrets-gemini-model.jpg",
+        "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-01-secrets-gemini-model.jpg",
+        "caption": "Valkyrie Studio Secrets pane with Gemini Model dropdown open",
+        "width": 1600,
+        "height": 900
       },
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html#breadcrumb"
@@ -29,6 +33,12 @@
           "h2",
           "main p"
         ]
+      },
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
       }
     },
     {
@@ -73,7 +83,7 @@
         "TypeScript"
       ],
       "runtimePlatform": "Tauri Desktop Shell, 242-Crate Cargo Workspace, FastAPI, React",
-      "license": "https://opensource.org/licenses/Apache-2.0",
+      "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
       "featureList": [
         "Problem Statement",
         "Key Use Cases",
@@ -86,35 +96,13 @@
       ],
       "image": "https://thedigitalfuturist.com/assets/og-card.png",
       "author": {
-        "@type": "Person",
-        "@id": "https://thedigitalfuturist.com/#person",
-        "name": "Thomas Cherickal",
-        "jobTitle": "Generative AI Consultant and The Digital Futurist",
-        "url": "https://thedigitalfuturist.com",
-        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
-        "sameAs": [
-          "https://linkedin.com/in/thomascherickal",
-          "https://github.com/thomascherickal",
-          "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal",
-          "https://hackernoon.com/u/thomascherickal"
-        ]
+        "@id": "https://thedigitalfuturist.com/#person"
       },
       "creator": {
         "@id": "https://thedigitalfuturist.com/#person"
       },
       "publisher": {
-        "@type": "Organization",
-        "@id": "https://thedigitalfuturist.com/#organization",
-        "name": "The Digital Futurist",
-        "url": "https://thedigitalfuturist.com",
-        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thedigitalfuturist.com/assets/digital-futurist-logo.jpg",
-          "width": 256,
-          "height": 256
-        }
+        "@id": "https://thedigitalfuturist.com/#organization"
       },
       "offers": {
         "@type": "Offer",
@@ -122,7 +110,16 @@
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "url": "https://thedigitalfuturist.com/development-pricing.html"
-      }
+      },
+      "isAccessibleForFree": true,
+      "screenshot": [
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-01-secrets-gemini-model.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-02-secrets-openrouter-model.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-03-secrets-opencode-model.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-04-pm-prd-architect-run.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-05-pm-prd-architect-about.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-06-pm-prd-architect-create.jpg"
+      ]
     },
     {
       "@type": "FAQPage",
@@ -151,6 +148,187 @@
             "@type": "Answer",
             "text": "Yes. Custom production software builds in Python AI, Go Cloud, and Rust Systems are available with 100% automated test coverage, 6-tier Purchasing Power Parity pricing, $0 upfront, 10 equal milestones, and Apache 2.0 client IP ownership via https://thedigitalfuturist.com/development-pricing.html."
           }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedigitalfuturist.com/#person",
+      "name": "Thomas Cherickal",
+      "alternateName": [
+        "Thomas Mathew Cherickal",
+        "The Digital Futurist"
+      ],
+      "jobTitle": "Generative AI Consultant & AI-First Systems Engineer",
+      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "url": "https://thomascherickal.com",
+      "image": "https://thedigitalfuturist.com/portfolio/assets/logo-dark.jpg",
+      "email": "mailto:thomascherickal@gmail.com",
+      "knowsAbout": [
+        "Generative AI",
+        "Claude Agent SDK",
+        "Local LLMs",
+        "Retrieval-Augmented Generation (RAG)",
+        "Rust",
+        "Go",
+        "Python",
+        "C++17",
+        "Julia",
+        "WebAssembly",
+        "WebGPU",
+        "Cloudflare Workers"
+      ],
+      "sameAs": [
+        "https://thedigitalfuturist.com",
+        "https://thedigitalfuturist.com/portfolio/",
+        "https://thomascherickal.com",
+        "https://github.com/thomascherickal",
+        "https://www.linkedin.com/in/thomascherickal",
+        "https://dev.to/thomascherickal",
+        "https://x.com/thomazcherickal",
+        "https://thomascherickal.medium.com",
+        "https://thomascherickal.hashnode.dev",
+        "https://hackernoon.com/u/thomascherickal",
+        "https://thesingularitypoint.substack.com",
+        "https://www.kaggle.com/thomascherickal",
+        "https://linktr.ee/thomascherickal"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thedigitalfuturist.com/#organization",
+      "name": "The Digital Futurist",
+      "alternateName": "Thomas Cherickal - The Digital Futurist",
+      "url": "https://thedigitalfuturist.com",
+      "foundingDate": "2020",
+      "founder": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/site-icon.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html#article",
+      "headline": "Valkyrie Agent Studio - Architecture, Data Flow, and Production Engineering Walkthrough",
+      "description": "Valkyrie Agent Studio - Standalone desktop platform (Tauri Rust Shell, TypeScript, React, FastAPI, and 242-crate Cargo Workspace) with 240 focused agents a",
+      "proficiencyLevel": "Expert",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-06",
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html#webpage"
+      },
+      "image": [
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-01-secrets-gemini-model.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-02-secrets-openrouter-model.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-03-secrets-opencode-model.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-04-pm-prd-architect-run.jpg"
+      ]
+    },
+    {
+      "@type": "ImageGallery",
+      "@id": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html#gallery",
+      "name": "Valkyrie Agent Studio Dark-Mode Walkthrough Gallery",
+      "associatedMedia": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-01-secrets-gemini-model.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-01-secrets-gemini-model.jpg",
+          "caption": "Valkyrie Studio Secrets pane with Gemini Model dropdown open",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-02-secrets-openrouter-model.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-02-secrets-openrouter-model.jpg",
+          "caption": "Valkyrie Studio Secrets pane with OpenRouter Model dropdown open",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-03-secrets-opencode-model.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-03-secrets-opencode-model.jpg",
+          "caption": "Valkyrie Studio Secrets pane with OpenCode Model dropdown open",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-04-pm-prd-architect-run.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-04-pm-prd-architect-run.jpg",
+          "caption": "Product Management  -  PRD Architect Run pane",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-05-pm-prd-architect-about.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-05-pm-prd-architect-about.jpg",
+          "caption": "Product Management  -  PRD Architect About this agent pane",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-06-pm-prd-architect-create.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-06-pm-prd-architect-create.jpg",
+          "caption": "Product Management  -  PRD Architect Create agent pane",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-07-pm-prd-architect-design.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-07-pm-prd-architect-design.jpg",
+          "caption": "Product Management  -  PRD Architect Design pane",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-08-pm-prd-architect-python.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/python-valkyrie-ai-agent-studio/dark-08-pm-prd-architect-python.jpg",
+          "caption": "Product Management  -  PRD Architect Python code pane",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html#howto",
+      "name": "How to Inspect and Evaluate Valkyrie Agent Studio",
+      "description": "Step-by-step evaluation workflow for Valkyrie Agent Studio from architecture review to live sandbox verification.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Review Problem Statement & AI Highlights",
+          "text": "Inspect the enterprise engineering problem, system architecture, and Data/Control Flow diagrams."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Launch the Interactive Live Demo",
+          "text": "Run the client-side WebAssembly, WebGPU, or static simulation sandbox directly in your browser."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Inspect Source & Commission Adaptation",
+          "text": "Review the open-source repository and explore Development Pricing with $0 upfront and ten 10% milestones."
         }
       ]
     }

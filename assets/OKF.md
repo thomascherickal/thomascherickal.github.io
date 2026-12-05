@@ -3,7 +3,7 @@ type: dataset
 title: "Global Site Assets, Branding & Generated Data Hub"
 description: "Site-wide branding assets (logos, favicons, OG cards, profile portraits), generated client-side JSON (`assets/data/`), self-hosted Mermaid JS (`assets/js/`), and 11 topic-specific visual subfolders."
 tags: [assets, branding, media, favicons, opengraph]
-timestamp: 2026-12-05T22:27:59Z
+timestamp: 2026-12-05T22:56:52Z
 ---
 
 # Global Site Assets, Branding & Generated Data Hub
@@ -13,9 +13,9 @@ Site-wide branding assets (logos, favicons, OG cards, profile portraits), genera
 ## Live Directory Telemetry
 
 - **Path**: `/assets`
-- **Direct Files**: 15 (7 PNG, 4 WEBP, 1 ICO, 1 JPEG, 1 JPG, 1 SVG)
+- **Direct Files**: 16 (7 PNG, 4 WEBP, 2 SVG, 1 ICO, 1 JPEG, 1 JPG)
 - **Subdirectories**: 11
-- **Total Size**: 1.12 MB | **Text/Code Lines**: 4
+- **Total Size**: 1.12 MB | **Text/Code Lines**: 16
 - **Primary Workflow**: Compress every raster image strictly under 400 KB and delete larger originals. Regenerate favicons via `python3 python/generate_favicons.py` and OG card via `python3 python/sync_og_card.py`.
 
 ## Directory Role & Agent Invariants
@@ -60,6 +60,7 @@ Site-wide branding assets (logos, favicons, OG cards, profile portraits), genera
 | [`site-icon.jpeg`](site-icon.jpeg) | JPEG | 152.4 KB | 1024x1024px, Referenced by: unreferenced |
 | [`site-icon.webp`](site-icon.webp) | WEBP | 163.9 KB | 1024x1024px, Referenced by: unreferenced |
 | [`thomas-avatar.webp`](thomas-avatar.webp) | WEBP | 17.7 KB | 225x225px, Referenced by: unreferenced |
+| [`visitors-badge.svg`](visitors-badge.svg) | SVG | 602 B / 12L | Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+79 more) |
 
 ## Context & Cross-References
 

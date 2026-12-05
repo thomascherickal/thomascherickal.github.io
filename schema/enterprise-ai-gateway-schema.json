@@ -8,16 +8,20 @@
       "name": "Enterprise AI Gateway - AI Traffic Control Plane | Thomas Cherickal",
       "description": "Enterprise AI Gateway - AI Traffic Control Plane - A single Go gateway compiled with TinyGo to Cloudflare Workers, backed by D1 and Workers AI with nativ",
       "inLanguage": "en-US",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-06",
       "isPartOf": {
-        "@id": "https://thedigitalfuturist.com/#website"
+        "@id": "https://thedigitalfuturist.com/portfolio/#website"
       },
       "about": {
         "@id": "https://thedigitalfuturist.com/portfolio/enterprise-ai-gateway.html#software"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+        "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-01-overview.jpg",
+        "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-01-overview.jpg",
+        "caption": "Go AI Gateway Control Plane Overview and KPIs",
+        "width": 1600,
+        "height": 900
       },
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/portfolio/enterprise-ai-gateway.html#breadcrumb"
@@ -29,6 +33,12 @@
           "h2",
           "main p"
         ]
+      },
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
       }
     },
     {
@@ -73,7 +83,7 @@
         "SQL"
       ],
       "runtimePlatform": "Cloudflare Workers Edge, Cloudflare D1, Workers AI",
-      "license": "https://opensource.org/licenses/Apache-2.0",
+      "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
       "featureList": [
         "Problem Statement",
         "Key Use Cases",
@@ -86,35 +96,13 @@
       ],
       "image": "https://thedigitalfuturist.com/assets/og-card.png",
       "author": {
-        "@type": "Person",
-        "@id": "https://thedigitalfuturist.com/#person",
-        "name": "Thomas Cherickal",
-        "jobTitle": "Generative AI Consultant and The Digital Futurist",
-        "url": "https://thedigitalfuturist.com",
-        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
-        "sameAs": [
-          "https://linkedin.com/in/thomascherickal",
-          "https://github.com/thomascherickal",
-          "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal",
-          "https://hackernoon.com/u/thomascherickal"
-        ]
+        "@id": "https://thedigitalfuturist.com/#person"
       },
       "creator": {
         "@id": "https://thedigitalfuturist.com/#person"
       },
       "publisher": {
-        "@type": "Organization",
-        "@id": "https://thedigitalfuturist.com/#organization",
-        "name": "The Digital Futurist",
-        "url": "https://thedigitalfuturist.com",
-        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://thedigitalfuturist.com/assets/digital-futurist-logo.jpg",
-          "width": 256,
-          "height": 256
-        }
+        "@id": "https://thedigitalfuturist.com/#organization"
       },
       "offers": {
         "@type": "Offer",
@@ -122,7 +110,16 @@
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "url": "https://thedigitalfuturist.com/development-pricing.html"
-      }
+      },
+      "isAccessibleForFree": true,
+      "screenshot": [
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-01-overview.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-02-teams-budgets.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-03-audit-logs.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-04-explorer.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-05-bottom.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/github.jpg"
+      ]
     },
     {
       "@type": "FAQPage",
@@ -151,6 +148,171 @@
             "@type": "Answer",
             "text": "Yes. Custom production software builds in Python AI, Go Cloud, and Rust Systems are available with 100% automated test coverage, 6-tier Purchasing Power Parity pricing, $0 upfront, 10 equal milestones, and Apache 2.0 client IP ownership via https://thedigitalfuturist.com/development-pricing.html."
           }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedigitalfuturist.com/#person",
+      "name": "Thomas Cherickal",
+      "alternateName": [
+        "Thomas Mathew Cherickal",
+        "The Digital Futurist"
+      ],
+      "jobTitle": "Generative AI Consultant & AI-First Systems Engineer",
+      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "url": "https://thomascherickal.com",
+      "image": "https://thedigitalfuturist.com/portfolio/assets/logo-dark.jpg",
+      "email": "mailto:thomascherickal@gmail.com",
+      "knowsAbout": [
+        "Generative AI",
+        "Claude Agent SDK",
+        "Local LLMs",
+        "Retrieval-Augmented Generation (RAG)",
+        "Rust",
+        "Go",
+        "Python",
+        "C++17",
+        "Julia",
+        "WebAssembly",
+        "WebGPU",
+        "Cloudflare Workers"
+      ],
+      "sameAs": [
+        "https://thedigitalfuturist.com",
+        "https://thedigitalfuturist.com/portfolio/",
+        "https://thomascherickal.com",
+        "https://github.com/thomascherickal",
+        "https://www.linkedin.com/in/thomascherickal",
+        "https://dev.to/thomascherickal",
+        "https://x.com/thomazcherickal",
+        "https://thomascherickal.medium.com",
+        "https://thomascherickal.hashnode.dev",
+        "https://hackernoon.com/u/thomascherickal",
+        "https://thesingularitypoint.substack.com",
+        "https://www.kaggle.com/thomascherickal",
+        "https://linktr.ee/thomascherickal"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thedigitalfuturist.com/#organization",
+      "name": "The Digital Futurist",
+      "alternateName": "Thomas Cherickal - The Digital Futurist",
+      "url": "https://thedigitalfuturist.com",
+      "foundingDate": "2020",
+      "founder": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/site-icon.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://thedigitalfuturist.com/portfolio/enterprise-ai-gateway.html#article",
+      "headline": "Enterprise AI Gateway  -  AI Traffic Control Plane - Architecture, Data Flow, and Production Engineering Walkthrough",
+      "description": "Enterprise AI Gateway  -  AI Traffic Control Plane - A single Go gateway compiled with TinyGo to Cloudflare Workers, backed by D1 and Workers AI with nativ",
+      "proficiencyLevel": "Expert",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-06",
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://thedigitalfuturist.com/portfolio/enterprise-ai-gateway.html#webpage"
+      },
+      "image": [
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-01-overview.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-02-teams-budgets.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-03-audit-logs.jpg",
+        "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-04-explorer.jpg"
+      ]
+    },
+    {
+      "@type": "ImageGallery",
+      "@id": "https://thedigitalfuturist.com/portfolio/enterprise-ai-gateway.html#gallery",
+      "name": "Enterprise AI Gateway  -  AI Traffic Control Plane Dark-Mode Walkthrough Gallery",
+      "associatedMedia": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-01-overview.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-01-overview.jpg",
+          "caption": "Go AI Gateway Control Plane Overview and KPIs",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-02-teams-budgets.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-02-teams-budgets.jpg",
+          "caption": "Go AI Gateway per-team budgets and keys",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-03-audit-logs.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-03-audit-logs.jpg",
+          "caption": "Go AI Gateway immutable audit logs and redaction counts",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-04-explorer.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-04-explorer.jpg",
+          "caption": "Go AI Gateway interactive API explorer",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-05-bottom.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/dark-05-bottom.jpg",
+          "caption": "Go AI Gateway routing and response inspection",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/github.jpg",
+          "url": "https://thedigitalfuturist.com/portfolio/assets/go-ai-gateway/github.jpg",
+          "caption": "The go-ai-gateway repository page on GitHub",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://thedigitalfuturist.com/portfolio/enterprise-ai-gateway.html#howto",
+      "name": "How to Inspect and Evaluate Enterprise AI Gateway  -  AI Traffic Control Plane",
+      "description": "Step-by-step evaluation workflow for Enterprise AI Gateway  -  AI Traffic Control Plane from architecture review to live sandbox verification.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Review Problem Statement & AI Highlights",
+          "text": "Inspect the enterprise engineering problem, system architecture, and Data/Control Flow diagrams."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Launch the Interactive Live Demo",
+          "text": "Run the client-side WebAssembly, WebGPU, or static simulation sandbox directly in your browser."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Inspect Source & Commission Adaptation",
+          "text": "Review the open-source repository and explore Development Pricing with $0 upfront and ten 10% milestones."
         }
       ]
     }

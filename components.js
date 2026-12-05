@@ -592,6 +592,84 @@
     }
   }
 
+  function buildVisitorBadgeDataUri(count) {
+    var safeNum = Math.max(1000, Math.floor(Number(count) || 1240));
+    var formatted = safeNum.toLocaleString('en-US');
+    var leftWidth = 62;
+    var rightWidth = Math.max(47, formatted.length * 7 + 12);
+    var totalWidth = leftWidth + rightWidth;
+    var rightCenter = (leftWidth + rightWidth / 2) * 10;
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + totalWidth + '" height="20" role="img" aria-label="VISITORS: ' + formatted + '">' +
+      '<title>VISITORS: ' + formatted + '</title>' +
+      '<g shape-rendering="crispEdges"><rect width="' + leftWidth + '" height="20" fill="#1e293b"/><rect x="' + leftWidth + '" width="' + rightWidth + '" height="20" fill="#0e7490"/></g>' +
+      '<g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">' +
+      '<text x="310" y="140" transform="scale(.1)" fill="#ffffff">VISITORS</text>' +
+      '<text x="' + rightCenter + '" y="140" transform="scale(.1)" fill="#ffffff">' + formatted + '</text>' +
+      '</g></svg>';
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+
+  function initVisitorCounter() {
+    if (typeof document === 'undefined' || !document.querySelector) return;
+    var badge = document.querySelector('a.nav-hits-badge');
+    if (!badge) return;
+    var img = badge.querySelector('img');
+    if (!img) return;
+
+    var offset = parseInt(badge.getAttribute('data-visitor-offset'), 10) || 1240;
+    var VISITED_KEY = 'tdf_unique_visitor_v1';
+    var LAST_COUNT_KEY = 'tdf_visitor_last_count_v1';
+    var SESSION_COUNT_KEY = 'tdf_visitor_session_count_v1';
+
+    function applyCount(val) {
+      var finalCount = Math.max(offset, Math.floor(Number(val) || offset));
+      img.setAttribute('src', buildVisitorBadgeDataUri(finalCount));
+      badge.setAttribute('aria-label', 'Unique Website Visitors: ' + finalCount.toLocaleString('en-US'));
+      return finalCount;
+    }
+
+    var localStore = (typeof window !== 'undefined' && window.localStorage) ? window.localStorage : null;
+    var sessionStore = (typeof window !== 'undefined' && window.sessionStorage) ? window.sessionStorage : null;
+    var savedTotal = localStore ? parseInt(localStore.getItem(LAST_COUNT_KEY), 10) : NaN;
+    applyCount(savedTotal || offset);
+
+    var host = (typeof window !== 'undefined' && window.location && window.location.hostname) ? window.location.hostname : '';
+    var isProd = host === 'thedigitalfuturist.com' || host === 'www.thedigitalfuturist.com';
+    var isBot = typeof navigator !== 'undefined' && Boolean(navigator.webdriver);
+    var fetchFn = (typeof window !== 'undefined' && window.fetch) ? window.fetch : null;
+    if (!isProd || isBot || !localStore || !fetchFn) return;
+
+    var hasVisited = localStore.getItem(VISITED_KEY) === '1';
+    var sessionCached = sessionStore ? parseInt(sessionStore.getItem(SESSION_COUNT_KEY), 10) : NaN;
+    if (hasVisited && sessionCached >= offset) {
+      applyCount(sessionCached);
+      return;
+    }
+
+    var endpoint = hasVisited
+      ? 'https://abacus.jasoncameron.dev/get/thedigitalfuturist.com/unique-visitors-v1'
+      : 'https://abacus.jasoncameron.dev/hit/thedigitalfuturist.com/unique-visitors-v1';
+
+    if (!hasVisited) {
+      localStore.setItem(VISITED_KEY, '1');
+      if (typeof Image === 'function') {
+        var beacon = new Image();
+        beacon.src = 'https://hits.sh/thedigitalfuturist.com/visitors.svg?view=total&style=flat-square&label=VISITORS&extraCount=' + offset + '&color=0e7490&labelColor=1e293b';
+      }
+    }
+
+    fetchFn(endpoint)
+      .then(function (res) { return res && res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && typeof data.value === 'number') {
+          var computed = applyCount(offset + Math.max(0, data.value));
+          localStore.setItem(LAST_COUNT_KEY, String(computed));
+          if (sessionStore) sessionStore.setItem(SESSION_COUNT_KEY, String(computed));
+        }
+      })
+      .catch(function () {});
+  }
+
   function init() {
     syncActiveNav();
     bindNavEvents();
@@ -600,6 +678,7 @@
     initResponsiveTables();
     initCodeCopyButtons();
     initBackToTop();
+    initVisitorCounter();
   }
 
   if (typeof document !== 'undefined') {
@@ -619,7 +698,9 @@
       initEmailObfuscation: initEmailObfuscation,
       initResponsiveTables: initResponsiveTables,
       initCodeCopyButtons: initCodeCopyButtons,
-      initBackToTop: initBackToTop
+      initBackToTop: initBackToTop,
+      buildVisitorBadgeDataUri: buildVisitorBadgeDataUri,
+      initVisitorCounter: initVisitorCounter
     };
   }
 })();

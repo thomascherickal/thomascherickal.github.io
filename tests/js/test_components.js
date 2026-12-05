@@ -538,6 +538,107 @@ async function run(harness) {
     // Stop autoplay timer cleanly
     wrapper.trigger('mouseenter');
   }
+
+  // Test 8: Unique Individual Visitor Counter (non-incrementing on repeat page views)
+  {
+    const uri = components.buildVisitorBadgeDataUri(1245);
+    assert(
+      "Visitor Counter: buildVisitorBadgeDataUri renders VISITORS and comma-formatted count",
+      uri.startsWith("data:image/svg+xml;charset=utf-8,") && decodeURIComponent(uri).includes("VISITORS") && decodeURIComponent(uri).includes("1,245"),
+      "Badge SVG data URI missing VISITORS or 1,245"
+    );
+
+    // Synchronous chainable Thenable helper so V8 coverage executes .then/.catch immediately
+    const syncResolve = (val) => ({
+      then: (fn) => syncResolve(fn(val)),
+      catch: () => {}
+    });
+    const syncReject = (err) => ({
+      then: () => syncReject(err),
+      catch: (fn) => { fn(err); }
+    });
+
+    const makeStore = () => {
+      const m = {};
+      return {
+        getItem: (k) => (k in m ? m[k] : null),
+        setItem: (k, v) => { m[k] = String(v); }
+      };
+    };
+
+    const badgeImg = new MockElement('img');
+    const badgeLink = new MockElement('a', 'nav-hits-badge');
+    badgeLink.setAttribute('data-visitor-offset', '1240');
+    badgeLink.querySelector = (sel) => (sel === 'img' ? badgeImg : null);
+
+    // 8a. Missing badge guard
+    global.document = { querySelector: () => null };
+    components.initVisitorCounter();
+
+    // 8b. Local/IDE non-production host does not hit remote API
+    const localStore = makeStore();
+    const sessionStore = makeStore();
+    let fetchCalls = [];
+    let beaconUrls = [];
+    global.Image = function () {
+      return { set src(u) { beaconUrls.push(u); } };
+    };
+    global.navigator = { webdriver: false };
+    global.document = { querySelector: (sel) => (sel === 'a.nav-hits-badge' ? badgeLink : null) };
+    global.window = {
+      location: { hostname: 'localhost' },
+      localStorage: localStore,
+      sessionStorage: sessionStore,
+      fetch: (url) => { fetchCalls.push(url); return syncResolve({ ok: true, json: () => ({ value: 5 }) }); }
+    };
+    components.initVisitorCounter();
+    assert(
+      "Visitor Counter: Non-production localhost renders baseline 1,240 with zero network calls",
+      fetchCalls.length === 0 && decodeURIComponent(badgeImg.getAttribute('src')).includes('1,240'),
+      `Expected 0 fetch calls on localhost, got ${fetchCalls.length}`
+    );
+
+    // 8c. Brand-new visitor on production calls /hit ONCE and updates badge to 1,240 + 7 = 1,247
+    global.window.location.hostname = 'thedigitalfuturist.com';
+    global.window.fetch = (url) => {
+      fetchCalls.push(url);
+      return syncResolve({ ok: true, json: () => ({ value: 7 }) });
+    };
+    components.initVisitorCounter();
+    assert(
+      "Visitor Counter: First-time visitor increments once via /hit and fires hits.sh unique beacon",
+      fetchCalls.length === 1 && fetchCalls[0].includes('/hit/') && beaconUrls.length === 1 && decodeURIComponent(badgeImg.getAttribute('src')).includes('1,247'),
+      `Unexpected state: fetchCalls=${JSON.stringify(fetchCalls)}, beacons=${beaconUrls.length}`
+    );
+
+    // 8d. Subsequent page views in same session make ZERO network calls and ZERO increments
+    components.initVisitorCounter();
+    assert(
+      "Visitor Counter: Subsequent page views in session make zero network calls",
+      fetchCalls.length === 1 && beaconUrls.length === 1,
+      `Expected still 1 fetch call, got ${fetchCalls.length}`
+    );
+
+    // 8e. Returning visitor in a new tab/session calls read-only /get (never /hit) + handles network failure gracefully
+    const freshSession = makeStore();
+    global.window.sessionStorage = freshSession;
+    global.window.fetch = (url) => {
+      fetchCalls.push(url);
+      return syncResolve({ ok: true, json: () => ({ value: 12 }) });
+    };
+    components.initVisitorCounter();
+    assert(
+      "Visitor Counter: Returning visitor in new session calls read-only /get without incrementing",
+      fetchCalls.length === 2 && fetchCalls[1].includes('/get/') && decodeURIComponent(badgeImg.getAttribute('src')).includes('1,252'),
+      `Expected /get/ call and 1,252, got ${fetchCalls[1]}`
+    );
+
+    // 8f. Network error fallback exercises .catch() cleanly
+    global.window.sessionStorage = makeStore();
+    global.window.fetch = () => syncReject(new Error('offline'));
+    components.initVisitorCounter();
+    delete global.Image;
+  }
 }
 
 module.exports = { run };

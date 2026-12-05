@@ -3,7 +3,7 @@ type: module
 title: "Article Footers Module"
 description: "Reusable syndication footer templates (dark HTML, Markdown, and Word `.docx`) appended to external articles on Dev.to, Medium, Hashnode, Substack, and HackerNoon."
 tags: [article-footers, templates, reusable-components, syndication]
-timestamp: 2026-12-05T22:27:59Z
+timestamp: 2026-12-05T22:56:52Z
 ---
 
 # Article Footers Module

@@ -108,6 +108,7 @@ def sync_html_to_schemas(check_only: bool = False, verbose: bool = False) -> dic
         ("Gemini Training", sorted([f for f in (REPO_DIR / "gemini-training").glob("*.html")])),
         ("Claude Training", sorted([f for f in (REPO_DIR / "claude-training").glob("*.html")])),
         ("Portfolio Projects", sorted([f for f in (REPO_DIR / "portfolio").glob("*.html")])),
+        ("Portfolio Demos", sorted([f for f in (REPO_DIR / "portfolio" / "demos").rglob("*.html")])),
     ]
 
     updated = []
@@ -135,11 +136,14 @@ def sync_html_to_schemas(check_only: bool = False, verbose: bool = False) -> dic
                 continue
 
             cat_total += 1
-            target_filename = (
-                "portfolio-index-schema.json"
-                if html_path.parent.name == "portfolio" and filename == "index.html"
-                else get_target_schema_filename(filename)
-            )
+            if html_path.parent.name == "portfolio" and filename == "index.html":
+                target_filename = "portfolio-index-schema.json"
+            elif "demos" in html_path.parts:
+                rel_demo = html_path.relative_to(REPO_DIR / "portfolio" / "demos").with_suffix("")
+                slug = "-".join(rel_demo.parts)
+                target_filename = f"portfolio-demo-{slug}-schema.json"
+            else:
+                target_filename = get_target_schema_filename(filename)
             target_path = SCHEMA_DIR / target_filename
             formatted_json = json.dumps(schema_data, indent=2, ensure_ascii=False) + "\n"
 

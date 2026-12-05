@@ -166,7 +166,9 @@ def run_javascript_coverage(v8_dir):
         "training-pricing-calculator.js": os.path.join(REPO_DIR, "training-pricing-calculator.js"),
         "development-pricing-calculator.js": os.path.join(REPO_DIR, "development-pricing-calculator.js"),
         "components.js": os.path.join(REPO_DIR, "components.js"),
-        "mermaid.js": os.path.join(REPO_DIR, "mermaid.js")
+        "mermaid.js": os.path.join(REPO_DIR, "mermaid.js"),
+        "portfolio/data/projects.js": os.path.join(REPO_DIR, "portfolio", "data", "projects.js"),
+        "portfolio/assets/app.js": os.path.join(REPO_DIR, "portfolio", "assets", "app.js")
     }
 
     results = {}

@@ -4,14 +4,175 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
-  <title>Enterprise Data Guard — Browser Prompt &amp; Secret Scanner</title>
+  <title>Enterprise Data Guard - Browser Prompt &amp; Secret Scanner</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html">
+  <meta name="description" content="Interactive client-side WebAssembly demo scanning prompts for leaked API keys, JWTs, database URIs, and Luhn/mod-97 validated PII with zero network egress.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html#webpage",
+      "url": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html",
+      "name": "Enterprise Data Guard - Zero-Trust WebAssembly Prompt Scanner Demo",
+      "description": "Interactive client-side WebAssembly demo scanning prompts for leaked API keys, JWTs, database URIs, and Luhn/mod-97 validated PII with zero network egress.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-06",
+      "isPartOf": {
+        "@id": "https://thedigitalfuturist.com/portfolio/#website"
+      },
+      "about": {
+        "@id": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html#app"
+      },
+      "breadcrumb": {
+        "@id": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html#breadcrumb"
+      },
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thedigitalfuturist.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://thedigitalfuturist.com/portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Enterprise Data Guard",
+          "item": "https://thedigitalfuturist.com/portfolio/enterprise-data-guard.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Enterprise Data Guard - Zero-Trust WebAssembly Prompt Scanner Demo",
+          "item": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html#app",
+      "name": "Enterprise Data Guard - Zero-Trust WebAssembly Prompt Scanner Demo",
+      "description": "Interactive client-side WebAssembly demo scanning prompts for leaked API keys, JWTs, database URIs, and Luhn/mod-97 validated PII with zero network egress.",
+      "url": "https://thedigitalfuturist.com/portfolio/demos/data-guard/index.html",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "WebAssembly, Modern Web Browsers",
+      "browserRequirements": "Requires modern HTML5 browser with JavaScript (WebAssembly/WebGPU where applicable).",
+      "programmingLanguage": [
+        "C++17",
+        "WebAssembly",
+        "JavaScript"
+      ],
+      "featureList": [
+        "100% client-side C++17 Emscripten data_guard.wasm execution",
+        "Real-time detection of cloud keys, JWTs, database URIs, SSNs, IBANs, and credit cards",
+        "Placeholder and mask redaction modes with instant policy toggles",
+        "Zero telemetry and zero outbound network requests"
+      ],
+      "isAccessibleForFree": true,
+      "codeRepository": "https://github.com/thomascherickal/cpp-enterprise-data-guard",
+      "license": "https://thedigitalfuturist.com/portfolio/LICENSE",
+      "author": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@id": "https://thedigitalfuturist.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedigitalfuturist.com/#person",
+      "name": "Thomas Cherickal",
+      "alternateName": [
+        "Thomas Mathew Cherickal",
+        "The Digital Futurist"
+      ],
+      "jobTitle": "Generative AI Consultant & AI-First Systems Engineer",
+      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "url": "https://thomascherickal.com",
+      "image": "https://thedigitalfuturist.com/portfolio/assets/logo-dark.jpg",
+      "email": "mailto:thomascherickal@gmail.com",
+      "knowsAbout": [
+        "Generative AI",
+        "Claude Agent SDK",
+        "Local LLMs",
+        "Retrieval-Augmented Generation (RAG)",
+        "Rust",
+        "Go",
+        "Python",
+        "C++17",
+        "Julia",
+        "WebAssembly",
+        "WebGPU",
+        "Cloudflare Workers"
+      ],
+      "sameAs": [
+        "https://thedigitalfuturist.com",
+        "https://thedigitalfuturist.com/portfolio/",
+        "https://thomascherickal.com",
+        "https://github.com/thomascherickal",
+        "https://www.linkedin.com/in/thomascherickal",
+        "https://dev.to/thomascherickal",
+        "https://x.com/thomazcherickal",
+        "https://thomascherickal.medium.com",
+        "https://thomascherickal.hashnode.dev",
+        "https://hackernoon.com/u/thomascherickal",
+        "https://thesingularitypoint.substack.com",
+        "https://www.kaggle.com/thomascherickal",
+        "https://linktr.ee/thomascherickal"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thedigitalfuturist.com/#organization",
+      "name": "The Digital Futurist",
+      "alternateName": "Thomas Cherickal - The Digital Futurist",
+      "url": "https://thedigitalfuturist.com",
+      "foundingDate": "2020",
+      "founder": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/site-icon.webp",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="shield" aria-hidden="true">🛡️</span>
+      <span class="shield" aria-hidden="true">️</span>
       <div>
         <h1>Enterprise Data Guard</h1>
         <p class="subtitle">C++ WebAssembly Pre-Flight Scanner • Zero Data Leaves Your Browser</p>

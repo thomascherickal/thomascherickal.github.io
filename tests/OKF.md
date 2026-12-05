@@ -3,7 +3,7 @@ type: module
 title: "Unified Test Suite & Verification Harness"
 description: "Python unittest modules covering the SSOT build pipeline, pricing/policy invariants, 101 HTML UI checks across all 85+ pages, internal link integrity, build tooling, coverage reporting, and commit reporting."
 tags: [tests, unittest, verification, qa, html-ui]
-timestamp: 2026-12-05T22:27:59Z
+timestamp: 2026-12-05T22:56:52Z
 ---
 
 # Unified Test Suite & Verification Harness
@@ -14,7 +14,7 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 
 - **Path**: `/tests`
 - **Direct Files**: 12 (11 Python, 1 Markdown)
-- **Subdirectories**: 2
+- **Subdirectories**: 3
 - **Total Size**: 42.9 KB | **Text/Code Lines**: 836
 - **Primary Workflow**: Run `python3 python/run_tests.py` (full Python + JS + HTML UI suite), `python3 python/run_tests.py --summary-only` (category tables), or `python3 python/run_tests.py --python-only`.
 
@@ -30,6 +30,7 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 | :--- | :---: | :--- |
 | [`js/`](js/OKF.md) | 16 | Zero-dependency Node.js test harness and 13 modular test suites (200 assertions across 18 sections) verifying pricing calculators, payment schedule... |
 | [`mixins/`](mixins/OKF.md) | 132 | Contains 132 files. |
+| [`portfolio/`](portfolio/OKF.md) | 11 | Contains 11 files. |
 
 ## Detailed File Inventory
 
