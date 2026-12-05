@@ -17,6 +17,32 @@ sys.path.insert(0, SCRIPT_DIR)
 
 HEADER_SRC = os.path.join(REPO_DIR, "header.html")
 FOOTER_SRC = os.path.join(REPO_DIR, "footer.html")
+COMPONENTS_DIR = os.path.join(REPO_DIR, "templates", "components")
+PARTIAL_COMPONENTS = {
+    "FAVICONS": "head-favicons.html",
+    "PORTFOLIO_CTA": "portfolio-cta.html",
+    "MERMAID_INIT": "mermaid-init.html",
+}
+
+
+def _load_partial_components():
+    loaded = {}
+    if not os.path.isdir(COMPONENTS_DIR):
+        return loaded
+    for token, fname in PARTIAL_COMPONENTS.items():
+        fpath = os.path.join(COMPONENTS_DIR, fname)
+        if os.path.exists(fpath):
+            with open(fpath, "r", encoding="utf-8") as f:
+                loaded[token] = f.read().strip("\n")
+    return loaded
+
+
+def _adjust_partial_paths(html: str, is_subdir: bool) -> str:
+    if not is_subdir:
+        return html
+    html = re.sub(r'src="(?!https?://|\.\./|data:)([^"]+)"', r'src="../\1"', html)
+    html = re.sub(r'href="(?!(?:https?://|mailto:|#|\.\./))([^"]+)"', r'href="../\1"', html)
+    return html
 
 def extract_nav(header_content: str) -> str:
     match = re.search(r'(<nav\b[\s\S]*?</nav>)', header_content, re.IGNORECASE)
@@ -36,6 +62,11 @@ def build():
 
     with open(FOOTER_SRC, "r", encoding="utf-8") as f:
         footer_html = extract_footer(f.read())
+    partials = _load_partial_components()
+    partial_patterns = {
+        tok: re.compile(rf'([ \t]*<!-- START:{tok} -->[\s\S]*?<!-- END:{tok} -->)')
+        for tok in partials
+    }
     header_block = f"  <!-- START:HEADER -->\n  {nav_html}\n  <!-- END:HEADER -->"
     footer_block = f"    <!-- START:FOOTER -->\n    {footer_html}\n    <!-- END:FOOTER -->"
 
@@ -146,6 +177,14 @@ def build():
         if "components.js" not in new_content and "</body>" in new_content:
             body_close = new_content.rfind("</body>")
             new_content = new_content[:body_close] + components_script + new_content[body_close:]
+
+        # Sync reusable partial components from templates/components/*.html
+        for tok, raw_partial in partials.items():
+            pat = partial_patterns[tok]
+            if pat.search(new_content):
+                rendered_partial = _adjust_partial_paths(raw_partial, is_subdir)
+                block = f"  <!-- START:{tok} -->\n{rendered_partial}\n  <!-- END:{tok} -->"
+                new_content = pat.sub(lambda _m, b=block: b, new_content)
 
 
 

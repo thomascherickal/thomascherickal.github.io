@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/claude-training/claude-fable.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-fable.html",
         "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html",
-        "name": "Claude Fable: Frontier Models &amp; Long-Horizon Reasoning | Thomas Cherickal"
+        "name": "Claude Fable Creative Engine Guide | Thomas Cherickal"
       },
       "headline": "Claude Fable: Frontier Models & Long-Horizon Reasoning",
       "description": "Architectural deep dive into Claude Fable's adaptive always-on thinking, million-token context coherence, demonstrated capabilities, and practical business and startup playbooks.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-14T00:00:00+05:30",
-      "dateModified": "2026-11-21T12:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2374,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-fable.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,14 +59,104 @@
           "height": 256
         }
       },
-      "articleSection": "Frontier AI Engineering",
+      "articleSection": "Anthropic Claude",
       "keywords": [
         "Claude Fable",
         "Long-Horizon Reasoning",
         "Adaptive Thinking",
         "Million-Token Context",
         "Token Budgeting"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude Fable"
+        },
+        {
+          "@type": "Thing",
+          "name": "Long-Horizon Reasoning"
+        },
+        {
+          "@type": "Thing",
+          "name": "Adaptive Thinking"
+        },
+        {
+          "@type": "Thing",
+          "name": "Million-Token Context"
+        },
+        {
+          "@type": "Thing",
+          "name": "Token Budgeting"
+        }
+      ],
+      "teaches": [
+        "Table of Contents",
+        "Adaptive Always-On Thinking and Million-Token Coherence",
+        "Demonstrated Frontier Capabilities in Practice",
+        "Execution Playbooks for Enterprises and Startups",
+        "Token Budgeting and Cost-Control Architecture",
+        "Common Failure Modes in Long-Horizon Work"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Table of Contents",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Adaptive Always-On Thinking and Million-Token Coherence",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#adaptive-always-on-thinking"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Demonstrated Frontier Capabilities in Practice",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#demonstrated-capabilities"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Execution Playbooks for Enterprises and Startups",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#enterprise-and-startup-playbooks"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Token Budgeting and Cost-Control Architecture",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#accurate-token-budgeting"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Common Failure Modes in Long-Horizon Work",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#failure-modes-long-horizon"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Measuring Real Business ROI from Frontier Reasoning",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#evaluating-frontier-roi"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Frontier Readiness Checklist Before Scaling Up",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#frontier-readiness-checklist"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Claude Fable vs. Claude Mythos, Effort Scaling, Fast Mode, and Code Mode Integration",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#fable-mythos-effort-and-code-mode"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Comparing Deployment Profiles: Claude Fable, Fast Mode, Claude Mythos, and Fast-Tier Routing",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-fable.html#frontier-deployment-modes-matrix"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -74,14 +171,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Claude",
-          "item": "https://thedigitalfuturist.com/claude-training/claude-101.html"
+          "name": "Claude Training",
+          "item": "https://thedigitalfuturist.com/claude-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Claude Fable",
           "item": "https://thedigitalfuturist.com/claude-training/claude-fable.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-fable.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Claude Fable engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Architectural deep dive into Claude Fable's adaptive always-on thinking, million-token context coherence, demonstrated capabilities, and practical business and startup playbooks. Key architectural sections covered include: Table of Contents, Adaptive Always-On Thinking and Million-Token Coherence, Demonstrated Frontier Capabilities in Practice, Execution Playbooks for Enterprises and Startups."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Claude Fable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Anthropic Claude workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Claude Fable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Claude Fable is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

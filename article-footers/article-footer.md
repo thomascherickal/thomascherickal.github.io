@@ -34,6 +34,20 @@ Thomas writes and codes for power users, developers, businesses, and executive a
 
 ---
 
+### Python AI Engineer
+- Builds reliable Python AI apps, multi-agent workflows, and private local LLM setups that turn prototypes into tested production software while lowering cloud API costs.
+- Ships clean, fully tested code backed by real portfolio work like Valkyrie Agent Studio; explore [Python AI Engineer](https://thedigitalfuturist.com/python-ai-engineer.html) and [Development Pricing](https://thedigitalfuturist.com/development-pricing.html).
+
+### Go Cloud Engineer
+- Builds fast, dependable cloud backends and AI traffic gateways in Go to route requests across providers, enforce team budgets, and protect sensitive company data.
+- Delivers lightweight services built for cloud and edge deployment, proven in Enterprise AI Gateway; explore [Go Cloud Engineer](https://thedigitalfuturist.com/go-cloud-engineer.html) and [Development Pricing](https://thedigitalfuturist.com/development-pricing.html).
+
+### Rust Systems Engineer
+- Builds fast, memory-safe local AI tools, native desktop apps, and hardware-portable engines in Rust that run privately on standard CPUs or GPUs without vendor lock-in.
+- Accelerates demanding AI workloads with proven systems like Ferrum SLM Studio (CPU & GPU); explore [Rust Systems Engineer](https://thedigitalfuturist.com/rust-systems-engineer.html) and [Development Pricing](https://thedigitalfuturist.com/development-pricing.html).
+
+---
+
 ### Action Links & Consulting
 - **Personal AI Transformation**: [https://thomascherickal.github.io/personal-ai-training.html](https://thomascherickal.github.io/personal-ai-training.html)
 - **Pricing & Parity Index**: [https://thedigitalfuturist.com/training-pricing.html](https://thedigitalfuturist.com/training-pricing.html)

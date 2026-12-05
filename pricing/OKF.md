@@ -3,7 +3,7 @@ type: module
 title: "Purchasing Power Parity (PPP) Regional Tier Pages"
 description: "Six dedicated regional landing pages implementing the 195-country World Bank FY2027 Purchasing Power Parity pricing model (Tiers 1 through 6)."
 tags: [pricing, ppp-tiers, global-parity, world-bank-fy2027]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Purchasing Power Parity (PPP) Regional Tier Pages
@@ -15,7 +15,7 @@ Six dedicated regional landing pages implementing the 195-country World Bank FY2
 - **Path**: `/pricing`
 - **Direct Files**: 6 (6 HTML)
 - **Subdirectories**: 0
-- **Total Size**: 1002.0 KB | **Text/Code Lines**: 14,754
+- **Total Size**: 1.00 MB | **Text/Code Lines**: 14,032
 - **Primary Workflow**: Keep rates aligned with `data/training-pricing.json` and `data/tiers.json`; verify tier calculators and DOM contracts via `python3 python/run_tests.py`.
 
 ## Directory Role & Agent Invariants
@@ -33,12 +33,12 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`pricing-tier-1-usa-uk-eu-100.html`](pricing-tier-1-usa-uk-eu-100.html) | HTML | 166.3 KB / 2451L | Title: "Tier 1 AI Pricing (USA, EU, UK) / Thomas Cherickal"; 39 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
-| [`pricing-tier-2-brazil-malaysia-75.html`](pricing-tier-2-brazil-malaysia-75.html) | HTML | 170.5 KB / 2511L | Title: "Tier 2 PPP Pricing (25% Off) / Thomas Cherickal"; 39 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
-| [`pricing-tier-3-india-egypt-50.html`](pricing-tier-3-india-egypt-50.html) | HTML | 166.2 KB / 2448L | Title: "Tier 3 PPP Pricing (India, 50% Off) / Thomas Cherickal"; 39 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
-| [`pricing-tier-4-tech-startups-50.html`](pricing-tier-4-tech-startups-50.html) | HTML | 166.2 KB / 2447L | Title: "Tier 4 Startup AI Pricing (50% Off) / Thomas Cherickal"; 39 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
-| [`pricing-tier-5-colleges-non-profits-25.html`](pricing-tier-5-colleges-non-profits-25.html) | HTML | 166.4 KB / 2449L | Title: "Tier 5 University &amp; Nonprofit (75% Off) / Thomas Cherickal"; 39 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
-| [`pricing-tier-6-crisis-affected-10.html`](pricing-tier-6-crisis-affected-10.html) | HTML | 166.4 KB / 2448L | Title: "Tier 6 Relief &amp; UN LDC Parity Pricing / Thomas Cherickal"; 39 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
+| [`pricing-tier-1-usa-uk-eu-100.html`](pricing-tier-1-usa-uk-eu-100.html) | HTML | 171.2 KB / 2338L | Title: "Tier 1 AI Pricing (USA, EU, UK) / Thomas Cherickal"; 70 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
+| [`pricing-tier-2-brazil-malaysia-75.html`](pricing-tier-2-brazil-malaysia-75.html) | HTML | 171.0 KB / 2338L | Title: "Tier 2 PPP Pricing (25% Off) / Thomas Cherickal"; 70 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
+| [`pricing-tier-3-india-egypt-50.html`](pricing-tier-3-india-egypt-50.html) | HTML | 171.0 KB / 2339L | Title: "Tier 3 PPP Pricing (India, 50% Off) / Thomas Cherickal"; 70 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
+| [`pricing-tier-4-tech-startups-50.html`](pricing-tier-4-tech-startups-50.html) | HTML | 171.1 KB / 2338L | Title: "Tier 4 Startup AI Pricing (50% Off) / Thomas Cherickal"; 70 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
+| [`pricing-tier-5-colleges-non-profits-25.html`](pricing-tier-5-colleges-non-profits-25.html) | HTML | 171.2 KB / 2340L | Title: "Tier 5 University &amp; Nonprofit (75% Off) / Thomas Cherickal"; 70 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
+| [`pricing-tier-6-crisis-affected-10.html`](pricing-tier-6-crisis-affected-10.html) | HTML | 171.2 KB / 2339L | Title: "Tier 6 Relief &amp; UN LDC Parity Pricing / Thomas Cherickal"; 70 SSOT marker(s); JSON-LD: WebPage, BreadcrumbList, ListItem, OfferCatalog |
 
 ## Context & Cross-References
 

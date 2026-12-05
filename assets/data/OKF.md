@@ -3,7 +3,7 @@ type: dataset
 title: "Generated Client-Side Site Data Bundle"
 description: "Auto-generated JSON data exported from `data/*.json` by `python/ssot/export_site_data.py` for browser-side JavaScript consumption."
 tags: [assets, data, ssot, generated, javascript]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Generated Client-Side Site Data Bundle
@@ -15,7 +15,7 @@ Auto-generated JSON data exported from `data/*.json` by `python/ssot/export_site
 - **Path**: `/assets/data`
 - **Direct Files**: 1 (1 JSON)
 - **Subdirectories**: 0
-- **Total Size**: 21.6 KB | **Text/Code Lines**: 588
+- **Total Size**: 38.9 KB | **Text/Code Lines**: 917
 - **Primary Workflow**: Regenerate via `python3 python/ssot/export_site_data.py` whenever `data/training-pricing.json`, `data/tiers.json`, `data/contact.json`, or `data/config.json` changes.
 
 ## Directory Role & Agent Invariants
@@ -31,7 +31,7 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`site-data.json`](site-data.json) | JSON | 21.6 KB / 588L | Keys: `training-pricing` (8 keys), `tiers` (2 keys), `contact` (6 keys), `config` (11 keys) |
+| [`site-data.json`](site-data.json) | JSON | 38.9 KB / 917L | Keys: `training-pricing` (8 keys), `development-pricing` (6 keys), `guarantees` (6 keys), `tiers` (2 keys), `contact` (6 keys), `config` (11 keys) |
 
 ## Context & Cross-References
 

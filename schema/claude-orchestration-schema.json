@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html",
         "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html",
-        "name": "Claude Multi-Agent Swarm Orchestration | Thomas Cherickal"
+        "name": "Claude Agent Orchestration Guide | Thomas Cherickal"
       },
       "headline": "Claude Multi-Agent Swarm Orchestration",
       "description": "Design resilient multi-agent Claude systems with coordinator-worker patterns, parallel task execution, shared state, and verification gates for engineering and personal use.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-10-22T00:00:00+05:30",
-      "dateModified": "2026-11-21T12:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2358,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,14 +59,104 @@
           "height": 256
         }
       },
-      "articleSection": "Agentic AI Orchestration",
+      "articleSection": "Anthropic Claude",
       "keywords": [
         "Multi-Agent Swarms",
         "Coordinator-Worker",
         "Parallel Execution",
         "Verification Gates",
         "Shared State"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Multi-Agent Swarms"
+        },
+        {
+          "@type": "Thing",
+          "name": "Coordinator-Worker"
+        },
+        {
+          "@type": "Thing",
+          "name": "Parallel Execution"
+        },
+        {
+          "@type": "Thing",
+          "name": "Verification Gates"
+        },
+        {
+          "@type": "Thing",
+          "name": "Shared State"
+        }
+      ],
+      "teaches": [
+        "Table of Contents",
+        "Coordinator-Worker Architecture and Parallel Execution",
+        "Shared State, File Ownership, and Verification Gates",
+        "Production Engineering and Personal Use Cases",
+        "Preventing Multi-Agent Failure Modes",
+        "Step-by-Step Guide to Designing Your First Multi-Agent Swarm"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Table of Contents",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Coordinator-Worker Architecture and Parallel Execution",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#coordinator-worker-architecture"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Shared State, File Ownership, and Verification Gates",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#shared-state-and-verification-gates"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Production Engineering and Personal Use Cases",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#engineering-and-personal-use-cases"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Preventing Multi-Agent Failure Modes",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#preventing-swarm-failure-modes"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Step-by-Step Guide to Designing Your First Multi-Agent Swarm",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#step-by-step-swarm-design"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Observability, Cost Caps, and Human-in-the-Loop Checkpoints",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#observability-and-human-control"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "When to Keep It Simple Versus Scaling to a Swarm",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#when-not-to-use-swarms"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Claude Agent SDK, Agent Teams, Handoffs, and Programmatic Tool Calling",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#agent-sdk-teams-and-code-mode"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Orchestration Topologies: Single Agent vs Subagents vs Agent Teams vs Programmatic Tool Calling",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#orchestration-topology-matrix"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -74,14 +171,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Claude",
-          "item": "https://thedigitalfuturist.com/claude-training/claude-101.html"
+          "name": "Claude Training",
+          "item": "https://thedigitalfuturist.com/claude-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Claude Orchestration",
+          "name": "Claude Multi-Agent Swarm Orchestration",
           "item": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-orchestration.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Claude Multi-Agent Swarm Orchestration engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Design resilient multi-agent Claude systems with coordinator-worker patterns, parallel task execution, shared state, and verification gates for engineering and personal use. Key architectural sections covered include: Table of Contents, Coordinator-Worker Architecture and Parallel Execution, Shared State, File Ownership, and Verification Gates, Production Engineering and Personal Use Cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Claude Multi-Agent Swarm Orchestration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Anthropic Claude workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Claude Multi-Agent Swarm Orchestration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Claude Multi-Agent Swarm Orchestration is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

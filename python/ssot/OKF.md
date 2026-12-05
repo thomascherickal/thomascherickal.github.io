@@ -3,7 +3,7 @@ type: module
 title: "Deterministic SSOT Build & Synchronization Pipeline"
 description: "Build-time Single Source of Truth engine replacing post-hoc fuzzy rewriting: loads `data/*.json`, validates JSON Schemas and cross-file invariants, renders `<!--ssot:...-->` markers and Jinja2 blocks deterministically, exports `assets/data/site-data.json`,..."
 tags: [ssot, validation, jinja2, markers, synchronization]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Deterministic SSOT Build & Synchronization Pipeline
@@ -15,7 +15,7 @@ Build-time Single Source of Truth engine replacing post-hoc fuzzy rewriting: loa
 - **Path**: `/python/ssot`
 - **Direct Files**: 7 (7 Python)
 - **Subdirectories**: 0
-- **Total Size**: 30.0 KB | **Text/Code Lines**: 814
+- **Total Size**: 31.0 KB | **Text/Code Lines**: 836
 - **Primary Workflow**: Run `python3 python/ssot/validate.py && python3 python/ssot/render.py && python3 python/ssot/export_site_data.py && python3 python/ssot/render.py --check`.
 
 ## Directory Role & Agent Invariants
@@ -36,10 +36,10 @@ Leaf directory (no child directories).
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
 | [`__init__.py`](__init__.py) | Python | 90 B / 1L | Single Source of Truth (SSOT) build, validation, formatting, and rendering package. |
-| [`export_site_data.py`](export_site_data.py) | Python | 1.0 KB / 37L | export_site_data.py - Generate assets/data/site-data.json from data/*.json for JS.; Functions: `export_site_data` |
-| [`format.py`](format.py) | Python | 9.0 KB / 231L | format.py - Deterministic phrase formatters for SSOT markers.; Functions: `money`, `tier_price_list`, `seats_phrase`, `duration_phrase`, `installment_phrase` (+17) |
+| [`export_site_data.py`](export_site_data.py) | Python | 1.2 KB / 39L | export_site_data.py - Generate assets/data/site-data.json from data/*.json for JS.; Functions: `export_site_data` |
+| [`format.py`](format.py) | Python | 9.5 KB / 243L | format.py - Deterministic phrase formatters for SSOT markers.; Functions: `money`, `tier_price_list`, `seats_phrase`, `duration_phrase`, `installment_phrase` (+18) |
 | [`load.py`](load.py) | Python | 2.3 KB / 63L | load.py - Load and index data/*.json for SSOT rendering and formatting.; Classes: `SSOTData` |
-| [`render.py`](render.py) | Python | 6.5 KB / 201L | render.py - Deterministic SSOT marker & block renderer.; Functions: `sync_book_jsonld`, `sync_faq_jsonld`, `discover_targets`, `resolve_marker`, `render_file` (+1) |
+| [`render.py`](render.py) | Python | 6.8 KB / 209L | render.py - Deterministic SSOT marker & block renderer.; Functions: `sync_book_jsonld`, `sync_faq_jsonld`, `discover_targets`, `resolve_marker`, `render_file` (+1) |
 | [`scan_literals.py`](scan_literals.py) | Python | 4.1 KB / 107L | scan_literals.py - Inventory hardcoded protected facts outside <!--ssot:...--> markers.; Functions: `collect_target_files`, `scan_file`, `main` |
 | [`validate.py`](validate.py) | Python | 7.0 KB / 174L | validate.py - JSON Schema & Cross-File Invariant Validator for data/*.json.; Functions: `validate_all`, `main` |
 

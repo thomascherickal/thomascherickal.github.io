@@ -3,7 +3,7 @@ type: module
 title: "Gemini Training Markdown Mirrors"
 description: "Synchronized Markdown mirrors for all Google Gemini and Gemma engineering guides in `gemini-training/`."
 tags: [md-html-sync, gemini-training, markdown]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Gemini Training Markdown Mirrors

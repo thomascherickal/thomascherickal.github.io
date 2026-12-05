@@ -3,7 +3,7 @@ type: module
 title: "SSOT Jinja2 Block Templates Root"
 description: "Root directory for reusable Jinja2 HTML templates rendered into `<!--ssot:block.<name>-->` markers by `python/ssot/render.py`."
 tags: [templates, jinja2, ssot, blocks]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # SSOT Jinja2 Block Templates Root
@@ -14,7 +14,7 @@ Root directory for reusable Jinja2 HTML templates rendered into `<!--ssot:block.
 
 - **Path**: `/templates`
 - **Direct Files**: 0 (Empty directory)
-- **Subdirectories**: 1
+- **Subdirectories**: 2
 - **Total Size**: 0 B
 - **Primary Workflow**: Place reusable HTML block templates inside `templates/blocks/<name>.html.j2` and invoke via `<!--ssot:block.<name>--><!--/ssot-->`.
 
@@ -26,7 +26,8 @@ Root directory for reusable Jinja2 HTML templates rendered into `<!--ssot:block.
 
 | Subdirectory | Files | Role & Scope |
 | :--- | :---: | :--- |
-| [`blocks/`](blocks/OKF.md) | 0 | Jinja2 partial templates (`<block_name>.html.j2`) rendered by `python/ssot/render.py` when evaluating `<!--ssot:block.<block_name>-->` markers. |
+| [`blocks/`](blocks/OKF.md) | 4 | Jinja2 partial templates (`<block_name>.html.j2`) rendered by `python/ssot/render.py` when evaluating `<!--ssot:block.<block_name>-->` markers. |
+| [`components/`](components/OKF.md) | 3 | Contains 3 files. |
 
 ## Detailed File Inventory
 

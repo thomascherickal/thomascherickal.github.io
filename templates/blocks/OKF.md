@@ -3,7 +3,7 @@ type: module
 title: "SSOT Reusable Block Templates (`*.html.j2`)"
 description: "Jinja2 partial templates (`<block_name>.html.j2`) rendered by `python/ssot/render.py` when evaluating `<!--ssot:block.<block_name>-->` markers."
 tags: [templates, blocks, jinja2, ssot]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # SSOT Reusable Block Templates (`*.html.j2`)
@@ -13,9 +13,9 @@ Jinja2 partial templates (`<block_name>.html.j2`) rendered by `python/ssot/rende
 ## Live Directory Telemetry
 
 - **Path**: `/templates/blocks`
-- **Direct Files**: 0 (Empty directory)
+- **Direct Files**: 4 (4 J2)
 - **Subdirectories**: 0
-- **Total Size**: 0 B
+- **Total Size**: 2.5 KB | **Text/Code Lines**: 41
 - **Primary Workflow**: Add `<name>.html.j2` here and run `python3 python/ssot/render.py && python3 python/ssot/render.py --check`.
 
 ## Directory Role & Agent Invariants
@@ -29,7 +29,12 @@ Leaf directory (no child directories).
 
 ## Detailed File Inventory
 
-No direct files yet (ready for new files matching this directory's workflow).
+| File | Type | Size / Lines | In-Context Details & Cross-References |
+| :--- | :---: | :---: | :--- |
+| [`guarantees_apache_rights.html.j2`](guarantees_apache_rights.html.j2) | J2 | 206 B / 5L | Text file (5 lines) |
+| [`guarantees_banner.html.j2`](guarantees_banner.html.j2) | J2 | 1.8 KB / 24L | Text file (24 lines) |
+| [`guarantees_comparison_rows.html.j2`](guarantees_comparison_rows.html.j2) | J2 | 282 B / 7L | Text file (7 lines) |
+| [`guarantees_pillars.html.j2`](guarantees_pillars.html.j2) | J2 | 267 B / 5L | Text file (5 lines) |
 
 ## Context & Cross-References
 

@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html",
         "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html",
-        "name": "Google Multimodality: Creative Generative Ecosystem | Thomas Cherickal"
+        "name": "Google Gemini Multimodality Guide | Thomas Cherickal"
       },
       "headline": "Google Multimodality: Creative Generative Ecosystem",
       "description": "Explore Google's multimodal creative suite spanning native image generation, Veo video synthesis, Lyria audio creation, and unified Gemini understanding for commercial pipelines.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-21T00:00:00+05:30",
-      "dateModified": "2026-11-21T00:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2395,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,7 +59,7 @@
           "height": 256
         }
       },
-      "articleSection": "Generative AI",
+      "articleSection": "Google Gemini",
       "keywords": [
         "Google Multimodality",
         "Veo Video Synthesis",
@@ -60,7 +67,101 @@
         "Native Image Generation",
         "Creative AI Pipelines",
         "Prompt Craft"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Google Multimodality"
+        },
+        {
+          "@type": "Thing",
+          "name": "Veo Video Synthesis"
+        },
+        {
+          "@type": "Thing",
+          "name": "Lyria Music Generation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Native Image Generation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Creative AI Pipelines"
+        },
+        {
+          "@type": "Thing",
+          "name": "Prompt Craft"
+        }
+      ],
+      "teaches": [
+        "Contents",
+        "Inside Google's Unified Creative Multimodal Ecosystem",
+        "Prompt Craft for Consistent Images, Video, and Audio",
+        "Automating Creative Asset Generation With the Gemini API",
+        "Commercial Production Workflows, Watermarking, and Quality Gates",
+        "Step-by-Step Commercial Production Playbook and Common Pitfalls"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Contents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Inside Google's Unified Creative Multimodal Ecosystem",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Prompt Craft for Consistent Images, Video, and Audio",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Automating Creative Asset Generation With the Gemini API",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Commercial Production Workflows, Watermarking, and Quality Gates",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Step-by-Step Commercial Production Playbook and Common Pitfalls",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Scaling Creative Multimodal Workflows Across Marketing and Product Teams",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Real-Time Multimodality: Gemini Live API, Files API, and Genie World Models",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Google Multimodal Architecture and API Selection Matrix",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Practical Questions on Multimodal Gemini Pipelines",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -75,14 +176,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Gemini",
-          "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+          "name": "Gemini Training",
+          "item": "https://thedigitalfuturist.com/gemini-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Google Multimodality",
           "item": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/gemini-training/google-multimodality.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Google Multimodality engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Explore Google's multimodal creative suite spanning native image generation, Veo video synthesis, Lyria audio creation, and unified Gemini understanding for commercial pipelines. Key architectural sections covered include: Contents, Inside Google's Unified Creative Multimodal Ecosystem, Prompt Craft for Consistent Images, Video, and Audio, Automating Creative Asset Generation With the Gemini API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Google Multimodality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Google Gemini workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Google Multimodality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Google Multimodality is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

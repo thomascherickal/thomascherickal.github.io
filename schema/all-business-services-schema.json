@@ -2,19 +2,40 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": [
+        "CollectionPage",
+        "WebPage"
+      ],
       "@id": "https://thedigitalfuturist.com/all-business-services.html#webpage",
       "url": "https://thedigitalfuturist.com/all-business-services.html",
-      "name": "All Business Services - Business AI Transformation - Thomas Cherickal",
-      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "name": "Business AI Services Catalog (16) | Thomas Cherickal",
+      "description": "Full catalogue of Business Business AI Transformation Services spanning Claude Agent Orchestration, Local LLMs, Business Workforce Training, and Sovereign.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-05",
       "isPartOf": {
         "@id": "https://thedigitalfuturist.com/#website"
       },
-      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://thedigitalfuturist.com/all-business-services.html#services-list"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+      },
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/all-business-services.html#breadcrumb"
       },
-      "dateModified": "2026-11-27"
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".section-sub",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -29,8 +50,197 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "All Business Services",
+          "name": "All AI Services",
           "item": "https://thedigitalfuturist.com/all-business-services.html"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://thedigitalfuturist.com/all-business-services.html#services-list",
+      "name": "16 Generative AI Transformation & Training Services",
+      "description": "Full catalogue of Business Business AI Transformation Services spanning Claude Agent Orchestration, Local LLMs, Business Workforce Training, and Sovereign.",
+      "numberOfItems": 16,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Generative AI Transformation",
+          "description": "Transition from one-off prompts to coordinated teams of Claude agents grounded in enterprise data with custom MCP servers.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-generative-ai-transformation.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Local LLMs & Cost Slashing",
+          "description": "Slash recurring API costs 60%-90% via private Ollama, vLLM, GGUF/AWQ quantization, and local model clusters.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-local-llms-cost-slashing.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Claude Agent Orchestration",
+          "description": "Architect orchestrator-worker swarms, parallel fan-out loops, human-in-the-loop gates, and dynamic model routing.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-claude-agents-orchestration.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Agentic Assistants Training",
+          "description": "Deploy open-weights Agentic Assistants agent loops with multi-turn tool calling, structured JSON schemas, and function-calling fine-tunes.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-agentic-assistants.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Workflow Automations",
+          "description": "End-to-end automation pipelines connecting CRM, databases, email, and LLM backends via Claude, Web APIs and open-source stacks.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-workflow-automations.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "AI Budget & Cost Control",
+          "description": "Implement hard budget limits, token caps, fallback models, semantic caching, and spend analytics dashboards.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-budget-cost-control.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "AI Developer Training",
+          "description": "Master Claude Code, agentic refactoring, test-driven prompt harnesses, and autonomous bug-hunting workflows.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-developer-training.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Advanced AI Agents",
+          "description": "Build long-horizon planning agents with persistent state, tree-of-thought exploration, and self-correcting execution.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-advanced-ai-agents.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Competitor Research & Intelligence",
+          "description": "Deploy autonomous competitive intelligence agents, automated pricing trackers, product teardown scrapers, and dynamic sales battlecards.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-competitor-research.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "AI Leads Magnet & Conversion Systems",
+          "description": "Convert anonymous traffic into sales-ready pipeline using conversational AI audit tools, waterfall firmographic enrichment, and autonomous CRM routing.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-assisted-leads-magnet.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "AI Second Brain",
+          "description": "Build a shared team knowledge vault in Markdown with automated capture, local-model tagging, and cited question answering.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-second-brain.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Continuous Learning & Synthesis",
+          "description": "Establish continuous organizational learning loops, autonomous industry research synthesis, executive briefings, and automated institutional skill acquisition.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-continuous-learning.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Claude Research Training",
+          "description": "Train enterprise research teams to run citation-verified, multi-agent Claude research pipelines with MCP tool grounding and evaluation harnesses.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-claude-research-training.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Gemini Research Training",
+          "description": "Equip enterprise analysts to synthesize million-token corpora with Gemini Deep Research, context caching, and deterministic citation verification.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-gemini-research-training.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Knowledge Graphs",
+          "description": "Architect enterprise GraphRAG pipelines with Neo4j, ontology governance, entity resolution, and verifiable multi-hop reasoning.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-knowledge-graphs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Local AI for Sensitive Data",
+          "description": "Deploy zero-egress, air-gapped local LLM and PII redaction infrastructure for regulated healthcare, legal, and financial datasets.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-local-ai-for-sensitive-data.html"
+        }
+      ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://thedigitalfuturist.com/all-business-services.html#offers",
+      "name": "AI Training Flagship & Individual Service Picks (6-Tier PPP)",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://thedigitalfuturist.com/#person",
+        "name": "Thomas Cherickal",
+        "jobTitle": "Generative AI Consultant and The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "sameAs": [
+          "https://linkedin.com/in/thomascherickal",
+          "https://github.com/thomascherickal",
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
+        ]
+      },
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "AI Training Flagship Program (All 16 Modules, 2 Calendar Months)",
+          "price": "1000",
+          "priceCurrency": "USD",
+          "url": "https://thedigitalfuturist.com/training-pricing.html",
+          "description": "Tier 1 $1,000 / Tier 2 $750 / Tier 3 $500 / Tier 4 Startups $500 / Tier 5 Academia $250 / Tier 6 Custom. Covers up to 10 seats (+$100 per extra seat, max 20). $0 upfront, 10 equal 10% milestones."
+        },
+        {
+          "@type": "Offer",
+          "name": "Individual Service Pick (Any Single AI Service, 10 Calendar Days)",
+          "price": "100",
+          "priceCurrency": "USD",
+          "url": "https://thedigitalfuturist.com/training-pricing.html",
+          "description": "Tier 1 $100 / Tier 2 $75 / Tier 3 $50 / Tier 4 Startups $50 / Tier 5 Academia $25 / Tier 6 Custom. Covers up to 10 seats (+$100 per extra seat, max 20). $0 upfront, 10 equal 10% milestones."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/all-business-services.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many standalone AI services are included in the catalog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The catalog includes 16 standalone AI transformation and engineering training services covering Claude Agent Orchestration, Local LLMs, AI Budgets, Developer TDD, Knowledge Graphs, and Workflow Automations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are AI training services priced globally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All 16 services use 6-tier Purchasing Power Parity pricing across 195 countries: $100 / $75 / $50 / $50 / $25 / Custom USD per individual 10-day service pick, or $1,000 / $750 / $500 / $500 / $250 / Custom USD for the full 2-month Flagship."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What commercial guarantees protect every engagement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every engagement begins with $0 upfront, bills in 10 equal installments of 10% after completed milestones, includes the Walkaway Guarantee, and provides Zero Charge Training Materials under Apache 2.0 upon completion."
+          }
         }
       ]
     }

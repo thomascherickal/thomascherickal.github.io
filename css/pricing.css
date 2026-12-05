@@ -1311,3 +1311,141 @@
 .dev-table-rust tbody tr:hover td {
   background: rgba(244, 114, 182, 0.1);
 }
+
+/* Shared mobile-first enhancements and selected-tier highlight styles for pricing/pricing-tier-*.html */
+@media (max-width: 768px) {
+  .pricing-hero-offers {
+    padding: 0 0.5rem;
+  }
+
+  .pricing-hero-offers > div {
+    padding: 0.85rem 0.9rem !important;
+    font-size: 0.88rem !important;
+    line-height: 1.5 !important;
+  }
+
+  .pricing-hero-offers > div > div:first-child {
+    margin-bottom: 0.4rem;
+  }
+
+  .prominent-guarantee-grid {
+    grid-template-columns: 1fr !important;
+    padding: 1.15rem 1rem !important;
+    gap: 1.25rem !important;
+  }
+
+  .tier-banner-box {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .tier-cta-box {
+    padding: 1.5rem 1rem !important;
+  }
+
+  .calc-tier-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .calc-summary-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0 !important;
+    font-size: 0.84rem !important;
+  }
+
+  .calc-summary-label {
+    font-size: 0.78rem !important;
+  }
+
+  .calc-summary-value {
+    font-size: 0.84rem !important;
+  }
+
+  .calc-price-display {
+    font-size: 1.85rem !important;
+  }
+
+  .parity-calc-card {
+    padding: 1.25rem 0.85rem !important;
+  }
+}
+
+.parity-tier-card.tier-current-selected {
+  position: relative;
+  transform: translateY(-12px) scale(1.035);
+  z-index: 20;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.parity-card-t1.tier-current-selected {
+  border: 4px solid #38bdf8 !important;
+  background: linear-gradient(160deg, rgba(56, 189, 248, 0.22) 0%, rgba(14, 165, 233, 0.12) 35%, rgba(10, 16, 31, 0.98) 100%) !important;
+  box-shadow: 0 0 60px rgba(56, 189, 248, 0.9), 0 0 120px rgba(56, 189, 248, 0.5), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
+}
+
+.parity-card-t2.tier-current-selected {
+  border: 4px solid #fbbf24 !important;
+  background: linear-gradient(160deg, rgba(251, 191, 36, 0.24) 0%, rgba(217, 119, 6, 0.14) 35%, rgba(18, 14, 8, 0.98) 100%) !important;
+  box-shadow: 0 0 60px rgba(251, 191, 36, 0.95), 0 0 120px rgba(251, 191, 36, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
+}
+
+.parity-card-t3.tier-current-selected {
+  border: 4px solid #34d399 !important;
+  background: linear-gradient(160deg, rgba(52, 211, 153, 0.24) 0%, rgba(16, 185, 129, 0.14) 35%, rgba(6, 20, 15, 0.98) 100%) !important;
+  box-shadow: 0 0 60px rgba(52, 211, 153, 0.95), 0 0 120px rgba(52, 211, 153, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
+}
+
+.parity-card-t4.tier-current-selected {
+  border: 4px solid #f472b6 !important;
+  background: linear-gradient(160deg, rgba(244, 114, 182, 0.24) 0%, rgba(236, 72, 153, 0.14) 35%, rgba(24, 8, 18, 0.98) 100%) !important;
+  box-shadow: 0 0 60px rgba(244, 114, 182, 0.95), 0 0 120px rgba(244, 114, 182, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
+}
+
+.parity-card-t5.tier-current-selected {
+  border: 4px solid #c084fc !important;
+  background: linear-gradient(160deg, rgba(192, 132, 252, 0.24) 0%, rgba(168, 85, 247, 0.14) 35%, rgba(18, 8, 28, 0.98) 100%) !important;
+  box-shadow: 0 0 60px rgba(192, 132, 252, 0.95), 0 0 120px rgba(192, 132, 252, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
+}
+
+.parity-card-t6.tier-current-selected {
+  border: 4px solid #00f0ff !important;
+  background: linear-gradient(160deg, rgba(0, 240, 255, 0.25) 0%, rgba(6, 182, 212, 0.14) 35%, rgba(4, 18, 26, 0.98) 100%) !important;
+  box-shadow: 0 0 65px rgba(0, 240, 255, 1), 0 0 130px rgba(0, 240, 255, 0.6), 0 0 25px rgba(255, 255, 255, 0.5) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
+}
+
+.tier-current-selected-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.82rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.9rem;
+  box-shadow: 0 0 25px currentColor;
+  animation: pulseGlow 1.8s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1.1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.05);
+    filter: brightness(1.35);
+  }
+}
+
+.calc-tier-btn.active {
+  transform: translateY(-2px) scale(1.02);
+  border-width: 2.5px !important;
+  box-shadow: 0 0 24px rgba(251, 191, 36, 0.65), 0 0 8px #fbbf24 inset !important;
+}

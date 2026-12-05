@@ -1,0 +1,5 @@
+      <ul style="line-height:1.8;">
+{% for item in data['guarantees']['apache_license_rights'] %}
+        <li><strong>{{ item.right | e }}:</strong> {{ item.description | e }}</li>
+{% endfor %}
+      </ul>

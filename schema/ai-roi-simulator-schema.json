@@ -1,13 +1,158 @@
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "AI Adoption Business Case Simulator",
-  "applicationCategory": "science",
-  "url": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html",
-  "author": {
-    "@type": "Person",
-    "name": "Thomas Cherickal",
-    "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
-    "url": "https://thedigitalfuturist.com"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html#webpage",
+      "url": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html",
+      "name": "AI Adoption Business Case Simulator | Thomas Cherickal",
+      "description": "AI Adoption Business Case Simulator - Models a 325-employee AI rollout across 4 departments over 36 months using 5 forecasting lenses in Julia (Monte Carlo",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-05",
+      "isPartOf": {
+        "@id": "https://thedigitalfuturist.com/#website"
+      },
+      "about": {
+        "@id": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html#software"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+      },
+      "breadcrumb": {
+        "@id": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h2",
+          "main p"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thedigitalfuturist.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://portfolio.thedigitalfuturist.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Adoption Business Case Simulator",
+          "item": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
+      "@id": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html#software",
+      "name": "AI Adoption Business Case Simulator",
+      "description": "AI Adoption Business Case Simulator - Models a 325-employee AI rollout across 4 departments over 36 months using 5 forecasting lenses in Julia (Monte Carlo",
+      "url": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html",
+      "codeRepository": "https://github.com/thomascherickal",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Linux, macOS, Windows, Web",
+      "programmingLanguage": [
+        "Python",
+        "Julia",
+        "JavaScript"
+      ],
+      "runtimePlatform": "Monte Carlo Simulation, System Dynamics & Bayesian Decision Engine",
+      "license": "https://opensource.org/licenses/Apache-2.0",
+      "featureList": [
+        "Problem Statement",
+        "Key Use Cases",
+        "AI & Systems Highlights",
+        "Dark-Mode Screenshots & Visual Walkthrough",
+        "Live Demo",
+        "Data Flow Diagram (DFD)",
+        "Control Flow Diagram (CFD)",
+        "Architectural Overview and Engineering Context"
+      ],
+      "image": "https://thedigitalfuturist.com/assets/og-card.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://thedigitalfuturist.com/#person",
+        "name": "Thomas Cherickal",
+        "jobTitle": "Generative AI Consultant and The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "sameAs": [
+          "https://linkedin.com/in/thomascherickal",
+          "https://github.com/thomascherickal",
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
+        ]
+      },
+      "creator": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://thedigitalfuturist.com/#organization",
+        "name": "The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thedigitalfuturist.com/assets/digital-futurist-logo.jpg",
+          "width": 256,
+          "height": 256
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://thedigitalfuturist.com/development-pricing.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What problem does AI Adoption Business Case Simulator solve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI Adoption Business Case Simulator - Models a 325-employee AI rollout across 4 departments over 36 months using 5 forecasting lenses in Julia (Monte Carlo"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What technologies power AI Adoption Business Case Simulator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI Adoption Business Case Simulator is engineered with Python, Julia, JavaScript running on Monte Carlo Simulation, System Dynamics & Bayesian Decision Engine, targeting Linux, macOS, Windows, Web with strict modular architecture and automated testing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I commission a custom build similar to AI Adoption Business Case Simulator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Custom production software builds in Python AI, Go Cloud, and Rust Systems are available with 100% automated test coverage, 6-tier Purchasing Power Parity pricing, $0 upfront, 10 equal milestones, and Apache 2.0 client IP ownership via https://thedigitalfuturist.com/development-pricing.html."
+          }
+        }
+      ]
+    }
+  ]
 }

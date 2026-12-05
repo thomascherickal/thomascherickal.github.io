@@ -3,7 +3,7 @@ type: dataset
 title: "Global Site Assets, Branding & Generated Data Hub"
 description: "Site-wide branding assets (logos, favicons, OG cards, profile portraits), generated client-side JSON (`assets/data/`), self-hosted Mermaid JS (`assets/js/`), and 11 topic-specific visual subfolders."
 tags: [assets, branding, media, favicons, opengraph]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Global Site Assets, Branding & Generated Data Hub
@@ -49,13 +49,13 @@ Site-wide branding assets (logos, favicons, OG cards, profile portraits), genera
 | [`Professional Profile Square.webp`](Professional Profile Square.webp) | WEBP | 111.8 KB | 1175x1144px, Referenced by: unreferenced |
 | [`android-chrome-192x192.png`](android-chrome-192x192.png) | PNG | 51.9 KB | 192x192px, Referenced by: unreferenced |
 | [`android-chrome-512x512.png`](android-chrome-512x512.png) | PNG | 338.8 KB | 512x512px, Referenced by: unreferenced |
-| [`apple-touch-icon.png`](apple-touch-icon.png) | PNG | 45.7 KB | 180x180px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+69 more) |
+| [`apple-touch-icon.png`](apple-touch-icon.png) | PNG | 45.7 KB | 180x180px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+70 more) |
 | [`digital-futurist-logo.jpg`](digital-futurist-logo.jpg) | JPG | 14.9 KB | 256x256px, Referenced by: `404.html`, `all-business-services.html`, `article-footers/article-footer_dark.html` (+81 more) |
-| [`favicon-16x16.png`](favicon-16x16.png) | PNG | 705 B | 16x16px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+32 more) |
-| [`favicon-32x32.png`](favicon-32x32.png) | PNG | 2.0 KB | 32x32px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+32 more) |
+| [`favicon-16x16.png`](favicon-16x16.png) | PNG | 705 B | 16x16px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+33 more) |
+| [`favicon-32x32.png`](favicon-32x32.png) | PNG | 2.0 KB | 32x32px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+33 more) |
 | [`favicon-96x96.png`](favicon-96x96.png) | PNG | 13.8 KB | 96x96px, Referenced by: unreferenced |
-| [`favicon.ico`](favicon.ico) | ICO | 6.7 KB | 48x48px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+69 more) |
-| [`favicon.svg`](favicon.svg) | SVG | 32.0 KB / 4L | viewBox `0 0 128 128`; Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+69 more) |
+| [`favicon.ico`](favicon.ico) | ICO | 6.7 KB | 48x48px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+70 more) |
+| [`favicon.svg`](favicon.svg) | SVG | 32.0 KB / 4L | viewBox `0 0 128 128`; Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+70 more) |
 | [`og-card.png`](og-card.png) | PNG | 149.9 KB | 1200x630px, Referenced by: unreferenced |
 | [`site-icon.jpeg`](site-icon.jpeg) | JPEG | 152.4 KB | 1024x1024px, Referenced by: unreferenced |
 | [`site-icon.webp`](site-icon.webp) | WEBP | 163.9 KB | 1024x1024px, Referenced by: unreferenced |

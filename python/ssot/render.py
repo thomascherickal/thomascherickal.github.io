@@ -122,14 +122,14 @@ def discover_targets(repo_root=REPO_ROOT):
         for fn in sorted(os.listdir(full)):
             if fn.endswith(".html"):
                 targets.append(os.path.join(full, fn))
-    for root_doc in ("llms.txt", "README.md", "home.md"):
+    for root_doc in ("llms.txt", "README.md", "home.md", "parity-pricing.md", "md-html-sync/parity-pricing.md"):
         doc_path = os.path.join(repo_root, root_doc)
         if os.path.exists(doc_path):
             targets.append(doc_path)
     return targets
 
 
-def resolve_marker(data: SSOTData, jinja_env, expr: str) -> str:
+def resolve_marker(data: SSOTData, jinja_env, expr: str, root_prefix: str = "") -> str:
     expr = expr.strip()
     if expr.startswith("fmt."):
         return call_formatter(data, expr[4:])
@@ -137,7 +137,12 @@ def resolve_marker(data: SSOTData, jinja_env, expr: str) -> str:
         block_name = expr[6:].strip()
         tpl_name = f"{block_name}.html.j2"
         tpl = jinja_env.get_template(tpl_name)
-        return tpl.render(data=data.raw, offerings=data.offerings, tiers=data.tiers_list)
+        return tpl.render(
+            data=data.raw,
+            offerings=data.offerings,
+            tiers=data.tiers_list,
+            root_prefix=root_prefix,
+        )
     val = data.get(expr)
     return str(val)
 
@@ -149,11 +154,14 @@ def render_file(path: str, data: SSOTData, jinja_env, check_only: bool = False) 
     if "<!--ssot:" not in raw and '"FAQPage"' not in raw and '"RECRUITED"' not in raw:
         return False
 
+    rel_dir = os.path.relpath(os.path.dirname(os.path.abspath(path)), REPO_ROOT)
+    root_prefix = "" if rel_dir in (".", "") else "../"
+
     def _replace(match):
         open_tag, expr, _old_body, close_tag = match.groups()
         line_no = raw[: match.start()].count("\n") + 1
         try:
-            rendered = resolve_marker(data, jinja_env, expr)
+            rendered = resolve_marker(data, jinja_env, expr, root_prefix=root_prefix)
         except Exception as exc:
             raise RuntimeError(f"{path}:{line_no}: failed to render ssot marker '{expr}': {exc}") from exc
         return f"{open_tag}{rendered}{close_tag}"

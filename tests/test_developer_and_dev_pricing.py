@@ -43,6 +43,10 @@ class TestDeveloperAndDevPricing(unittest.TestCase):
         )
         self.assertEqual(call_formatter(self.data, "dev_hourly_rate(go-cloud)"), "$175/hr")
         self.assertEqual(call_formatter(self.data, "dev_tier_price(rust-systems:cpu-slm-runner:3)"), "$8,000")
+        self.assertEqual(call_formatter(self.data, "dev_min_tier_price(python-ai:1)"), "$8,000")
+        self.assertEqual(call_formatter(self.data, "dev_min_tier_price(go-cloud:2)"), "$7,500")
+        self.assertEqual(call_formatter(self.data, "dev_min_tier_price(rust-systems:5)"), "$3,000")
+        self.assertEqual(call_formatter(self.data, "dev_min_tier_price(python-ai:6)"), "Custom")
         self.assertIn("Custom", call_formatter(self.data, "dev_tier_price_list(go-cloud:finops-budget-proxy)"))
 
     def test_three_developer_pages_structure_and_portfolio_links(self):
@@ -56,7 +60,7 @@ class TestDeveloperAndDevPricing(unittest.TestCase):
             soup = self._soup(rel)
             main = soup.find("main")
             self.assertEqual(len(soup.find_all("h1")), 1, f"{rel} must have 1 H1")
-            self.assertEqual(len(main.find_all("h2")), 5, f"{rel} must have 5 H2 sections")
+            self.assertEqual(len(main.find_all("h2")), 6, f"{rel} must have 6 H2 sections")
             self.assertGreaterEqual(len(main.get_text(" ", strip=True).split()), 950, f"{rel} under 950 words")
             hrefs = {a.get("href", "") for a in soup.find_all("a", href=True)}
             self.assertIn(expected_proj, hrefs)

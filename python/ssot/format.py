@@ -179,6 +179,17 @@ def dev_tier_price(data: SSOTData, spec: str) -> str:
     return money(base * float(tier["multiplier"]))
 
 
+def dev_min_tier_price(data: SSOTData, spec: str) -> str:
+    """Return single-tier minimum project price for 'discipline:tier', e.g. '$8,000' or 'Custom'."""
+    disc_id, tier_str = [p.strip() for p in spec.split(":", 1)]
+    scopes = data.raw["development-pricing"]["disciplines"][disc_id]["scopes"]
+    base = min(float(s["base_usd"]) for s in scopes.values())
+    tier = data.tiers[tier_str]
+    if int(tier["tier"]) == 6:
+        return "Custom"
+    return money(base * float(tier["multiplier"]))
+
+
 def dev_tier_price_list(data: SSOTData, spec: str) -> str:
     """Return 6-tier parity list for 'discipline:scope', e.g. '$12,000 / $9,000 / ... / Custom'."""
     disc_id, scope_id = [p.strip() for p in spec.split(":", 1)]
@@ -213,6 +224,7 @@ FORMATTERS = {
     "book_preorder_status": book_preorder_status,
     "dev_hourly_rate": dev_hourly_rate,
     "dev_tier_price": dev_tier_price,
+    "dev_min_tier_price": dev_min_tier_price,
     "dev_tier_price_list": dev_tier_price_list,
 }
 

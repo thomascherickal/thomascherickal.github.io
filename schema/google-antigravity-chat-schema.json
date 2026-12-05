@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html",
         "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html",
-        "name": "Google Antigravity Chat: Agentic Workspace Conversations and Tool Orchestration | Thomas Cherickal"
+        "name": "Google Antigravity Chat Guide | Thomas Cherickal"
       },
       "headline": "Google Antigravity Chat: Agentic Workspace Conversations and Tool Orchestration",
       "description": "Explore Antigravity Chat as an active command plane wired to your filesystem, terminal, and Chrome DevTools with Agent Manager, SKILL.md packs, GEMINI.md rules, and subagents.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-21T00:00:00+05:30",
-      "dateModified": "2026-11-21T00:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2373,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,7 +59,7 @@
           "height": 256
         }
       },
-      "articleSection": "Generative AI",
+      "articleSection": "Google Gemini",
       "keywords": [
         "Google Antigravity Chat",
         "Agent Manager",
@@ -61,7 +68,101 @@
         "Artifacts",
         "Subagent Delegation",
         "Slash Commands"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Google Antigravity Chat"
+        },
+        {
+          "@type": "Thing",
+          "name": "Agent Manager"
+        },
+        {
+          "@type": "Thing",
+          "name": "SKILL.md"
+        },
+        {
+          "@type": "Thing",
+          "name": "GEMINI.md"
+        },
+        {
+          "@type": "Thing",
+          "name": "Artifacts"
+        },
+        {
+          "@type": "Thing",
+          "name": "Subagent Delegation"
+        }
+      ],
+      "teaches": [
+        "Contents",
+        "From Passive Chatbot to Active Command Plane",
+        "Running Parallel Threads With Agent Manager",
+        "Workspace Rules in GEMINI.md and Composable SKILL.md Packs",
+        "Artifacts, Subagent Delegation, and Core Slash Commands",
+        "A Step-by-Step Daily Workflow and Failure Modes"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Contents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "From Passive Chatbot to Active Command Plane",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Running Parallel Threads With Agent Manager",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Workspace Rules in GEMINI.md and Composable SKILL.md Packs",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Artifacts, Subagent Delegation, and Core Slash Commands",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "A Step-by-Step Daily Workflow and Failure Modes",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Real-World Team Scenarios and Rollout Checklist",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Context Mentions, Permission Policies, and the Auxiliary Pane",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Comparing Antigravity Chat Primitives: Rules, Skills, Artifacts, and Subagents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Practical Questions When Running Antigravity Chat",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -76,14 +177,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Gemini",
-          "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+          "name": "Gemini Training",
+          "item": "https://thedigitalfuturist.com/gemini-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Google Antigravity Chat",
           "item": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/gemini-training/google-antigravity-chat.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Google Antigravity Chat engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Explore Antigravity Chat as an active command plane wired to your filesystem, terminal, and Chrome DevTools with Agent Manager, SKILL.md packs, GEMINI.md rules, and subagents. Key architectural sections covered include: Contents, From Passive Chatbot to Active Command Plane, Running Parallel Threads With Agent Manager, Workspace Rules in GEMINI.md and Composable SKILL.md Packs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Google Antigravity Chat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Google Gemini workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Google Antigravity Chat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Google Antigravity Chat is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

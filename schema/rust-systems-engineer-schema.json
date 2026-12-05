@@ -5,17 +5,30 @@
       "@type": "WebPage",
       "@id": "https://thedigitalfuturist.com/rust-systems-engineer.html#webpage",
       "url": "https://thedigitalfuturist.com/rust-systems-engineer.html",
-      "name": "Rust Systems Engineer - Thomas Cherickal",
-      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "name": "Rust Systems AI Engineer | Thomas Cherickal",
+      "description": "Rust Systems AI Engineering by Thomas Cherickal - pure Rust CPU and vendor-neutral wgpu/WGSL GPU SLM engines, GGUF runtimes, 242-crate Tokio agent workspaces, Tauri AI desktop shells, zero-egress WebAssembly scanners, and PyO3 Python AI accelerators.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-05",
       "isPartOf": {
         "@id": "https://thedigitalfuturist.com/#website"
       },
       "about": {
-        "@id": "https://thedigitalfuturist.com/#person"
+        "@id": "https://thedigitalfuturist.com/rust-systems-engineer.html#service"
       },
-      "inLanguage": "en-US",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+      },
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/rust-systems-engineer.html#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".section-sub",
+          "h2"
+        ]
       }
     },
     {
@@ -39,6 +52,228 @@
           "position": 3,
           "name": "Rust Systems Engineer",
           "item": "https://thedigitalfuturist.com/rust-systems-engineer.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Service",
+        "ProfessionalService"
+      ],
+      "@id": "https://thedigitalfuturist.com/rust-systems-engineer.html#service",
+      "name": "Rust Systems Engineer Services - Thomas Cherickal",
+      "serviceType": "Rust Systems Engineering & Native ML Runtimes",
+      "url": "https://thedigitalfuturist.com/rust-systems-engineer.html",
+      "description": "Rust Systems Engineering by Thomas Cherickal - memory-safe local SLM training and inference engines (CPU and wgpu/WGSL GPU), Tauri desktop agent platforms, Tokio async runtimes, Candle, Burn, and PyO3 bindings.",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://thedigitalfuturist.com/#person",
+        "name": "Thomas Cherickal",
+        "jobTitle": "Generative AI Consultant and The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "sameAs": [
+          "https://linkedin.com/in/thomascherickal",
+          "https://github.com/thomascherickal",
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
+        ],
+        "knowsAbout": [
+          "Rust (Safe Systems)",
+          "Tokio Async Runtime",
+          "Cargo Workspaces",
+          "Serde & Typed Contracts",
+          "Axum & Hyper",
+          "PyO3 & Maturin",
+          "wgpu & WGSL Shaders",
+          "GGUF Serialization",
+          "Tauri Desktop",
+          "Candle & Burn",
+          "WebAssembly (wasm32)",
+          "SIMD & CPU Kernels",
+          "cargo test",
+          "cargo clippy & fmt",
+          "Criterion Benchmarks",
+          "CPU/GPU Parity Audits",
+          "C / C++17 FFI",
+          "GitHub Actions CI"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://thedigitalfuturist.com/#organization",
+        "name": "The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thedigitalfuturist.com/assets/digital-futurist-logo.jpg",
+          "width": 256,
+          "height": 256
+        }
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide (195 countries, 100% remote)"
+      },
+      "availableLanguage": "English",
+      "termsOfService": "https://thedigitalfuturist.com/guarantees.html",
+      "serviceOutput": "Native Rust ML & SLM Runtimes; Vendor-Neutral GPU Compute (wgpu / WGSL); Async Tokio & Multi-Crate Workspaces; Tauri Native Desktop Platforms; WebAssembly & Edge Execution; PyO3 Extensions & FFI Interop",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Rust Systems Engineer Focused Niche Projects (6 Scopes, 100% Test Coverage)",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "PyO3 / Maturin Native Python Accelerator",
+            "price": "12000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Drop-in compiled Rust wheel for Python AI pipelines accelerating tokenizers, parsers, vector math, and validation loops. Timeline: 2 Weeks (~60 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "PyO3 / Maturin Native Python Accelerator",
+              "serviceType": "Rust Systems Engineering & Native ML Runtimes"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Zero-Egress WebAssembly (wasm32) Scanner",
+            "price": "14000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Deterministic wasm32 browser and edge module for client-side secret detection, schema validation, and local rule evaluation. Timeline: 2 Weeks (~70 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Zero-Egress WebAssembly (wasm32) Scanner",
+              "serviceType": "Rust Systems Engineering & Native ML Runtimes"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Async Tokio Agent Runtime & Sandbox Worker",
+            "price": "15000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Memory-safe Tokio worker crate executing typed YAML agent contracts, structured tool calls, and isolated subprocess sandboxes. Timeline: 2-3 Weeks (~75 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Async Tokio Agent Runtime & Sandbox Worker",
+              "serviceType": "Rust Systems Engineering & Native ML Runtimes"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Pure Rust CPU SLM Runner & GGUF CLI",
+            "price": "16000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Air-gapped small language model inference engine in safe Rust with GGUF checkpoint loading, HTTP API, and zero GPU dependency. Timeline: 2-3 Weeks (~80 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pure Rust CPU SLM Runner & GGUF CLI",
+              "serviceType": "Rust Systems Engineering & Native ML Runtimes"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Tauri Local-First AI Desktop Shell",
+            "price": "17000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Lightweight native desktop app pairing a Rust IPC backend and local model/file orchestration with a clean dark-mode UI. Timeline: 3 Weeks (~85 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tauri Local-First AI Desktop Shell",
+              "serviceType": "Rust Systems Engineering & Native ML Runtimes"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Vendor-Neutral wgpu / WGSL Compute Kernel",
+            "price": "18000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Cross-platform GPU tensor or inference kernel in safe Rust + WGSL (Vulkan, Metal, DX12, WebGPU) verified against CPU parity. Timeline: 3 Weeks (~90 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vendor-Neutral wgpu / WGSL Compute Kernel",
+              "serviceType": "Rust Systems Engineering & Native ML Runtimes"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://thedigitalfuturist.com/rust-systems-engineer.html#portfolio-proof",
+      "name": "Relevant Rust Systems Engineer Portfolio Case Studies",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ferrum SLM Studio (CPU)",
+          "description": "A pure Rust studio to create, train, fine-tune, and serve small Transformer language models entirely on CPU with zero GPU requirement. Engineered for air-gapped enterprise environments and privacy-first workstations, supporting dataset preparation, deterministic CPU benchmarking, standard GGUF export for llama.cpp or Ollama, and serving over HTTP or WebAssembly.",
+          "url": "https://thedigitalfuturist.com/portfolio/ferrum-cpu.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ferrum SLM Studio (GPU)",
+          "description": "High-throughput safe Rust GPU training and inference studio powered by wgpu and WGSL compute shaders. Eliminates proprietary CUDA lock-in so teams can run local batch inference, private RAG, and model fine-tuning on any modern GPU - with every custom shader kernel verified against a CPU reference, full GGUF import/export, and zero-setup browser inference via WebGPU.",
+          "url": "https://thedigitalfuturist.com/portfolio/ferrum-gpu.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Valkyrie Agent Studio",
+          "description": "A standalone desktop platform built on a Tauri Rust shell and a 242-crate Cargo workspace paired with React and FastAPI. Orchestrates 240 role-specific AI agents with typed YAML contracts, strict 100% TDD enforcement, and one-click transpilation of verified agent workflows directly into standalone async Tokio Rust crates.",
+          "url": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Enterprise Data Guard",
+          "description": "High-performance native systems security boundary written in C++17 and compiled via Emscripten to WebAssembly ( data_guard.wasm ), paired with a native GTK+ 3 Admin Control Centre for 100% client-side secret, credential, and Luhn/mod-97 validated PII redaction before prompts leave the browser.",
+          "url": "https://thedigitalfuturist.com/portfolio/enterprise-data-guard.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/rust-systems-engineer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the US baseline engineering rate for Rust Systems Engineer projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rust Systems Engineer projects are benchmarked at $200/hr US Tier 1 baseline across 6 focused niche scopes starting from $12,000 USD, with full 6-tier Purchasing Power Parity scaling (75%, 50%, 50% Startups, 25% Academia, and Custom Relief)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What quality and test coverage standards apply to Rust Systems Engineer builds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every deliverable is engineered as cohesive, strictly typed modules with 100% automated test coverage enforced in CI and verified in isolated sandboxes before milestone sign-off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the payment terms and IP ownership rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every engagement starts with $0 upfront, billed in 10 equal installments of 10% after verified milestones, backed by the Walkaway Guarantee and 100% client IP ownership under Apache 2.0 upon completion."
+          }
         }
       ]
     }

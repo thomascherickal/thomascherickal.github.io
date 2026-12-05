@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html",
         "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html",
-        "name": "Google Deep Research: Autonomous Multi-Step Web and Corpus Synthesis | Thomas Cherickal"
+        "name": "Google Deep Research Guide | Thomas Cherickal"
       },
       "headline": "Google Deep Research: Autonomous Multi-Step Web and Corpus Synthesis",
       "description": "Master Google Deep Research for automated multi-step web exploration, iterative query refinement, private file synthesis, and long-form cited executive reports.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-21T00:00:00+05:30",
-      "dateModified": "2026-11-21T00:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2411,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,7 +59,7 @@
           "height": 256
         }
       },
-      "articleSection": "Generative AI",
+      "articleSection": "Google Gemini",
       "keywords": [
         "Google Deep Research",
         "Autonomous Web Research",
@@ -60,7 +67,101 @@
         "Cited Reports",
         "Executive Briefs",
         "Source Verification"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Google Deep Research"
+        },
+        {
+          "@type": "Thing",
+          "name": "Autonomous Web Research"
+        },
+        {
+          "@type": "Thing",
+          "name": "Iterative Query Refinement"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cited Reports"
+        },
+        {
+          "@type": "Thing",
+          "name": "Executive Briefs"
+        },
+        {
+          "@type": "Thing",
+          "name": "Source Verification"
+        }
+      ],
+      "teaches": [
+        "Contents",
+        "How Autonomous Multi-Step Research Differs From Standard Search",
+        "Steering the Research Plan Before Execution Begins",
+        "Combining Public Web Discovery With Private Files",
+        "Source Verification, Citation Auditing, and Failure Modes",
+        "Exporting Structured Executive Briefs That Drive Decisions"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Contents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "How Autonomous Multi-Step Research Differs From Standard Search",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Steering the Research Plan Before Execution Begins",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Combining Public Web Discovery With Private Files",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Source Verification, Citation Auditing, and Failure Modes",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Exporting Structured Executive Briefs That Drive Decisions",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "High-Value Use Cases Across Strategy, Engineering, and Operations",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Practical Questions and Troubleshooting Tips",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Interactions API Background Execution, Collaborative Planning, and MCP Grounding",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Comparing Grounded Search, Deep Research, and Deep Research Max",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -75,14 +176,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Gemini",
-          "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+          "name": "Gemini Training",
+          "item": "https://thedigitalfuturist.com/gemini-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Google Deep Research",
           "item": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/gemini-training/google-deep-research.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Google Deep Research engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Master Google Deep Research for automated multi-step web exploration, iterative query refinement, private file synthesis, and long-form cited executive reports. Key architectural sections covered include: Contents, How Autonomous Multi-Step Research Differs From Standard Search, Steering the Research Plan Before Execution Begins, Combining Public Web Discovery With Private Files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Google Deep Research?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Google Gemini workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Google Deep Research?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Google Deep Research is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

@@ -14,7 +14,19 @@
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/business-services/business-service-competitor-research.html#breadcrumb"
       },
-      "dateModified": "2026-11-27"
+      "dateModified": "2026-12-05",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".section-sub",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -46,14 +58,63 @@
         "@id": "https://thedigitalfuturist.com/#person",
         "name": "Thomas Cherickal",
         "jobTitle": "Generative AI Consultant and The Digital Futurist",
-        "url": "https://thedigitalfuturist.com"
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "sameAs": [
+          "https://linkedin.com/in/thomascherickal",
+          "https://github.com/thomascherickal",
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
+        ]
       },
       "areaServed": {
         "@type": "Place",
         "name": "Worldwide (remote)"
       },
       "availableLanguage": "English",
-      "serviceOutput": "Automated competitor intelligence pipeline that monitors public launches, pricing, docs, and sentiment, producing weekly source-verified executive battlecards."
+      "serviceOutput": "Automated competitor intelligence pipeline that monitors public launches, pricing, docs, and sentiment, producing weekly source-verified executive battlecards.",
+      "additionalType": "https://schema.org/Course",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://thedigitalfuturist.com/#organization",
+        "name": "The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thedigitalfuturist.com/assets/digital-futurist-logo.jpg",
+          "width": 256,
+          "height": 256
+        }
+      },
+      "termsOfService": "https://thedigitalfuturist.com/guarantees.html",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Engineering Teams, Developers, Technical Architects, Managers, CXOs, and Individuals"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Competitor Research & Intelligence Training Options & 6-Tier Parity Pricing",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Competitor Research & Intelligence - Individual Service Pick (10 Calendar Days)",
+            "price": "100",
+            "priceCurrency": "USD",
+            "url": "https://thedigitalfuturist.com/training-pricing.html",
+            "description": "6-tier PPP: $100 / $75 / $50 / $50 / $25 / Custom USD for up to 10 seats (+$100 per extra seat, max 20). $0 upfront, 10 equal 10% milestones."
+          },
+          {
+            "@type": "Offer",
+            "name": "AI Training Flagship Program (All 16 Services, 2 Calendar Months)",
+            "price": "1000",
+            "priceCurrency": "USD",
+            "url": "https://thedigitalfuturist.com/training-pricing.html",
+            "description": "6-tier PPP: $1,000 / $750 / $500 / $500 / $250 / Custom USD for up to 10 seats (+$100 per extra seat, max 20). $0 upfront, 10 equal 10% milestones."
+          }
+        ]
+      }
     },
     {
       "@type": "FAQPage",
@@ -73,8 +134,17 @@
             "@type": "Answer",
             "text": "Strictly $0 upfront, billed in 10 equal installments of 10% after completed milestone blocks, with a Walkaway Guarantee after any milestone and 100% client ownership under the Apache 2.0 license."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What hands-on modules and deliverables are included in Competitor Research & Intelligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Participants complete live remote engineering workshops covering Table of Contents, Why Manual Competitor Tracking Fails Fast-Moving Teams, Ingesting Public Signals and Extracting Structured Strategic Diffs, Delivering Grounded Weekly Executive Battlecards, receiving sandbox-verified reference code, operational runbooks, and Zero Charge Training Materials licensed under Apache 2.0 upon completion."
+          }
         }
-      ]
+      ],
+      "@id": "https://thedigitalfuturist.com/business-services/business-service-competitor-research.html#faq"
     }
   ]
 }

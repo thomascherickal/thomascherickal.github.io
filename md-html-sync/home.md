@@ -6,7 +6,9 @@
  architects, managers and CXOs. Training is live and remote. It has zero payment upfront. It covers
  Claude AI agent orchestration, Gemini AI
  tooling, and budget controls that keep AI spend predictable. For teams ready to invest in hardware, I also set
- up local LLMs that cut recurring cloud API bills and allow full privacy and data sovereignty.**
+ up local LLMs that cut recurring cloud API bills and allow full privacy and data sovereignty. Finally, I also
+ work as an AI Researcher and AI Engineer with implementations in Python,
+ Go, and Rust.**
 
 **Location**: Chennai, India (Remote - Worldwide)  
 **Brand**: The Digital Futurist  
@@ -20,7 +22,7 @@
 - `Workforce AI Training`
 - `AI Developer Training (TDD)`
 - `Custom Agent Development`
-- `Live & Remote Delivery`
+- `Python AI Engineer`
 
 ---
 
@@ -86,6 +88,20 @@ Business AI transformation, Claude AI agent orchestration, technical deep dives,
 6. [AI Budget Training](business-services/business-service-ai-budget-cost-limits-training.html) - Train staff across all levels to control AI spending: establish hard spending caps per session and month.
 7. [AI Developer Training](business-services/business-service-ai-developer-training.html) - Hands-on bootcamps training developer teams on terminal and IDE coding agents (Claude Code, Google Antigravity, OpenCode).
 8. [Advanced AI Agents](business-services/business-service-advanced-ai-agents.html) - Build production autonomous agent systems with hierarchical teams of Claude agents for business-critical workloads.
+
+---
+
+## Python AI Engineer
+- Builds reliable Python AI apps, multi-agent workflows, and private local LLM setups that turn prototypes into tested production software while lowering cloud API costs.
+- Ships clean, fully tested code backed by real portfolio work like Valkyrie Agent Studio; explore [Python AI Engineer](python-ai-engineer.html) and [Development Pricing](development-pricing.html).
+
+## Go Cloud Engineer
+- Builds fast, dependable cloud backends and AI traffic gateways in Go to route requests across providers, enforce team budgets, and protect sensitive company data.
+- Delivers lightweight services built for cloud and edge deployment, proven in Enterprise AI Gateway; explore [Go Cloud Engineer](go-cloud-engineer.html) and [Development Pricing](development-pricing.html).
+
+## Rust Systems Engineer
+- Builds fast, memory-safe local AI tools, native desktop apps, and hardware-portable engines in Rust that run privately on standard CPUs or GPUs without vendor lock-in.
+- Accelerates demanding AI workloads with proven systems like Ferrum SLM Studio (CPU & GPU); explore [Rust Systems Engineer](rust-systems-engineer.html) and [Development Pricing](development-pricing.html).
 
 ---
 

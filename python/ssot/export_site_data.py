@@ -22,6 +22,8 @@ def export_site_data(out_path=None):
     data = SSOTData()
     payload = {
         "training-pricing": data.raw["training-pricing"],
+        "development-pricing": data.raw["development-pricing"],
+        "guarantees": data.raw["guarantees"],
         "tiers": data.raw["tiers"],
         "contact": data.raw["contact"],
         "config": data.raw["config"],

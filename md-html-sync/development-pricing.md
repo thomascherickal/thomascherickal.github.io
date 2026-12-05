@@ -20,31 +20,33 @@ Eighteen focused, tightly scoped software deliverables - six per language - benc
  startups, academia, and relief teams. Need team workshops instead? Visit
  AI Training Pricing.
 
-// COMMERCIAL TRUST & QUALITY ARCHITECTURE
+// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT & TRAINING
 
-## Zero-Risk Delivery: $0 Upfront & 100% Test Coverage
+## Risk-Free Payment Structure: $0 Upfront & Ten Milestone Installments
 
-Every focused project ships with modular architecture, verified CI test gates, and full client IP ownership.
+### Strictly $0 Upfront Deposit
 
-### 100% Automated Test Coverage
+Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.
 
-Every Python (pytest), Go (go test -race -cover), and Rust
- (cargo test) deliverable enforces a strict 100% line and integration coverage gate in CI before
- milestone sign-off.
+### 10% in Ten Milestone Installments
 
-### Highly Modular Architecture
+Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.
 
-Focused, single-responsibility modules with strict static types, explicit interfaces, zero monolith bloat, a 100-line maximum per code file, and clean dependency boundaries engineered for effortless team handover.
+### Walkaway Guarantee (Zero Lock-In)
 
-### $0 Upfront & 10 Milestones
+Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.
 
-Strictly $0 upfront deposit. Projects are invoiced in 10 equal installments of
- 10% strictly after completed, test-verified milestones, backed by our Walkaway Guarantee.
+### Zero Charge Training Materials & Apache 2.0 IP
 
-### Full IP & 6-Tier Global PPP
+All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.
 
-100% client IP ownership / Apache 2.0 rights upon completion, with World Bank-aligned 6-tier Purchasing
- Power Parity scaling US baseline rates down to 25% or custom relief quotes.
+### 100% Test Coverage & Sandbox Verification
+
+Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.
+
+### 195-Country 6-Tier Parity Pricing
+
+Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia & Non-Profits, and Custom Relief) for both development and training.
 
 ## Interactive 6-Tier Development Rate Calculator
 

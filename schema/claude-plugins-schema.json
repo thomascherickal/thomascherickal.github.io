@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-plugins.html",
         "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html",
-        "name": "Claude Plugins Architecture &amp; Production Ecosystems | Thomas Cherickal"
+        "name": "Claude Plugins (Skills & Connectors) | Thomas Cherickal"
       },
       "headline": "Claude Plugins Architecture & Production Ecosystems",
       "description": "Package skills, MCP servers, slash commands, rules, and hooks into versioned, distributable Claude plugins with clean manifests, namespacing, and security reviews.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-10-22T00:00:00+05:30",
-      "dateModified": "2026-11-21T12:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2476,
+      "timeRequired": "PT12M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-plugins.html"
@@ -35,7 +41,9 @@
         "sameAs": [
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
-          "https://x.com/thomazcherickal"
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -51,14 +59,104 @@
           "height": 256
         }
       },
-      "articleSection": "Business AI Plugins",
+      "articleSection": "Anthropic Claude",
       "keywords": [
         "Claude Plugins",
         "Plugin Manifest",
         "Namespacing",
         "Team Distribution",
         "Security Review"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude Plugins"
+        },
+        {
+          "@type": "Thing",
+          "name": "Plugin Manifest"
+        },
+        {
+          "@type": "Thing",
+          "name": "Namespacing"
+        },
+        {
+          "@type": "Thing",
+          "name": "Team Distribution"
+        },
+        {
+          "@type": "Thing",
+          "name": "Security Review"
+        }
+      ],
+      "teaches": [
+        "Table of Contents",
+        "How Claude Combined Skills and Connectors Into Plugins",
+        "Anatomy of a Versioned Claude Plugin",
+        "Manifest Structure and Namespacing Conventions",
+        "Team Distribution and Security Review Practices",
+        "Scaling Reusable AI Capabilities Across Organizations"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Table of Contents",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "How Claude Combined Skills and Connectors Into Plugins",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#how-claude-combined-skills-and-connectors"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Anatomy of a Versioned Claude Plugin",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#anatomy-of-a-claude-plugin"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Manifest Structure and Namespacing Conventions",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#manifest-and-namespacing"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Team Distribution and Security Review Practices",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#team-distribution-and-security-review"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Scaling Reusable AI Capabilities Across Organizations",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#scaling-plugin-ecosystems"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Step-by-Step: Packaging Your First Team Plugin",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#step-by-step-plugin-authoring"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Managing Plugin Upgrades, Rollbacks, and Deprecations",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#plugin-lifecycle-and-upgrades"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Building an Internal Plugin Ecosystem That Engineers Actually Use",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#plugin-adoption-playbook"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Comparing Skills, Connectors, and Unified Claude Plugins",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#skills-connectors-plugins-comparison"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -73,14 +171,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Writing",
-          "item": "https://thedigitalfuturist.com/writing.html"
+          "name": "Claude Training",
+          "item": "https://thedigitalfuturist.com/claude-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Claude Plugins",
+          "name": "Claude Plugins Architecture & Production Ecosystems",
           "item": "https://thedigitalfuturist.com/claude-training/claude-plugins.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-plugins.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Claude Plugins Architecture & Production Ecosystems engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Package skills, MCP servers, slash commands, rules, and hooks into versioned, distributable Claude plugins with clean manifests, namespacing, and security reviews. Key architectural sections covered include: Table of Contents, How Claude Combined Skills and Connectors Into Plugins, Anatomy of a Versioned Claude Plugin, Manifest Structure and Namespacing Conventions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Claude Plugins Architecture & Production Ecosystems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Anthropic Claude workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Claude Plugins Architecture & Production Ecosystems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Claude Plugins Architecture & Production Ecosystems is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

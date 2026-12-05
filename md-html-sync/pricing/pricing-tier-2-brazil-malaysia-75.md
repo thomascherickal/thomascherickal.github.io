@@ -1,43 +1,12 @@
 # The Six Global Equity & Parity Tiers Explained
 ## Thomas Cherickal - The Digital Futurist
 
-> **// COMMERCIAL TRUST ARCHITECTURE**  
+> **// GLOBAL ACCESS GUARANTEE · 6 PARITY TIERS**  
 > **Our engagement rates are calibrated across six distinct economic classifications. Geographical origin,
  academic mandate, or early venture stage should never preclude ambitious engineering teams from deploying
  frontier Generative AI agents and local LLM pipelines.**
 
 ---
-
-// COMMERCIAL TRUST ARCHITECTURE
-
-## Risk-Free Payment Structure: $0 Upfront & Ten Milestone Installments
-
-### Strictly $0 Upfront
- Deposit
-
-Zero advance payment or deposit required before commencing technical discovery and training. You never pay
- a single cent before experiencing live technical progress.
-
-### 10% in Ten Milestone
- Installments
-
-Invoiced in ten equal installments (10% each) due strictly after completed milestone blocks of training
- progress. You verify working agents and code before every payment.
-
-### Zero Charge
- Training Materials
-
-Zero charge for training materials: All training materials will be provided to the client with an Apache
- 2.0 license for internal use, commercial use, or even resale which requires attribution and keeping the
- licence and notice files. The Apache 2.0 licence is granted only when the full programme or service is
- completed, and is not granted if the client walks away at any stage.
-
-### Walkaway Guarantee &
- Apache 2.0
-
-Walk away owing nothing if not satisfied after the first milestone training phase. All high-quality
- training materials, guides, and custom client code are licensed under Apache 2.0 (commercial use, resale,
- and relicensing permitted with attribution).
 
 // GLOBAL ACCESS GUARANTEE · 6 PARITY TIERS
 
@@ -71,6 +40,34 @@ Crisis-Affected Regions, Displaced Builders & Under-Resourced Tech Collectives
 
 Classification: World
  Bank FY2027, effective 1 July 2026.
+
+// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT & TRAINING
+
+## Risk-Free Payment Structure: $0 Upfront & Ten Milestone Installments
+
+### Strictly $0 Upfront Deposit
+
+Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.
+
+### 10% in Ten Milestone Installments
+
+Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.
+
+### Walkaway Guarantee (Zero Lock-In)
+
+Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.
+
+### Zero Charge Training Materials & Apache 2.0 IP
+
+All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.
+
+### 100% Test Coverage & Sandbox Verification
+
+Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.
+
+### 195-Country 6-Tier Parity Pricing
+
+Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia & Non-Profits, and Custom Relief) for both development and training.
 
 ## Purchasing Power Parity & Tier Rate Calculator
 
@@ -189,38 +186,6 @@ Deploy
  zero-egress, air-gapped local LLM and PII redaction infrastructure for regulated healthcare, legal, and
  financial datasets.
 
-// COMMERCIAL INTEGRITY
-
-## Foundational Guarantees on Every Engagement
-
-### Sandbox-Verified Demonstrations
-
-Every delivered AI
- workflow demo,
- explainer script, and agent loop is executed and verified in live sandbox training environments.
-
-### Infinite
- Revisions
-
-Continuous iteration on
- architecture
- roadmaps, training syllabi, and deliverables until your team is fully satisfied.
-
-### Equal-Weight
- Milestones
-
-Payments handled
- transparently by
- milestone with equal weightage across all delivery phases.
-
-### Complete
- Training & Guide IP
- Transfer
-
-You retain 100%
- intellectual
- property, guide ownership, sample projects, and training assets upon milestone completion.
-
 // SOFTWARE DEVELOPMENT PARITY PRICING · TIER 2 (75% PARITY RATE)
 
 ## Focused Software Development: Tier 2 (75% Parity Rate)
@@ -259,12 +224,6 @@ Eighteen tightly scoped engineering deliverables (six each in Python AI, Go Clou
 | Pure Rust CPU SLM Runner & GGUF CLI | 2-3 Weeks (~80 hrs) | $16,000 | $12,000 | $1,200 |
 | Tauri Local-First AI Desktop Shell | 3 Weeks (~85 hrs) | $17,000 | $12,750 | $1,275 |
 | Vendor-Neutral wgpu / WGSL Compute Kernel | 3 Weeks (~90 hrs) | $18,000 | $13,500 | $1,350 |
-
-// TRAINING MATERIALS & APACHE 2.0 LICENSING
-
-## Zero Charge Training Materials
-
-All high-quality training materials, curriculum guides, architectural blueprints, and custom client code are provided at strictly $0 additional charge upon milestone completion and licensed under the Apache 2.0 license for commercial deployment, internal reuse, and adaptation. Training materials are not provided if the training ends early.
 
 ## Ready for Tier 2 (75% Parity Rate) AI Training or Modular Software Development?
 

@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/claude-training/claude-code.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-code.html",
         "url": "https://thedigitalfuturist.com/claude-training/claude-code.html",
-        "name": "Claude Code: Terminal CLI, Agent Workflows &amp; IDE Integration | Thomas Cherickal"
+        "name": "Claude Code CLI Engineering Guide | Thomas Cherickal"
       },
       "headline": "Claude Code: Terminal CLI, Agent Workflows & IDE Integration",
       "description": "Master Claude Code in your terminal and IDE for autonomous codebase exploration, multi-file refactoring, git workflows, CLAUDE.md memory, and bounded budgeting.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-10-22T00:00:00+05:30",
-      "dateModified": "2026-11-21T12:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2345,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-code.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -59,7 +66,97 @@
         "CLAUDE.md Memory",
         "Test-Driven Debugging",
         "Budget Controls"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude Code"
+        },
+        {
+          "@type": "Thing",
+          "name": "Terminal CLI"
+        },
+        {
+          "@type": "Thing",
+          "name": "CLAUDE.md Memory"
+        },
+        {
+          "@type": "Thing",
+          "name": "Test-Driven Debugging"
+        },
+        {
+          "@type": "Thing",
+          "name": "Budget Controls"
+        }
+      ],
+      "teaches": [
+        "Table of Contents",
+        "How Claude Code Operates Inside Your Repository",
+        "Writing an Effective CLAUDE.md Project Memory File",
+        "Permission Modes and Custom Slash Commands",
+        "Bounded Budgeting: How to Escape Huge Monthly Costs",
+        "Test-Driven Debugging and Safe Git Workflows"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Table of Contents",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "How Claude Code Operates Inside Your Repository",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#how-claude-code-works"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Writing an Effective CLAUDE.md Project Memory File",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#claude-md-project-memory"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Permission Modes and Custom Slash Commands",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#permission-modes-and-custom-commands"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Bounded Budgeting: How to Escape Huge Monthly Costs",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#bounded-budgeting-and-cost-control"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Test-Driven Debugging and Safe Git Workflows",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#test-driven-debugging-workflow"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Step-by-Step Multi-File Refactoring Workflow",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#multi-file-refactoring-workflow"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "IDE Integration and Headless CI Automation",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#ide-and-headless-ci-patterns"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Lifecycle Hooks, Subagents, Git Worktrees, MCP, and OpenTelemetry",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#hooks-subagents-worktrees-and-otel"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Comparing Claude Code Execution Modes and Isolation Primitives",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-code.html#claude-code-execution-surfaces"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -74,14 +171,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Claude",
-          "item": "https://thedigitalfuturist.com/claude-training/claude-101.html"
+          "name": "Claude Training",
+          "item": "https://thedigitalfuturist.com/claude-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Claude Code",
           "item": "https://thedigitalfuturist.com/claude-training/claude-code.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-code.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Claude Code engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Master Claude Code in your terminal and IDE for autonomous codebase exploration, multi-file refactoring, git workflows, CLAUDE.md memory, and bounded budgeting. Key architectural sections covered include: Table of Contents, How Claude Code Operates Inside Your Repository, Writing an Effective CLAUDE.md Project Memory File, Permission Modes and Custom Slash Commands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Claude Code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Anthropic Claude workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Claude Code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Claude Code is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

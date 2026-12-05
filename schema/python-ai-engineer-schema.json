@@ -5,17 +5,30 @@
       "@type": "WebPage",
       "@id": "https://thedigitalfuturist.com/python-ai-engineer.html#webpage",
       "url": "https://thedigitalfuturist.com/python-ai-engineer.html",
-      "name": "Python AI Engineer - Thomas Cherickal",
-      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "name": "Python AI Engineer | Thomas Cherickal",
+      "description": "Python AI Engineering by Thomas Cherickal - PyTorch pipelines, FastAPI microservices, Hugging Face models, multi-agent orchestration, local LLM deployment, and runtime-verified TDD architectures.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-05",
       "isPartOf": {
         "@id": "https://thedigitalfuturist.com/#website"
       },
       "about": {
-        "@id": "https://thedigitalfuturist.com/#person"
+        "@id": "https://thedigitalfuturist.com/python-ai-engineer.html#service"
       },
-      "inLanguage": "en-US",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+      },
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/python-ai-engineer.html#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".section-sub",
+          "h2"
+        ]
       }
     },
     {
@@ -39,6 +52,221 @@
           "position": 3,
           "name": "Python AI Engineer",
           "item": "https://thedigitalfuturist.com/python-ai-engineer.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "Service",
+        "ProfessionalService"
+      ],
+      "@id": "https://thedigitalfuturist.com/python-ai-engineer.html#service",
+      "name": "Python AI Engineer Services - Thomas Cherickal",
+      "serviceType": "Python AI Engineering & Multi-Agent Software Development",
+      "url": "https://thedigitalfuturist.com/python-ai-engineer.html",
+      "description": "Python AI Engineering by Thomas Cherickal - PyTorch pipelines, FastAPI microservices, Hugging Face models, multi-agent orchestration, local LLM deployment, and runtime-verified TDD architectures.",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://thedigitalfuturist.com/#person",
+        "name": "Thomas Cherickal",
+        "jobTitle": "Generative AI Consultant and The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "sameAs": [
+          "https://linkedin.com/in/thomascherickal",
+          "https://github.com/thomascherickal",
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
+        ],
+        "knowsAbout": [
+          "PyTorch",
+          "Hugging Face Transformers",
+          "vLLM & Ollama SDK",
+          "PEFT / LoRA / QLoRA",
+          "TRL & Unsloth",
+          "NumPy / SciPy / pymoo",
+          "FastAPI",
+          "Pydantic",
+          "LangGraph & MCP",
+          "Claude Agent SDK",
+          "Google GenAI SDK",
+          "Neo4j GraphRAG",
+          "pytest & unittest",
+          "mypy & ruff",
+          "PyO3 (Rust Bindings)",
+          "uv & Docker",
+          "IBM Qiskit & PennyLane",
+          "GitHub Actions CI"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://thedigitalfuturist.com/#organization",
+        "name": "The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thedigitalfuturist.com/assets/digital-futurist-logo.jpg",
+          "width": 256,
+          "height": 256
+        }
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide (195 countries, 100% remote)"
+      },
+      "availableLanguage": "English",
+      "termsOfService": "https://thedigitalfuturist.com/guarantees.html",
+      "serviceOutput": "PyTorch & Model Adaptation Pipelines; FastAPI & Async AI Microservices; Multi-Agent Orchestration & MCP; GraphRAG & Hybrid Retrieval Systems; Local LLM Serving & Cost Optimization; Scientific Computing & Quantum SDKs",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Python AI Engineer Focused Niche Projects (6 Scopes, 100% Test Coverage)",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Local LLM Serving Stack (Ollama / vLLM)",
+            "price": "8000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Private quantized model hosting, OpenAI-compatible router, fallback logic, and latency benchmarks cutting cloud API spend. Timeline: 1-2 Weeks (~55 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local LLM Serving Stack (Ollama / vLLM)",
+              "serviceType": "Python AI Engineering & Multi-Agent Software Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Deterministic LLM Evaluation & TDD Suite",
+            "price": "9000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Automated pytest regression harness, Pydantic schema assertions, hallucination checks, and mocked CI provider gates. Timeline: 1-2 Weeks (~60 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deterministic LLM Evaluation & TDD Suite",
+              "serviceType": "Python AI Engineering & Multi-Agent Software Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Multi-Agent Orchestrator & MCP Server",
+            "price": "10000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "LangGraph or Claude/Gemini orchestrator-worker workflow paired with a typed custom Python Model Context Protocol server. Timeline: 2 Weeks (~65 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Agent Orchestrator & MCP Server",
+              "serviceType": "Python AI Engineering & Multi-Agent Software Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Typed FastAPI AI Microservice",
+            "price": "11000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Async FastAPI inference service with streaming SSE, Pydantic v2 contracts, token caps, semantic caching, and full pytest coverage. Timeline: 2 Weeks (~75 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Typed FastAPI AI Microservice",
+              "serviceType": "Python AI Engineering & Multi-Agent Software Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "LoRA / QLoRA Fine-Tuning & Eval Pipeline",
+            "price": "14000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Reproducible PyTorch, PEFT, TRL, and Unsloth fine-tuning workflow for Qwen, Gemma, or Mistral with GGUF export. Timeline: 2-3 Weeks (~95 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "LoRA / QLoRA Fine-Tuning & Eval Pipeline",
+              "serviceType": "Python AI Engineering & Multi-Agent Software Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Private GraphRAG & Citation Engine",
+            "price": "15000",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://thedigitalfuturist.com/development-pricing.html",
+            "description": "Hybrid vector, BM25, and Neo4j knowledge-graph retrieval pipeline with strict source citation grounding and zero data egress. Timeline: 3 Weeks (~100 hrs). US Tier 1 baseline; 6-tier PPP applies (75%, 50%, 50% Startups, 25% Academia, Custom Relief). $0 upfront, 10 equal milestones, 100% test coverage.",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Private GraphRAG & Citation Engine",
+              "serviceType": "Python AI Engineering & Multi-Agent Software Development"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://thedigitalfuturist.com/python-ai-engineer.html#portfolio-proof",
+      "name": "Relevant Python AI Engineer Portfolio Case Studies",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Valkyrie Agent Studio",
+          "description": "A standalone desktop agent platform combining a FastAPI Python backend and local pymoo genetic-algorithm optimizer with a Tauri Rust shell and 242-crate Cargo workspace. Orchestrates 240 role-specific AI agents across 12 enterprise functions (DevOps, AppSec, FinOps, Product) using typed YAML contracts, free-first multi-provider LLM routing, 100% TDD enforcement, and one-click transpilation into async Rust binaries.",
+          "url": "https://thedigitalfuturist.com/portfolio/valkyrie-studio.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Adoption Business Case Simulator",
+          "description": "Quantitative simulation architecture modeling a 325-employee AI rollout across four departments over 36 months with P10, P50, and P90 Monte Carlo confidence ranges, system dynamics, queueing theory, and Bayesian pilot checkpoints. Demonstrates the rigorous statistical and simulation methodology applied across our Python and Julia decision-intelligence pipelines.",
+          "url": "https://thedigitalfuturist.com/portfolio/ai-roi-simulator.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ferrum SLM Studio (CPU)",
+          "description": "While the core training engines of Ferrum SLM Studio run in pure Rust on CPU and WebGPU, both platforms export standard GGUF checkpoints designed to plug seamlessly into Python inference clients, Ollama servers, evaluation harnesses, and local RAG pipelines with zero cloud dependency.",
+          "url": "https://thedigitalfuturist.com/portfolio/ferrum-cpu.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/python-ai-engineer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the US baseline engineering rate for Python AI Engineer projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Python AI Engineer projects are benchmarked at $150/hr US Tier 1 baseline across 6 focused niche scopes starting from $8,000 USD, with full 6-tier Purchasing Power Parity scaling (75%, 50%, 50% Startups, 25% Academia, and Custom Relief)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What quality and test coverage standards apply to Python AI Engineer builds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every deliverable is engineered as cohesive, strictly typed modules with 100% automated test coverage enforced in CI and verified in isolated sandboxes before milestone sign-off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the payment terms and IP ownership rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every engagement starts with $0 upfront, billed in 10 equal installments of 10% after verified milestones, backed by the Walkaway Guarantee and 100% client IP ownership under Apache 2.0 upon completion."
+          }
         }
       ]
     }

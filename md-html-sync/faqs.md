@@ -59,7 +59,7 @@ Software development projects follow the same zero-risk commercial architecture 
 
 - 10 Equal Milestone Installments (10% each): Invoiced strictly after each verified milestone deliverable passes its 100% test coverage gate.
 
-- Walkaway Guarantee & Full IP: Walk away owing nothing more than already paid after any milestone; 100% client IP ownership / Apache 2.0 licensing upon completion.
+- Walkaway Guarantee & Full IP: Walk away during or after Milestone 1 owing $0, or after any later milestone owing nothing beyond completed milestones; 100% client IP ownership / Apache 2.0 licensing is granted strictly upon full completion (never on early walk-away).
 
 ---
 
@@ -93,9 +93,7 @@ Settlement links and wire routing instructions are dispatched directly upon reac
 ### 6. What is the Schedule of Payment?
 *Payment:
  Schedule & Milestones · FAQ #50*  
-All training payments are distributed into 10 equal installments of 10%, mapped directly to completed milestone blocks of program progress, with
- dedicated support 100% included at zero extra charge ($0 USD) across all 6 Purchasing Power Parity
- tiers:
+All AI Training and Software Development payments start with $0 upfront and are distributed into 10 equal installments of 10%, mapped directly to completed milestone blocks across all 6 Purchasing Power Parity tiers:
 
 - 2-Month AI
  Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): 10 equal installments of 10% ($100 / $75 / $50 / $50 / $25 / Custom USD each), due after Days 5, 10, 15, 20,
@@ -104,6 +102,9 @@ All training payments are distributed into 10 equal installments of 10%, mapped 
 - 10-Day Service Picks ($100 / $75 / $50 / $50 / $25 / Custom USD):
 10 equal installments of 10% ($10 / $7.50 / $5 / $5 / $2.50 / Custom USD each), due after Days 1
  through 10 of completed milestone progress. Covers up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD). 5 days of dedicated support are 100% included ($0 charge).
+
+- Software Development Projects (Python AI, Go Cloud, Rust Systems):
+ Strictly $0 upfront and 10 equal installments of 10% due only after each verified software milestone passes its 100% automated test coverage gate, with Apache 2.0 client IP licensing granted upon full completion.
 
 - Dedicated Support Included ($0 Extra
  Charge):

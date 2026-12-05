@@ -3,7 +3,7 @@ type: module
 title: "Unified Test Suite & Verification Harness"
 description: "Python unittest modules covering the SSOT build pipeline, pricing/policy invariants, 101 HTML UI checks across all 85+ pages, internal link integrity, build tooling, coverage reporting, and commit reporting."
 tags: [tests, unittest, verification, qa, html-ui]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Unified Test Suite & Verification Harness
@@ -13,9 +13,9 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 ## Live Directory Telemetry
 
 - **Path**: `/tests`
-- **Direct Files**: 11 (10 Python, 1 Markdown)
+- **Direct Files**: 12 (11 Python, 1 Markdown)
 - **Subdirectories**: 2
-- **Total Size**: 39.3 KB | **Text/Code Lines**: 762
+- **Total Size**: 42.9 KB | **Text/Code Lines**: 836
 - **Primary Workflow**: Run `python3 python/run_tests.py` (full Python + JS + HTML UI suite), `python3 python/run_tests.py --summary-only` (category tables), or `python3 python/run_tests.py --python-only`.
 
 ## Directory Role & Agent Invariants
@@ -39,8 +39,9 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 | [`__init__.py`](__init__.py) | Python | 219 B / 10L | tests package for NLP-Fuzzy-Expert validation suite. |
 | [`test_check_links.py`](test_check_links.py) | Python | 712 B / 29L | test_check_links.py - Unit Tests for Link and Anchor Verifier.; Classes: `TestCheckLinks` |
 | [`test_coverage_report.py`](test_coverage_report.py) | Python | 918 B / 32L | test_coverage_report.py - Unit Tests for Test Coverage Reporter.; Classes: `TestCoverageReport` |
-| [`test_developer_and_dev_pricing.py`](test_developer_and_dev_pricing.py) | Python | 5.1 KB / 89L | Tests for Developer Pages, Development Pricing SSOT Data, and Standalone Calculator.; Classes: `TestDeveloperAndDevPricing` |
+| [`test_developer_and_dev_pricing.py`](test_developer_and_dev_pricing.py) | Python | 5.6 KB / 95L | Tests for Developer Pages, Development Pricing SSOT Data, and Standalone Calculator.; Classes: `TestDeveloperAndDevPricing` |
 | [`test_helpers.py`](test_helpers.py) | Python | 769 B / 26L | Shared modular helpers for the repository unit test suite.; Functions: `load_json`, `get_config_json_count`, `get_disk_data_json_files` |
+| [`test_html_components.py`](test_html_components.py) | Python | 3.1 KB / 68L | Tests for build-time modular HTML components, SSOT Guarantees blocks, extracted CSS, and shared JS.; Classes: `TestModularHTMLComponents` |
 | [`test_html_ui.py`](test_html_ui.py) | Python | 21.9 KB / 325L | test_html_ui.py - Comprehensive HTML UI & DOM Structural Test Suite (BeautifulSoup4 + lxml).; Classes: `TestHTMLUISuite`; Functions: `get_html_test_category`, `discover_html_pages` |
 | [`test_last_commit_report.py`](test_last_commit_report.py) | Python | 1.0 KB / 33L | test_last_commit_report.py - Unit Tests for Pre-Commit Report Generator (LAST-COMMIT-REPORT.md).; Classes: `TestLastCommitReport` |
 | [`test_pricing_and_policy_invariants.py`](test_pricing_and_policy_invariants.py) | Python | 1.7 KB / 42L | test_pricing_and_policy_invariants.py - Authoritative Pricing, Milestone & Policy Invariant Tests.; Classes: `TestPricingAndPolicyInvariants`; Functions: `load_json`, `read_text` |

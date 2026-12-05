@@ -1,18 +1,48 @@
-# Rust Systems Engineer
+# Rust Systems AI Engineer
 ## Thomas Cherickal - The Digital Futurist
 
-> **// DEVELOPER DISCIPLINE · RUST SYSTEMS ENGINEERING**  
-> **Memory-safe, zero-cost systems engineering for latency-critical AI workloads - building pure Rust small
- language model studios on CPU and vendor-neutral WebGPU (wgpu/WGSL), multi-crate Tokio agent runtimes, Tauri
- native desktop applications, WebAssembly modules, and PyO3 Python extensions.**
+> **// DEVELOPER DISCIPLINE · RUST SYSTEMS AI ENGINEERING**  
+> **Memory-safe, zero-cost Rust systems engineering focused on sovereign AI niches - pure Rust CPU and
+ vendor-neutral WebGPU (wgpu/WGSL) Small Language Model runtimes, GGUF inference pipelines,
+ multi-crate Tokio autonomous agent sandboxes, Tauri local-first AI desktop shells, zero-egress WebAssembly
+ security engines, and PyO3 Python AI accelerators.**
 
 ---
 
-// DEVELOPER DISCIPLINE · RUST SYSTEMS ENGINEERING
+// DEVELOPER DISCIPLINE · RUST SYSTEMS AI ENGINEERING
 
-Memory-safe, zero-cost systems engineering for latency-critical AI workloads - building pure Rust small
- language model studios on CPU and vendor-neutral WebGPU (wgpu/WGSL), multi-crate Tokio agent runtimes, Tauri
- native desktop applications, WebAssembly modules, and PyO3 Python extensions.
+Memory-safe, zero-cost Rust systems engineering focused on sovereign AI niches - pure Rust CPU and
+ vendor-neutral WebGPU (wgpu/WGSL) Small Language Model runtimes, GGUF inference pipelines,
+ multi-crate Tokio autonomous agent sandboxes, Tauri local-first AI desktop shells, zero-egress WebAssembly
+ security engines, and PyO3 Python AI accelerators.
+
+// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT & TRAINING
+
+## Risk-Free Payment Structure: $0 Upfront & Ten Milestone Installments
+
+### Strictly $0 Upfront Deposit
+
+Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.
+
+### 10% in Ten Milestone Installments
+
+Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.
+
+### Walkaway Guarantee (Zero Lock-In)
+
+Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.
+
+### Zero Charge Training Materials & Apache 2.0 IP
+
+All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.
+
+### 100% Test Coverage & Sandbox Verification
+
+Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.
+
+### 195-Country 6-Tier Parity Pricing
+
+Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia & Non-Profits, and Custom Relief) for both development and training.
 
 // SYSTEMS & ML RUNTIME FOUNDATION
 
@@ -39,78 +69,89 @@ Explore how our local systems engineering slashes recurring inference costs on t
  and Local AI for Sensitive Data
  service pages, or view the full technical matrix on Expertise.
 
-// CORE SYSTEMS DOMAINS
+// RUST SYSTEMS AI ENGINEERING NICHES
 
-## Rust Systems Engineering Capabilities
+## Rust Systems AI Engineering Capabilities
 
-Six specialized domains bridging native ML runtimes, vendor-neutral GPU compute, and async systems.
+Six specialized systems AI niches bridging sovereign SLM runtimes, vendor-neutral WebGPU compute, Tokio agent sandboxes, and zero-egress WASM.
 
-### Native Rust ML & SLM Runtimes
+### Pure Rust CPU SLM & GGUF Runtimes
 
-Training, fine-tuning, and serving compact Transformer models directly in safe Rust
- using Candle, Burn, and custom GGUF encoders/decoders that interoperate cleanly with llama.cpp and Ollama
- without heavy Python runtime dependencies.
+Creating, fine-tuning, and serving air-gapped Small Language Models directly on
+ commodity CPUs in safe Rust using Candle, Burn, and standard GGUF export interoperable with
+ llama.cpp, Ollama, and LM Studio.
 
-### Vendor-Neutral GPU Compute (wgpu / WGSL)
+### Vendor-Neutral GPU AI Compute (wgpu / WGSL)
 
-Writing cross-platform GPU kernels in WGSL driven by Rust's wgpu stack
- (Vulkan, Metal, DirectX 12, and browser WebGPU), breaking proprietary CUDA lock-in while verifying every
- shader against deterministic CPU reference implementations.
+Writing cross-platform WGSL transformer and tensor compute shaders driven by
+ wgpu (Vulkan, Metal, DirectX 12, and browser WebGPU) to break CUDA lock-in while verifying
+ every kernel bit-for-bit against CPU references.
 
-### Async Tokio & Multi-Crate Workspaces
+### Async Tokio Agent Sandboxes & Workspaces
 
-Architecting modular Cargo workspaces (scaling to 200+ focused crates) with Tokio
- async runtimes, structured cancellation, typed message passing, and lock-free concurrency for autonomous
- agent execution.
+Architecting modular Cargo workspaces (scaling to 200+ crates) with Tokio async
+ runtimes executing typed YAML agent contracts, structured tool calls, and isolated subprocess sandboxes at
+ high concurrency.
 
-### Tauri Native Desktop Platforms
+### Tauri Local-First AI Desktop Shells
 
-Shipping lightweight, secure native desktop studios with Rust backends, IPC command
- boundaries, local filesystem and process orchestration, and responsive TypeScript/React frontends at a
- fraction of Electron's memory footprint.
+Shipping lightweight native AI desktop studios pairing Rust IPC backends, local
+ model and filesystem orchestration, and dark-mode TypeScript/React interfaces at a fraction of Electron's
+ memory footprint.
 
-### WebAssembly & Edge Execution
+### Zero-Egress WebAssembly (wasm32) AI & DLP
 
-Compiling deterministic Rust and C++17 engines to WebAssembly (wasm32) for zero-setup
- browser inference, local prompt security scanning, and sandboxed client-side compute with zero data egress.
+Compiling deterministic Rust and C++17 engines to wasm32 for
+ zero-setup browser SLM inference, client-side secret and PII prompt scanning, and offline edge compute with
+ zero data egress.
 
-### PyO3 Extensions & FFI Interop
+### PyO3 / Maturin Native Python AI Accelerators
 
-Building safe, high-throughput native Python modules with PyO3 and Maturin, and clean
- C ABI boundaries so existing Python AI pipelines gain compiled Rust performance on critical inner loops.
+Drop-in compiled Rust wheels and C/C++17 FFI bridges that accelerate Python AI
+ tokenizers, vector retrieval loops, structured schema validators, and dataset preprocessors without
+ rewriting your Python stack.
 
-// PRODUCTION PROOF & CASE STUDIES
+// PROJECT PORTFOLIO COMPONENTS & PROOF
 
-## Relevant Portfolio Projects
+## Portfolio Components & Systems AI Proof
 
-Flagship Rust and native systems projects built for sovereign local AI, GPU compute, and multi-agent execution.
+Flagship Rust and native systems components from the Project Portfolio engineered for sovereign local AI, WebGPU compute, and multi-agent execution.
 
 ### Ferrum SLM Studio (CPU)
 
-A pure Rust studio to create, train, fine-tune, and serve small Transformer language models entirely on CPU
- with zero GPU requirement. Engineered for air-gapped enterprise environments and privacy-first workstations,
- supporting dataset preparation, deterministic CPU benchmarking, standard GGUF export for llama.cpp or
- Ollama, and serving over HTTP or WebAssembly.
+Pure Rust CPU Small Language Model studio built for air-gapped enterprise environments and privacy-first
+ workstations with zero GPU dependency.
+
+- CPU Transformer Engine & Inspector: End-to-end tokenization, layer inspection, and deterministic CPU benchmarking.
+- Standard GGUF Exporter: Portable checkpoints compatible with llama.cpp, Ollama, and LM Studio.
+- HTTP & WebAssembly Serving: Compiles to wasm32 for zero-latency, offline browser inference.
 
 ### Ferrum SLM Studio (GPU)
 
-High-throughput safe Rust GPU training and inference studio powered by wgpu and WGSL compute
- shaders. Eliminates proprietary CUDA lock-in so teams can run local batch inference, private RAG, and model
- fine-tuning on any modern GPU - with every custom shader kernel verified against a CPU reference, full GGUF
- import/export, and zero-setup browser inference via WebGPU.
+Vendor-neutral safe Rust GPU training and inference studio eliminating proprietary CUDA lock-in across
+ NVIDIA, AMD, Apple Silicon, and browser WebGPU.
+
+- wgpu / WGSL Compute Kernels: Cross-platform GPU shaders for quantized SLM fine-tuning, batch inference, and private RAG.
+- CPU Reference Parity Verifier: Cross-checks every GPU shader output against deterministic Rust CPU references.
+- GGUF I/O & Browser WebGPU: Full checkpoint import/export plus zero-install browser-native WebGPU generation.
 
 ### Valkyrie Agent Studio
 
-A standalone desktop platform built on a Tauri Rust shell and a 242-crate Cargo workspace paired with React
- and FastAPI. Orchestrates 240 role-specific AI agents with typed YAML contracts, strict 100% TDD
- enforcement, and one-click transpilation of verified agent workflows directly into standalone async Tokio
- Rust crates.
+Standalone native AI desktop platform combining a Tauri Rust shell and massive Cargo workspace for
+ deterministic enterprise agent engineering.
+
+- Tauri Rust Shell & 242-Crate Workspace: Modular native IPC orchestration paired with React and FastAPI.
+- 240 Typed YAML Agent Contracts: Standardized enterprise roles enforced by strict 100% TDD validation gates.
+- Python-to-Tokio Transpiler: One-click compilation of verified agent workflows into standalone async Tokio Rust crates.
 
 ### Enterprise Data Guard
 
-High-performance native systems security boundary written in C++17 and compiled via Emscripten to
- WebAssembly (data_guard.wasm), paired with a native GTK+ 3 Admin Control Centre for 100%
- client-side secret, credential, and Luhn/mod-97 validated PII redaction before prompts leave the browser.
+Native systems security boundary protecting AI web interfaces locally with zero cloud telemetry or
+ outbound prompt leakage.
+
+- C++17 / Emscripten WASM Core: Identical data_guard.wasm engine running in browser service workers and native desktop.
+- Luhn/mod-97 PII & Secret Scanner: Intercepts credentials, stack traces, and database URIs before prompt submission.
+- GTK+ 3 Policy Control Centre: Exports signed policy.json allowlists and custom regex rules organization-wide.
 
 // TOOLCHAIN & VERIFICATION RIGOR
 

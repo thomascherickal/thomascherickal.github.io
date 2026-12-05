@@ -1,138 +1,167 @@
-# Go Cloud Engineer
+# Go Cloud AI Engineer
 ## Thomas Cherickal - The Digital Futurist
 
-> **// DEVELOPER DISCIPLINE · GO CLOUD ENGINEERING**  
-> **Cloud-native Go systems engineered for predictable latency, clean concurrency, and operational simplicity -
- covering multi-provider AI traffic gateways, TinyGo WebAssembly edge deployments on Cloudflare Workers, gRPC
- and REST microservices, container platforms, and enterprise FinOps governance.**
+> **// DEVELOPER DISCIPLINE · GO CLOUD AI ENGINEERING**  
+> **Cloud-native Go systems focused on high-leverage AI engineering niches - building multi-provider LLM traffic
+ gateways, TinyGo WebAssembly edge routers on Cloudflare Workers and D1, atomic micro-dollar AI FinOps proxies,
+ high-concurrency SSE and gRPC token streaming brokers, pre-flight PII redaction proxies, and distroless
+ Kubernetes/GCP AI control planes.**
 
 ---
 
-// DEVELOPER DISCIPLINE · GO CLOUD ENGINEERING
+// DEVELOPER DISCIPLINE · GO CLOUD AI ENGINEERING
 
-Cloud-native Go systems engineered for predictable latency, clean concurrency, and operational simplicity -
- covering multi-provider AI traffic gateways, TinyGo WebAssembly edge deployments on Cloudflare Workers, gRPC
- and REST microservices, container platforms, and enterprise FinOps governance.
+Cloud-native Go systems focused on high-leverage AI engineering niches - building multi-provider LLM traffic
+ gateways, TinyGo WebAssembly edge routers on Cloudflare Workers and D1, atomic micro-dollar AI FinOps proxies,
+ high-concurrency SSE and gRPC token streaming brokers, pre-flight PII redaction proxies, and distroless
+ Kubernetes/GCP AI control planes.
 
-// DISTRIBUTED SYSTEMS FOUNDATION
+// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT & TRAINING
 
-## Resilient Control Planes in Idiomatic Go
+## Risk-Free Payment Structure: $0 Upfront & Ten Milestone Installments
 
-Single-binary simplicity, explicit error propagation, and bounded concurrency for cloud and edge AI infrastructure.
+### Strictly $0 Upfront Deposit
 
-When engineering teams scale generative AI from a handful of prototypes into organization-wide services, the
- bottleneck shifts rapidly from model prompting to distributed systems engineering. Suddenly every department
- calls different LLM vendors with unmonitored API keys, streaming token responses hold thousands of concurrent
- connections open, rate limits cascade across microservices, and compliance teams demand immutable audit
- trails. Go was built precisely for this layer of infrastructure: fast compilation, tiny static binaries,
- structured goroutine concurrency, first-class context.Context cancellation, and a battle-tested
- networking standard library.
+Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.
 
-My Go cloud engineering practice focuses on building thin, observable, fault-tolerant network services and
- traffic control planes that sit cleanly in front of AI and data workloads. Rather than drowning teams in
- heavyweight framework abstractions, services are composed from small interfaces, explicit timeouts, bounded
- worker pools, backpressure-aware streaming proxies, and zero-allocation hot paths where throughput matters.
- Whether compiled to Linux containers running on Kubernetes and Google Cloud Platform or compiled via TinyGo to
- WebAssembly running globally on Cloudflare Workers, every service prioritizes operational clarity and
- predictable tail latency under load.
+### 10% in Ten Milestone Installments
 
-This architectural discipline pairs directly with our FinOps and security advisory work - see our
+Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.
+
+### Walkaway Guarantee (Zero Lock-In)
+
+Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.
+
+### Zero Charge Training Materials & Apache 2.0 IP
+
+All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.
+
+### 100% Test Coverage & Sandbox Verification
+
+Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.
+
+### 195-Country 6-Tier Parity Pricing
+
+Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia & Non-Profits, and Custom Relief) for both development and training.
+
+// CLOUD AI INFRASTRUCTURE FOUNDATION
+
+## Resilient AI Control Planes in Idiomatic Go
+
+Single-binary simplicity, atomic FinOps governance, and bounded concurrency built specifically for production LLM and agent infrastructure.
+
+When organizations move generative AI from isolated demos into company-wide agent workflows, the hard
+ engineering problems live in the cloud control plane. Different teams call OpenAI, Anthropic, Gemini, and
+ local Ollama endpoints with untracked API keys; streaming Server-Sent Events (SSE) token responses hold
+ thousands of concurrent connections open; runaway agent loops burn budgets overnight; and security teams
+ require zero-trust PII redaction and immutable compliance audit trails before prompts leave the network.
+
+My Go cloud practice targets these exact AI engineering niches. Instead of generic CRUD backends, every Go
+ service is architected as a lean, observable AI infrastructure layer: unified multi-provider inference
+ gateways, atomic micro-dollar budget proxies, backpressure-aware token stream brokers, and pre-flight DLP
+ middleware. Compiled either to single-digit-megabyte distroless Linux containers on Kubernetes and Google
+ Cloud Platform or via TinyGo to WebAssembly on Cloudflare Workers with Cloudflare D1, these systems enforce
+ strict cost, security, and tail-latency guarantees with minimal operational overhead.
+
+This cloud AI architecture pairs directly with our FinOps and security advisory services - explore
  AI Budget & Cost Control Training
- and Workflow Automations
- offerings, or inspect the complete multi-language stack on Expertise.
+ and Workflow Automations,
+ or review the complete multi-language stack on Expertise.
 
-// CLOUD & NETWORK DOMAINS
+// GO CLOUD AI ENGINEERING NICHES
 
-## Go Cloud Engineering Capabilities
+## Go Cloud AI Engineering Capabilities
 
-Six production engineering pillars spanning edge gateways, concurrent services, and cloud infrastructure.
+Six specialized cloud AI niches covering edge LLM gateways, FinOps budget enforcement, token streaming, and zero-trust compliance.
 
-### AI Traffic Gateways & Routing Proxies
+### Multi-Provider AI Traffic Gateways
 
-Centralized Go reverse proxies compatible with OpenAI, Anthropic, and Gemini SDKs,
- providing deterministic multi-vendor failover, streaming SSE passthrough, rate limiting, and atomic per-team
- budget enforcement.
+Unified Go reverse proxies presenting OpenAI, Anthropic, and Gemini compatible
+ endpoints with automatic complexity routing, cross-provider failover during upstream outages, and
+ zero-downtime model switching.
 
-### TinyGo & Edge WebAssembly Workers
+### TinyGo Edge AI Workers (Cloudflare + D1)
 
-Compiling lean Go services with TinyGo to WebAssembly for globally distributed
- Cloudflare Workers paired with Cloudflare D1 SQL databases and Workers AI, achieving cold-start-free edge
- enforcement close to every user.
+Compiling lean Go AI control planes with TinyGo to WebAssembly on Cloudflare
+ Workers backed by Cloudflare D1 SQL and Workers AI fallback, delivering cold-start-free global edge
+ governance close to every user.
 
-### Concurrent Goroutine Pipelines
+### Per-Team AI FinOps & Budget Proxies
 
-Safe fan-out/fan-in worker pools, errgroup orchestration, context-aware graceful
- shutdowns, and race-detector-verified channel architectures designed to avoid goroutine leaks and deadlocks
- under burst traffic.
+Atomic micro-dollar budget enforcement, per-key token metering, hard spend
+ ceilings, and runaway-agent loop circuit breakers backed by transactional SQL ledgers and real-time cost
+ reconciliation.
 
-### gRPC & High-Throughput REST APIs
+### SSE, WebSocket & gRPC Token Brokers
 
-Contract-first Protocol Buffer services, bidirectional streaming RPCs, strict HTTP
- middleware chains for authentication and PII redaction, and OpenAPI-documented REST backends built for
- inter-service reliability.
+Bounded goroutine worker pools, errgroup multi-agent tool fan-out,
+ bidirectional gRPC inference RPCs, and backpressure-aware SSE token streaming with race-verified
+ context.Context cancellation.
 
-### Containers, Kubernetes & GCP
+### Pre-Flight AI PII & Secret Redaction
 
-Multi-stage distroless Docker images measured in single-digit megabytes, Kubernetes
- deployments with health probes and horizontal autoscaling, and cloud-native deployments across Google Cloud
- Platform and serverless edge runtimes.
+Inline HTTP and gRPC middleware intercepting API keys, JWTs, database URIs, and
+ personal identifiers before outbound LLM calls, recording redacted SHA-256 prompt hashes for immutable
+ compliance reviews.
 
-### Observability, Telemetry & Audit Logs
+### Distroless Kubernetes & AI Telemetry
 
-Structured JSON logging with slog, OpenTelemetry traces, Prometheus
- latency histograms, pprof CPU and heap profiling, and immutable compliance audit trails for regulated AI
- workloads.
+Multi-stage distroless Docker services on Kubernetes and GCP instrumented with
+ slog JSON audit logs, OpenTelemetry LLM span tracing, Prometheus token-latency histograms, and
+ pprof memory profiling.
 
-// PRODUCTION PROOF & CASE STUDIES
+// PROJECT PORTFOLIO COMPONENTS & PROOF
 
-## Relevant Portfolio Projects
+## Portfolio Components & Cloud AI Systems
 
-Flagship cloud control plane and complementary enterprise governance systems from the Portfolio.
+Production-proven architecture components from the Project Portfolio ready to deploy or adapt inside your cloud AI stack.
 
-### Enterprise AI Gateway - AI Traffic Control Plane
+### Enterprise AI Gateway
 
-A single Go gateway compiled with TinyGo to Cloudflare Workers and backed by Cloudflare D1 and Workers AI.
- Solves shadow AI spend and blind spots by routing OpenAI, Anthropic, and Gemini SDK traffic through one
- unified edge control plane with automatic provider fallbacks, atomic per-team micro-dollar budget caps,
- real-time PII and secret redaction before prompts leave the network, and immutable compliance audit logs.
+Flagship Go AI traffic control plane compiled with TinyGo to Cloudflare Workers and backed by Cloudflare D1
+ and Workers AI to eliminate shadow AI spend, vendor outages, and unmonitored prompts.
 
-### Enterprise Data Guard (Zero-Trust Edge Pair)
+- TinyGo Edge WASM Router: Unified OpenAI, Anthropic, and Gemini SDK ingress with automatic complexity routing and failover.
+- D1 Atomic FinOps Ledger: Per-team micro-dollar budget caps that halt runaway agent loops before invoices spike.
+- Edge Pre-Flight DLP & Audit: Inline API key, JWT, and PII redaction with immutable SHA-256 prompt-hash logs.
 
-Complements server-side Go gateways with client-side C++17 / WebAssembly secret and PII interception inside
- the browser before sensitive stack traces, database URIs, or customer identifiers ever touch external APIs,
- paired with a native GTK+ 3 Admin Control Centre for policy governance.
+### Enterprise Data Guard
 
-### Valkyrie Agent Studio (Multi-Provider Routing)
+Zero-trust client-side security boundary that pairs directly with server-side Go AI gateways so sensitive
+ secrets never leave developer browsers or corporate workstations.
 
-Integrates seamlessly behind Go cloud gateways using free-first multi-provider routing policies across 240
- specialized enterprise agents, demonstrating how desktop and microservice agent layers combine with central
- FinOps and observability controls.
+- Shared C++17 / WASM Core: Deterministic data_guard.wasm scanning for credentials, database URIs, and Luhn/mod-97 PII.
+- Signed Policy Distribution: Organization-wide policy.json allowlists and custom regex governance rules.
+- GTK+ 3 Admin Control Centre: Native policy management synced with gateway compliance workflows.
 
-### The Intelligence Repository
+### Valkyrie Agent Studio
 
-Provides standardized engineering guardrails, cloud security checklists, and deterministic workflow skills
- used to bootstrap and review Go cloud services and AI gateway deployments across teams.
+Enterprise multi-agent orchestration platform designed to run cleanly behind Go cloud gateways for unified
+ token metering, routing governance, and cost-controlled agent execution.
 
-// TOOLCHAIN & RELIABILITY ENGINEERING
+- Free-First Cost Router: Prioritizes local Ollama and free-tier cloud endpoints before escalating to paid LLM APIs.
+- 240 Typed Agent Contracts: Structured YAML IR workflows across 12 enterprise functions with 100% TDD gates.
+- Gateway Telemetry Hooks: Clean OpenAI/Anthropic/Gemini egress ready for centralized Go FinOps and audit control planes.
 
-## Go Ecosystem, Profiling & Cloud Operations
+// TOOLCHAIN & AI CLOUD RELIABILITY
 
-Table-driven testing, race detection, continuous profiling, and lean container delivery.
+## Go AI Cloud Toolchain, Profiling & Reliability Gates
 
-Reliable cloud engineering relies on proving invariants before code reaches production. Every Go service is
- verified with table-driven unit tests under go test -race -cover, benchmarked with
- testing.B and pprof memory allocation profiles to eliminate hidden GC pressure on
- high-frequency proxy paths, and checked with static analyzers to catch unchecked errors or leaked HTTP
- response bodies.
+Race-checked concurrency, zero-allocation SSE hot paths, continuous profiling, and lean distroless delivery.
 
-Because Go compiles to self-contained binaries and compact WebAssembly targets, deployments stay lightweight,
- auditable, and fast to roll back. Whether deploying an enterprise AI traffic gateway on Cloudflare Workers or
- a distributed gRPC service mesh on Kubernetes and GCP, the goal is always minimal operational overhead with
- maximum visibility into cost, latency, and security boundaries.
+Production AI gateways and token brokers sit on the critical path of every prompt and agent tool call. Every
+ Go AI service is verified with table-driven unit tests under go test -race -cover, benchmarked
+ with testing.B and pprof heap profiles to eliminate hidden GC pressure during
+ sustained SSE token streaming, and audited with static analyzers to prevent leaked upstream response bodies
+ or orphaned goroutines.
 
-### Go Core & Networking
+Because Go compiles to self-contained Linux binaries and compact TinyGo WebAssembly modules, AI control planes
+ deploy in seconds across Cloudflare Workers, Kubernetes, and GCP with strict cost visibility, deterministic
+ failover, and clear security boundaries.
 
-### Cloud & Edge Platforms
+### Go AI Networking & Routing
+
+### Edge, Cloud & AI FinOps
 
 ### Testing & Profiling
 

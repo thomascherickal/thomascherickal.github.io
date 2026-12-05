@@ -1,0 +1,52 @@
+/* Shared styles for Portfolio project detail pages (portfolio/*.html) */
+.pf-gold-box,
+.content-card.pf-gold-box,
+.diagram-container.pf-gold-box,
+.cta-banner.pf-gold-box {
+  background: #000000 !important;
+  border: 4.5px solid rgba(251, 191, 36, 0.72) !important;
+  box-shadow: 0 0 22px rgba(251, 191, 36, 0.2) !important;
+  border-radius: 14px !important;
+  padding: 1.75rem 2rem;
+}
+
+figure.pf-slide {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+button.pf-dot {
+  width: 14px !important;
+  height: 14px !important;
+  min-width: 14px !important;
+  min-height: 14px !important;
+  max-width: 14px !important;
+  max-height: 14px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  flex: 0 0 14px !important;
+  display: inline-block !important;
+  cursor: pointer !important;
+  border: 2px solid #fbbf24 !important;
+  background: radial-gradient(circle at 35% 35%, #27272a 0%, #000000 75%) !important;
+  box-shadow: 0 0 8px rgba(251, 191, 36, 0.35) !important;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+button.pf-dot.is-active {
+  background: radial-gradient(circle at 35% 35%, #fef08a 0%, #fbbf24 55%, #b45309 100%) !important;
+  border-color: #fef08a !important;
+  box-shadow: 0 0 14px rgba(251, 191, 36, 0.85) !important;
+  transform: scale(1.18) !important;
+}
+
+.diagram-container.pf-gold-box .mermaid {
+  background: #000000 !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0.5rem 0 !important;
+}

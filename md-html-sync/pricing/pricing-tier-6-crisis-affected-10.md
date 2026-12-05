@@ -41,6 +41,34 @@ Crisis-Affected Regions, Displaced Builders & Under-Resourced Tech Collectives
 Classification: World
  Bank FY2027, effective 1 July 2026.
 
+// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT & TRAINING
+
+## Risk-Free Payment Structure: $0 Upfront & Ten Milestone Installments
+
+### Strictly $0 Upfront Deposit
+
+Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.
+
+### 10% in Ten Milestone Installments
+
+Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.
+
+### Walkaway Guarantee (Zero Lock-In)
+
+Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.
+
+### Zero Charge Training Materials & Apache 2.0 IP
+
+All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.
+
+### 100% Test Coverage & Sandbox Verification
+
+Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.
+
+### 195-Country 6-Tier Parity Pricing
+
+Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia & Non-Profits, and Custom Relief) for both development and training.
+
 ## Purchasing Power Parity & Tier Rate Calculator
 
 Calibrate engagement pricing tailored to your geography, economic tier, or organization status.
@@ -158,38 +186,6 @@ Deploy
  zero-egress, air-gapped local LLM and PII redaction infrastructure for regulated healthcare, legal, and
  financial datasets.
 
-// COMMERCIAL INTEGRITY
-
-## Foundational Guarantees on Every Engagement
-
-### Sandbox-Verified Demonstrations
-
-Every delivered AI
- workflow demo,
- explainer script, and agent loop is executed and verified in live sandbox training environments.
-
-### Infinite
- Revisions
-
-Continuous iteration on
- architecture
- roadmaps, training syllabi, and deliverables until your team is fully satisfied.
-
-### 10% in Ten Milestone
- Installments
-
-Payments handled
- transparently by
- milestone with equal weightage across all delivery phases.
-
-### Complete
- Training & Guide IP
- Transfer
-
-You retain 100%
- intellectual
- property, guide ownership, sample projects, and training assets upon milestone completion.
-
 // SOFTWARE DEVELOPMENT PARITY PRICING · TIER 6 UN LDCS & RELIEF (CUSTOM SUBSIDIZED QUOTE)
 
 ## Focused Software Development: Tier 6 UN LDCs & Relief (Custom Subsidized Quote)
@@ -228,12 +224,6 @@ Eighteen tightly scoped engineering deliverables (six each in Python AI, Go Clou
 | Pure Rust CPU SLM Runner & GGUF CLI | 2-3 Weeks (~80 hrs) | $16,000 | Custom | Custom |
 | Tauri Local-First AI Desktop Shell | 3 Weeks (~85 hrs) | $17,000 | Custom | Custom |
 | Vendor-Neutral wgpu / WGSL Compute Kernel | 3 Weeks (~90 hrs) | $18,000 | Custom | Custom |
-
-// TRAINING MATERIALS & APACHE 2.0 LICENSING
-
-## Zero Charge Training Materials
-
-All high-quality training materials, curriculum guides, architectural blueprints, and custom client code are provided at strictly $0 additional charge upon milestone completion and licensed under the Apache 2.0 license for commercial deployment, internal reuse, and adaptation. Training materials are not provided if the training ends early.
 
 ## Ready for Tier 6 UN LDCs & Relief (Custom Subsidized Quote) AI Training or Modular Software Development?
 

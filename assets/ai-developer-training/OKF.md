@@ -3,7 +3,7 @@ type: dataset
 title: "AI Developer Training Visual Assets"
 description: "Compressed workflow diagrams and illustrations for AI Developer Training business and personal service pages."
 tags: [assets, developer-training, tdd, coding-agents]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # AI Developer Training Visual Assets

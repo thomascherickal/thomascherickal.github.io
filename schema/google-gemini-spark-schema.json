@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html",
         "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html",
-        "name": "Gemini Spark: Lightweight High-Throughput Inference and Always-On Agents | Thomas Cherickal"
+        "name": "Google Gemini Spark Agents Guide | Thomas Cherickal"
       },
       "headline": "Gemini Spark: Lightweight High-Throughput Inference and Always-On Agents",
       "description": "Examine Google's managed, always-on Gemini Spark runtime built for continuous background workflows, Workspace integration, scheduling, and rapid lightweight inference.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-21T00:00:00+05:30",
-      "dateModified": "2026-11-21T00:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2265,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,7 +59,7 @@
           "height": 256
         }
       },
-      "articleSection": "Generative AI",
+      "articleSection": "Google Gemini",
       "keywords": [
         "Gemini Spark",
         "Lightweight High-Throughput Inference",
@@ -60,7 +67,101 @@
         "Google Workspace Automation",
         "Scheduled Workflows",
         "Managed Runtime"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Gemini Spark"
+        },
+        {
+          "@type": "Thing",
+          "name": "Lightweight High-Throughput Inference"
+        },
+        {
+          "@type": "Thing",
+          "name": "Always-On Agents"
+        },
+        {
+          "@type": "Thing",
+          "name": "Google Workspace Automation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Scheduled Workflows"
+        },
+        {
+          "@type": "Thing",
+          "name": "Managed Runtime"
+        }
+      ],
+      "teaches": [
+        "Contents",
+        "Why Always-On Background Workflows Need a Managed Runtime",
+        "Architectural Tradeoffs: Managed Runtime Versus Self-Hosted Agents",
+        "Scheduling Patterns and Google Workspace Use Cases",
+        "Defining Scheduled Background Automations Cleanly",
+        "Operational Guardrails for Always-On Agents"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Contents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Why Always-On Background Workflows Need a Managed Runtime",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Architectural Tradeoffs: Managed Runtime Versus Self-Hosted Agents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Scheduling Patterns and Google Workspace Use Cases",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Defining Scheduled Background Automations Cleanly",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Operational Guardrails for Always-On Agents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "High-Impact Enterprise Use Cases for Always-On Inference",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Observability and Safe Rollout for Background Automations",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Workspace Studio, Gemini Canvas, and Stackable Skills",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Runtime Architecture Comparison Matrix",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -75,14 +176,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Gemini",
-          "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+          "name": "Gemini Training",
+          "item": "https://thedigitalfuturist.com/gemini-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Gemini Spark",
           "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-spark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Gemini Spark engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Examine Google's managed, always-on Gemini Spark runtime built for continuous background workflows, Workspace integration, scheduling, and rapid lightweight inference. Key architectural sections covered include: Contents, Why Always-On Background Workflows Need a Managed Runtime, Architectural Tradeoffs: Managed Runtime Versus Self-Hosted Agents, Scheduling Patterns and Google Workspace Use Cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Gemini Spark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Google Gemini workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Gemini Spark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Gemini Spark is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

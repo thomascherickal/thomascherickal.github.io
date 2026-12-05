@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
-      "@id": "https://thedigitalfuturist.com/claude-training/claude-custom-mcp.html#article",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#article",
       "isPartOf": {
         "@type": "WebPage",
-        "@id": "https://thedigitalfuturist.com/claude-training/claude-custom-mcp.html",
-        "url": "https://thedigitalfuturist.com/claude-training/claude-custom-mcp.html",
-        "name": "Claude MCP: Model Context Protocol &amp; Custom Tool Servers | Thomas Cherickal"
+        "@id": "https://thedigitalfuturist.com/claude-training/claude-mcp.html",
+        "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html",
+        "name": "Claude MCP Server Architecture | Thomas Cherickal"
       },
       "headline": "Claude MCP: Model Context Protocol & Custom Tool Servers",
       "description": "Master the Model Context Protocol (MCP) to connect Claude to internal APIs and databases with transports, primitives, Python/TypeScript servers, and security hardening.",
@@ -19,11 +20,16 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-10-22T00:00:00+05:30",
-      "dateModified": "2026-11-21T12:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2383,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://thedigitalfuturist.com/claude-training/claude-custom-mcp.html"
+        "@id": "https://thedigitalfuturist.com/claude-training/claude-mcp.html"
       },
       "author": {
         "@type": "Person",
@@ -35,7 +41,9 @@
         "sameAs": [
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
-          "https://x.com/thomazcherickal"
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -51,18 +59,108 @@
           "height": 256
         }
       },
-      "articleSection": "Model Context Protocol",
+      "articleSection": "Anthropic Claude",
       "keywords": [
         "Claude MCP",
         "Custom Tool Servers",
         "Python & TypeScript",
         "Transports",
         "Security Hardening"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude MCP"
+        },
+        {
+          "@type": "Thing",
+          "name": "Custom Tool Servers"
+        },
+        {
+          "@type": "Thing",
+          "name": "Python & TypeScript"
+        },
+        {
+          "@type": "Thing",
+          "name": "Transports"
+        },
+        {
+          "@type": "Thing",
+          "name": "Security Hardening"
+        }
+      ],
+      "teaches": [
+        "Table of Contents",
+        "Core MCP Architecture: Transports and Three Primitives",
+        "Building Clean Python and TypeScript MCP Servers",
+        "Authentication and Security Hardening Against Prompt Injection",
+        "Testing and Debugging Custom MCP Servers",
+        "Designing MCP Tools That Claude Calls Accurately"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Table of Contents",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Core MCP Architecture: Transports and Three Primitives",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#mcp-architecture-and-primitives"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Building Clean Python and TypeScript MCP Servers",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#building-python-and-ts-servers"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Authentication and Security Hardening Against Prompt Injection",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#authentication-and-security-hardening"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Testing and Debugging Custom MCP Servers",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#testing-and-debugging-mcp"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Designing MCP Tools That Claude Calls Accurately",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#designing-great-mcp-tools"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Production Deployment Checklist for Team MCP Servers",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#production-mcp-deployment-checklist"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "High-Value Custom MCP Server Ideas for Engineering and Operations",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#real-world-mcp-patterns"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Modern MCP Specification: Stateless Streamable HTTP, OAuth 2.1, Elicitation, Tasks & Registry",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#modern-mcp-specification-capabilities"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "MCP Transport, Authorization, and Extension Specification Matrix",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#mcp-protocol-capabilities-matrix"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thedigitalfuturist.com/claude-training/claude-custom-mcp.html#breadcrumb",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -73,14 +171,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Writing",
-          "item": "https://thedigitalfuturist.com/writing.html"
+          "name": "Claude Training",
+          "item": "https://thedigitalfuturist.com/claude-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Custom MCP Servers",
-          "item": "https://thedigitalfuturist.com/claude-training/claude-custom-mcp.html"
+          "name": "Claude MCP",
+          "item": "https://thedigitalfuturist.com/claude-training/claude-mcp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-mcp.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Claude MCP engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Master the Model Context Protocol (MCP) to connect Claude to internal APIs and databases with transports, primitives, Python/TypeScript servers, and security hardening. Key architectural sections covered include: Table of Contents, Core MCP Architecture: Transports and Three Primitives, Building Clean Python and TypeScript MCP Servers, Authentication and Security Hardening Against Prompt Injection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Claude MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Anthropic Claude workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Claude MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Claude MCP is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

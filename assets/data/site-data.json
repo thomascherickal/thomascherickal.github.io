@@ -224,6 +224,335 @@
       }
     }
   },
+  "development-pricing": {
+    "currency": "USD",
+    "baseline_standard": "Standard US company engineering rates for focused, highly modular, 100% automated test-coverage production software projects",
+    "purchasing_power_parity_framework": "6-tier Purchasing Power Parity (PPP) across 195 countries (Tier 6 UN LDCs & Relief takes precedence over Tier 3)",
+    "quality_and_billing_rules": {
+      "test_coverage_target_percent": 100,
+      "modularity_standard": "Cohesive, single-responsibility modules with strict static typing and CI coverage enforcement",
+      "upfront_deposit_usd": 0,
+      "installments_count": 10,
+      "installment_percentage": 10,
+      "walkaway_guarantee": "Walk away owing nothing more than already paid after any verified milestone deliverable",
+      "ip_licensing": "100% client IP ownership / Apache 2.0 upon completion"
+    },
+    "disciplines": {
+      "python-ai": {
+        "id": "python-ai",
+        "name": "Python AI Engineer Project",
+        "page": "python-ai-engineer.html",
+        "hourly_rate_usd": 150,
+        "portfolio_projects": [
+          "portfolio/valkyrie-studio.html",
+          "portfolio/ai-roi-simulator.html",
+          "portfolio/ferrum-cpu.html"
+        ],
+        "scopes": {
+          "local-llm-stack": {
+            "label": "Local LLM Serving Stack (Ollama / vLLM)",
+            "base_usd": 8000,
+            "duration": "1-2 Weeks (~55 hrs)",
+            "summary": "Private quantized model hosting, OpenAI-compatible router, fallback logic, and latency benchmarks cutting cloud API spend."
+          },
+          "eval-tdd-harness": {
+            "label": "Deterministic LLM Evaluation & TDD Suite",
+            "base_usd": 9000,
+            "duration": "1-2 Weeks (~60 hrs)",
+            "summary": "Automated pytest regression harness, Pydantic schema assertions, hallucination checks, and mocked CI provider gates."
+          },
+          "agent-orchestrator": {
+            "label": "Multi-Agent Orchestrator & MCP Server",
+            "base_usd": 10000,
+            "duration": "2 Weeks (~65 hrs)",
+            "summary": "LangGraph or Claude/Gemini orchestrator-worker workflow paired with a typed custom Python Model Context Protocol server."
+          },
+          "fastapi-llm-gateway": {
+            "label": "Typed FastAPI AI Microservice",
+            "base_usd": 11000,
+            "duration": "2 Weeks (~75 hrs)",
+            "summary": "Async FastAPI inference service with streaming SSE, Pydantic v2 contracts, token caps, semantic caching, and full pytest coverage."
+          },
+          "lora-finetune": {
+            "label": "LoRA / QLoRA Fine-Tuning & Eval Pipeline",
+            "base_usd": 14000,
+            "duration": "2-3 Weeks (~95 hrs)",
+            "summary": "Reproducible PyTorch, PEFT, TRL, and Unsloth fine-tuning workflow for Qwen, Gemma, or Mistral with GGUF export."
+          },
+          "graphrag-pipeline": {
+            "label": "Private GraphRAG & Citation Engine",
+            "base_usd": 15000,
+            "duration": "3 Weeks (~100 hrs)",
+            "summary": "Hybrid vector, BM25, and Neo4j knowledge-graph retrieval pipeline with strict source citation grounding and zero data egress."
+          }
+        }
+      },
+      "go-cloud": {
+        "id": "go-cloud",
+        "name": "Go Cloud Engineer Project",
+        "page": "go-cloud-engineer.html",
+        "hourly_rate_usd": 175,
+        "portfolio_projects": [
+          "portfolio/enterprise-ai-gateway.html",
+          "portfolio/enterprise-data-guard.html",
+          "portfolio/valkyrie-studio.html"
+        ],
+        "scopes": {
+          "k8s-otel-service": {
+            "label": "Distroless Kubernetes & OpenTelemetry Service",
+            "base_usd": 10000,
+            "duration": "1-2 Weeks (~55 hrs)",
+            "summary": "Lean single-binary Go microservice packaged in distroless Docker with slog JSON logs, Prometheus metrics, and health probes."
+          },
+          "finops-budget-proxy": {
+            "label": "Per-Team AI FinOps & Budget Control Proxy",
+            "base_usd": 12000,
+            "duration": "2 Weeks (~70 hrs)",
+            "summary": "Atomic micro-dollar budget enforcement, per-key token metering, hard spend ceilings, and real-time cost reconciliation logs."
+          },
+          "sse-streaming-broker": {
+            "label": "Concurrent SSE & WebSocket Stream Broker",
+            "base_usd": 13000,
+            "duration": "2 Weeks (~75 hrs)",
+            "summary": "Bounded goroutine worker pools, backpressure-aware LLM token fan-out, context cancellation, and race-verified shutdowns."
+          },
+          "pii-redaction-proxy": {
+            "label": "Zero-Trust PII & Secret Redaction Proxy",
+            "base_usd": 13500,
+            "duration": "2 Weeks (~78 hrs)",
+            "summary": "Inline HTTP proxy intercepting credentials, API keys, and PII before outbound LLM requests with immutable compliance trails."
+          },
+          "ai-edge-gateway": {
+            "label": "TinyGo Cloudflare Workers AI Gateway",
+            "base_usd": 14000,
+            "duration": "2-3 Weeks (~80 hrs)",
+            "summary": "TinyGo WebAssembly edge gateway on Cloudflare Workers + D1 routing OpenAI, Anthropic, and Gemini SDKs with failover."
+          },
+          "grpc-microservice": {
+            "label": "High-Throughput gRPC & Protobuf Service",
+            "base_usd": 15000,
+            "duration": "2-3 Weeks (~85 hrs)",
+            "summary": "Contract-first Protocol Buffer RPC service with bidirectional streaming, interceptors, pprof profiling, and table-driven tests."
+          }
+        }
+      },
+      "rust-systems": {
+        "id": "rust-systems",
+        "name": "Rust Systems Engineer Project",
+        "page": "rust-systems-engineer.html",
+        "hourly_rate_usd": 200,
+        "portfolio_projects": [
+          "portfolio/ferrum-cpu.html",
+          "portfolio/ferrum-gpu.html",
+          "portfolio/valkyrie-studio.html"
+        ],
+        "scopes": {
+          "pyo3-accelerator": {
+            "label": "PyO3 / Maturin Native Python Accelerator",
+            "base_usd": 12000,
+            "duration": "2 Weeks (~60 hrs)",
+            "summary": "Drop-in compiled Rust wheel for Python AI pipelines accelerating tokenizers, parsers, vector math, and validation loops."
+          },
+          "wasm-security-engine": {
+            "label": "Zero-Egress WebAssembly (wasm32) Scanner",
+            "base_usd": 14000,
+            "duration": "2 Weeks (~70 hrs)",
+            "summary": "Deterministic wasm32 browser and edge module for client-side secret detection, schema validation, and local rule evaluation."
+          },
+          "tokio-agent-worker": {
+            "label": "Async Tokio Agent Runtime & Sandbox Worker",
+            "base_usd": 15000,
+            "duration": "2-3 Weeks (~75 hrs)",
+            "summary": "Memory-safe Tokio worker crate executing typed YAML agent contracts, structured tool calls, and isolated subprocess sandboxes."
+          },
+          "cpu-slm-runner": {
+            "label": "Pure Rust CPU SLM Runner & GGUF CLI",
+            "base_usd": 16000,
+            "duration": "2-3 Weeks (~80 hrs)",
+            "summary": "Air-gapped small language model inference engine in safe Rust with GGUF checkpoint loading, HTTP API, and zero GPU dependency."
+          },
+          "tauri-ai-desktop": {
+            "label": "Tauri Local-First AI Desktop Shell",
+            "base_usd": 17000,
+            "duration": "3 Weeks (~85 hrs)",
+            "summary": "Lightweight native desktop app pairing a Rust IPC backend and local model/file orchestration with a clean dark-mode UI."
+          },
+          "wgpu-compute-kernel": {
+            "label": "Vendor-Neutral wgpu / WGSL Compute Kernel",
+            "base_usd": 18000,
+            "duration": "3 Weeks (~90 hrs)",
+            "summary": "Cross-platform GPU tensor or inference kernel in safe Rust + WGSL (Vulkan, Metal, DX12, WebGPU) verified against CPU parity."
+          }
+        }
+      }
+    },
+    "addons": {
+      "security-audit": {
+        "label": "Zero-Trust Security & PII Redaction Hardening",
+        "base_usd": 2500
+      },
+      "perf-benchmark": {
+        "label": "Load Testing, Profiling & Latency Benchmarks",
+        "base_usd": 2000
+      },
+      "handover-training": {
+        "label": "Team Handover & Architecture Runbook Workshops",
+        "base_usd": 1500
+      }
+    }
+  },
+  "guarantees": {
+    "guarantees_metadata": {
+      "page_title": "Trust Guarantees & Payment Structure | Thomas Cherickal",
+      "description": "Zero-risk commercial structure for all AI Training and Software Development services: $0 upfront, ten equal 10% milestone payments, walkaway guarantee, 100% test coverage, 6-tier PPP, and Apache 2.0 client IP upon completion.",
+      "canonical_url": "https://thedigitalfuturist.com/guarantees.html",
+      "hero_badge": "// 100% RISK-FREE COMMERCIAL TRUST ARCHITECTURE",
+      "hero_title": "Trust Guarantees & Payment Structure",
+      "hero_desc": "How our strictly $0 upfront, ten-milestone payment structure, 100% verification standards, and Apache 2.0 commercial licensing protect every AI Training and Software Development engagement."
+    },
+    "config_references": {
+      "author_ref": "config.json#author",
+      "email_ref": "config.json#email",
+      "domain_ref": "config.json#domain",
+      "pricing_ref": "training-pricing.json",
+      "dev_pricing_ref": "development-pricing.json",
+      "faqs_ref": "faqs.json",
+      "tiers_ref": "tiers.json"
+    },
+    "banner": {
+      "eyebrow": "// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT & TRAINING",
+      "heading_prefix": "Risk-Free Payment Structure:",
+      "heading_highlight": "$0 Upfront & Ten Milestone Installments",
+      "cta_label": "Full Guarantee Terms & Apache 2.0 Rights →",
+      "cta_href": "guarantees.html",
+      "cards": [
+        {
+          "id": "zero-upfront",
+          "title": "Strictly $0 Upfront Deposit",
+          "color": "#fbbf24",
+          "border_rgba": "251, 191, 36, 0.35",
+          "description": "Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress."
+        },
+        {
+          "id": "ten-installments",
+          "title": "10% in Ten Milestone Installments",
+          "color": "#38bdf8",
+          "border_rgba": "56, 189, 248, 0.35",
+          "description": "Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone."
+        },
+        {
+          "id": "walkaway-guarantee",
+          "title": "Walkaway Guarantee (Zero Lock-In)",
+          "color": "#34d399",
+          "border_rgba": "52, 211, 153, 0.35",
+          "description": "Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties."
+        },
+        {
+          "id": "zero-charge-materials-ip",
+          "title": "Zero Charge Training Materials & Apache 2.0 IP",
+          "color": "#c084fc",
+          "border_rgba": "192, 132, 252, 0.35",
+          "description": "All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early."
+        },
+        {
+          "id": "test-coverage-sandbox",
+          "title": "100% Test Coverage & Sandbox Verification",
+          "color": "#f472b6",
+          "border_rgba": "244, 114, 182, 0.35",
+          "description": "Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes."
+        },
+        {
+          "id": "global-parity-pricing",
+          "title": "195-Country 6-Tier Parity Pricing",
+          "color": "#00f0ff",
+          "border_rgba": "0, 240, 255, 0.35",
+          "description": "Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia & Non-Profits, and Custom Relief) for both development and training."
+        }
+      ]
+    },
+    "trust_pillars": [
+      {
+        "id": "zero-upfront",
+        "title": "Strictly Zero Dollars Upfront ($0)",
+        "description": "You never pay a single cent before AI Training or Software Development begins. Zero registration fees, zero setup fees, and zero advance retainers across all services."
+      },
+      {
+        "id": "ten-installments",
+        "title": "10% in Ten Milestone Installments",
+        "description": "Every AI Training program and every Python AI, Go Cloud, or Rust Systems software build is divided into ten equal payments of 10% each, invoiced strictly after each milestone is completed and verified by you."
+      },
+      {
+        "id": "walkaway-guarantee",
+        "title": "Unconditional Walkaway Guarantee",
+        "description": "Walk away during or at the end of the first milestone owing $0. Walk away at any later milestone owing nothing further beyond the milestones already completed and collected, with zero penalties."
+      },
+      {
+        "id": "zero-charge-training-materials",
+        "title": "Zero Charge Training Materials",
+        "description": "All custom production source code and Zero Charge Training Materials are released under the Apache 2.0 license for internal use, commercial deployment, or resale (requiring attribution and keeping license and notice files). The Apache 2.0 license is granted strictly upon full completion of the program or project, and is never granted if the client walks away early or if the training ends early."
+      },
+      {
+        "id": "verification-and-schedule",
+        "title": "100% Test Coverage, Sandbox Verification & Clear Schedule",
+        "description": "All software builds enforce modular architecture and 100% automated test coverage in CI; all live remote training runs 4 hours per day, Monday through Friday (weekends are restful holidays counted within program duration) with every demo verified in isolated sandboxes."
+      },
+      {
+        "id": "global-parity-ownership",
+        "title": "195-Country 6-Tier Parity & Full Commercial Ownership",
+        "description": "All AI Training and Software Development rates scale transparently across 6 global Purchasing Power Parity tiers covering 195 countries, startups, universities, non-profits, and crisis-affected regions."
+      }
+    ],
+    "agency_comparison": [
+      {
+        "criterion": "Upfront Payment",
+        "typical_agency": "Demands 50% to 100% upfront deposit before writing code or delivering training.",
+        "our_guarantee": "Zero Dollars ($0): Never pay anything in advance for either Software Development or AI Training."
+      },
+      {
+        "criterion": "When You Pay",
+        "typical_agency": "Billed on opaque hourly timesheets or rigid upfront retainers.",
+        "our_guarantee": "10 Equal Milestones (10% Each): Pay 10% only after inspecting and approving each verified software or training milestone."
+      },
+      {
+        "criterion": "If You Want to Stop",
+        "typical_agency": "Strict lock-in contracts, non-refundable deposits, and cancellation penalties.",
+        "our_guarantee": "Walkaway Guarantee: Owe $0 if you walk away at Milestone 1, and owe nothing further beyond completed milestones at any later stage."
+      },
+      {
+        "criterion": "Quality & Verification",
+        "typical_agency": "Unverified slideware or untested prototype code handed off without automated tests.",
+        "our_guarantee": "100% Test Coverage & Live Sandboxes: Modular 100% CI test coverage on all software builds and live sandbox-verified training code."
+      },
+      {
+        "criterion": "Who Owns Code & Materials",
+        "typical_agency": "Restrictive proprietary licenses, vendor lock-in, or extra licensing fees.",
+        "our_guarantee": "Full Apache 2.0 Commercial Rights: 100% client IP on custom code and Zero Charge Training Materials granted upon full completion."
+      },
+      {
+        "criterion": "Fair Pricing Worldwide",
+        "typical_agency": "Single high US/EU rate regardless of geography, venture stage, or academic mission.",
+        "our_guarantee": "6-Tier Global PPP: Transparent parity pricing across 195 countries for both Software Development and AI Training."
+      }
+    ],
+    "apache_license_rights": [
+      {
+        "right": "Commercial Deployment & Production Use",
+        "description": "Deploy all custom Python, Go, and Rust source code, agent workflows, prompts, and training playbooks across commercial products without royalties upon full completion."
+      },
+      {
+        "right": "Resale, Modification & Distribution",
+        "description": "Modify, package, extend, or distribute completed deliverables and training materials to your own clients and teams."
+      },
+      {
+        "right": "Organization-Wide Internal Sharing",
+        "description": "Share completed repositories, runbooks, architecture guides, and curriculum assets freely across your entire organization."
+      },
+      {
+        "right": "Completion Gate & Attribution Terms",
+        "description": "Granted strictly upon full completion of all 10 milestones (never granted on early walk-away), requiring only standard Apache 2.0 attribution and retention of license and notice files."
+      }
+    ]
+  },
   "tiers": {
     "tiers": [
       {

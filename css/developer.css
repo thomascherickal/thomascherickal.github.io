@@ -1,0 +1,54 @@
+/* Shared styles for Developer Discipline pages (python-ai-engineer, go-cloud-engineer, rust-systems-engineer) */
+.dev-page-main {
+  padding: 0 1.25rem;
+}
+
+.gold-section-panel {
+  background: #000000;
+  border: 2px solid var(--border-gold, #fbbf24);
+  border-radius: var(--radius-lg, 16px);
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  box-shadow: 0 0 30px rgba(251, 191, 36, 0.14), 0 14px 36px rgba(0, 0, 0, 0.9);
+  max-width: 1380px;
+  margin: 2rem auto;
+}
+
+.dev-page-main .role-card,
+.dev-page-main .tech-category,
+.dev-page-main .cta-box {
+  background: #000000 !important;
+  border: 1.5px solid var(--border-gold, #fbbf24) !important;
+  box-shadow: 0 0 22px rgba(251, 191, 36, 0.12), 0 10px 28px rgba(0, 0, 0, 0.85) !important;
+}
+
+.dev-page-main .roles-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 1.25rem !important;
+}
+
+.dev-page-main .roles-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.dev-page-main .tech-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.25rem !important;
+}
+
+@media (max-width: 1120px) {
+  .dev-page-main .roles-grid,
+  .dev-page-main .roles-grid.cols-3,
+  .dev-page-main .tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .dev-page-main .roles-grid,
+  .dev-page-main .roles-grid.cols-3,
+  .dev-page-main .tech-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

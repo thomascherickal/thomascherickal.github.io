@@ -88,6 +88,20 @@ Core Operating Principle: Every service runs for one month and can freely overla
 
 ---
 
+## Python AI Engineer
+- Builds reliable Python AI apps, multi-agent workflows, and private local LLM setups that turn prototypes into tested production software while lowering cloud API costs.
+- Ships clean, fully tested code backed by real portfolio work like Valkyrie Agent Studio; explore [Python AI Engineer](https://thedigitalfuturist.com/python-ai-engineer.html) and [Development Pricing](https://thedigitalfuturist.com/development-pricing.html).
+
+## Go Cloud Engineer
+- Builds fast, dependable cloud backends and AI traffic gateways in Go to route requests across providers, enforce team budgets, and protect sensitive company data.
+- Delivers lightweight services built for cloud and edge deployment, proven in Enterprise AI Gateway; explore [Go Cloud Engineer](https://thedigitalfuturist.com/go-cloud-engineer.html) and [Development Pricing](https://thedigitalfuturist.com/development-pricing.html).
+
+## Rust Systems Engineer
+- Builds fast, memory-safe local AI tools, native desktop apps, and hardware-portable engines in Rust that run privately on standard CPUs or GPUs without vendor lock-in.
+- Accelerates demanding AI workloads with proven systems like Ferrum SLM Studio (CPU & GPU); explore [Rust Systems Engineer](https://thedigitalfuturist.com/rust-systems-engineer.html) and [Development Pricing](https://thedigitalfuturist.com/development-pricing.html).
+
+---
+
 ## Transparent Pricing & Purchasing Power Parity (PPP)
 
 All services are backed by transparent flat rates and our full 195-country Purchasing Power Parity (PPP) index, scaling rates fairly across 6 global tiers for both teams and individuals.
@@ -170,4 +184,4 @@ A comprehensive transformation system showing professionals how to use frontier 
 
 ---
 
-*© 2026 Thomas Cherickal · The Digital Futurist · Generative AI Consultant · AI Trainer Live, Hybrid & Remote · Local LLM Deployment · Claude AI Agent Orchestration · Gemini AI Tools Ecosystem · Remote Worldwide.*
+*© 2026 Thomas Cherickal · The Digital Futurist · Generative AI Consultant · Python AI Engineer · Go Cloud Engineer · Rust Systems Engineer · AI Trainer Live, Hybrid & Remote · Local LLM Deployment · Claude AI Agent Orchestration · Gemini AI Tools Ecosystem · Remote Worldwide.*

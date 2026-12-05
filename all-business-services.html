@@ -31,6 +31,7 @@
     name="twitter:description" />
   <meta content="https://thedigitalfuturist.com/assets/og-card.png" name="twitter:image" />
   <!-- Favicons -->
+  <!-- START:FAVICONS -->
   <link href="assets/favicon.ico" rel="icon" sizes="any" />
   <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
   <link href="assets/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
@@ -38,25 +39,47 @@
   <link href="assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
   <link href="site.webmanifest" rel="manifest" />
   <meta content="#000000" name="theme-color" />
+  <!-- END:FAVICONS -->
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": [
+        "CollectionPage",
+        "WebPage"
+      ],
       "@id": "https://thedigitalfuturist.com/all-business-services.html#webpage",
       "url": "https://thedigitalfuturist.com/all-business-services.html",
-      "name": "All Business Services - Business AI Transformation - Thomas Cherickal",
-      "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+      "name": "Business AI Services Catalog (16) | Thomas Cherickal",
+      "description": "Full catalogue of Business Business AI Transformation Services spanning Claude Agent Orchestration, Local LLMs, Business Workforce Training, and Sovereign.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-05",
       "isPartOf": {
         "@id": "https://thedigitalfuturist.com/#website"
       },
-      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://thedigitalfuturist.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://thedigitalfuturist.com/all-business-services.html#services-list"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://thedigitalfuturist.com/assets/og-card.png"
+      },
       "breadcrumb": {
         "@id": "https://thedigitalfuturist.com/all-business-services.html#breadcrumb"
       },
-      "dateModified": "2026-11-27"
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".section-sub",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -71,8 +94,197 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "All Business Services",
+          "name": "All AI Services",
           "item": "https://thedigitalfuturist.com/all-business-services.html"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://thedigitalfuturist.com/all-business-services.html#services-list",
+      "name": "16 Generative AI Transformation & Training Services",
+      "description": "Full catalogue of Business Business AI Transformation Services spanning Claude Agent Orchestration, Local LLMs, Business Workforce Training, and Sovereign.",
+      "numberOfItems": 16,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Generative AI Transformation",
+          "description": "Transition from one-off prompts to coordinated teams of Claude agents grounded in enterprise data with custom MCP servers.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-generative-ai-transformation.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Local LLMs & Cost Slashing",
+          "description": "Slash recurring API costs 60%-90% via private Ollama, vLLM, GGUF/AWQ quantization, and local model clusters.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-local-llms-cost-slashing.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Claude Agent Orchestration",
+          "description": "Architect orchestrator-worker swarms, parallel fan-out loops, human-in-the-loop gates, and dynamic model routing.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-claude-agents-orchestration.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Agentic Assistants Training",
+          "description": "Deploy open-weights Agentic Assistants agent loops with multi-turn tool calling, structured JSON schemas, and function-calling fine-tunes.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-agentic-assistants.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Workflow Automations",
+          "description": "End-to-end automation pipelines connecting CRM, databases, email, and LLM backends via Claude, Web APIs and open-source stacks.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-workflow-automations.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "AI Budget & Cost Control",
+          "description": "Implement hard budget limits, token caps, fallback models, semantic caching, and spend analytics dashboards.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-budget-cost-control.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "AI Developer Training",
+          "description": "Master Claude Code, agentic refactoring, test-driven prompt harnesses, and autonomous bug-hunting workflows.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-developer-training.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Advanced AI Agents",
+          "description": "Build long-horizon planning agents with persistent state, tree-of-thought exploration, and self-correcting execution.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-advanced-ai-agents.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Competitor Research & Intelligence",
+          "description": "Deploy autonomous competitive intelligence agents, automated pricing trackers, product teardown scrapers, and dynamic sales battlecards.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-competitor-research.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "AI Leads Magnet & Conversion Systems",
+          "description": "Convert anonymous traffic into sales-ready pipeline using conversational AI audit tools, waterfall firmographic enrichment, and autonomous CRM routing.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-assisted-leads-magnet.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "AI Second Brain",
+          "description": "Build a shared team knowledge vault in Markdown with automated capture, local-model tagging, and cited question answering.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-ai-second-brain.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Continuous Learning & Synthesis",
+          "description": "Establish continuous organizational learning loops, autonomous industry research synthesis, executive briefings, and automated institutional skill acquisition.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-continuous-learning.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Claude Research Training",
+          "description": "Train enterprise research teams to run citation-verified, multi-agent Claude research pipelines with MCP tool grounding and evaluation harnesses.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-claude-research-training.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Gemini Research Training",
+          "description": "Equip enterprise analysts to synthesize million-token corpora with Gemini Deep Research, context caching, and deterministic citation verification.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-gemini-research-training.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Knowledge Graphs",
+          "description": "Architect enterprise GraphRAG pipelines with Neo4j, ontology governance, entity resolution, and verifiable multi-hop reasoning.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-knowledge-graphs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Local AI for Sensitive Data",
+          "description": "Deploy zero-egress, air-gapped local LLM and PII redaction infrastructure for regulated healthcare, legal, and financial datasets.",
+          "url": "https://thedigitalfuturist.com/business-services/business-service-local-ai-for-sensitive-data.html"
+        }
+      ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://thedigitalfuturist.com/all-business-services.html#offers",
+      "name": "AI Training Flagship & Individual Service Picks (6-Tier PPP)",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://thedigitalfuturist.com/#person",
+        "name": "Thomas Cherickal",
+        "jobTitle": "Generative AI Consultant and The Digital Futurist",
+        "url": "https://thedigitalfuturist.com",
+        "description": "Thomas Cherickal - Generative AI Consultant and The Digital Futurist.",
+        "sameAs": [
+          "https://linkedin.com/in/thomascherickal",
+          "https://github.com/thomascherickal",
+          "https://x.com/thomazcherickal",
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
+        ]
+      },
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "AI Training Flagship Program (All 16 Modules, 2 Calendar Months)",
+          "price": "1000",
+          "priceCurrency": "USD",
+          "url": "https://thedigitalfuturist.com/training-pricing.html",
+          "description": "Tier 1 $1,000 / Tier 2 $750 / Tier 3 $500 / Tier 4 Startups $500 / Tier 5 Academia $250 / Tier 6 Custom. Covers up to 10 seats (+$100 per extra seat, max 20). $0 upfront, 10 equal 10% milestones."
+        },
+        {
+          "@type": "Offer",
+          "name": "Individual Service Pick (Any Single AI Service, 10 Calendar Days)",
+          "price": "100",
+          "priceCurrency": "USD",
+          "url": "https://thedigitalfuturist.com/training-pricing.html",
+          "description": "Tier 1 $100 / Tier 2 $75 / Tier 3 $50 / Tier 4 Startups $50 / Tier 5 Academia $25 / Tier 6 Custom. Covers up to 10 seats (+$100 per extra seat, max 20). $0 upfront, 10 equal 10% milestones."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/all-business-services.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many standalone AI services are included in the catalog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The catalog includes 16 standalone AI transformation and engineering training services covering Claude Agent Orchestration, Local LLMs, AI Budgets, Developer TDD, Knowledge Graphs, and Workflow Automations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are AI training services priced globally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All 16 services use 6-tier Purchasing Power Parity pricing across 195 countries: $100 / $75 / $50 / $50 / $25 / Custom USD per individual 10-day service pick, or $1,000 / $750 / $500 / $500 / $250 / Custom USD for the full 2-month Flagship."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What commercial guarantees protect every engagement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every engagement begins with $0 upfront, bills in 10 equal installments of 10% after completed milestones, includes the Walkaway Guarantee, and provides Zero Charge Training Materials under Apache 2.0 upon completion."
+          }
         }
       ]
     }
@@ -315,6 +527,57 @@
         <a class="btn btn-commission" href="#services-grid">Browse 16 AI Services ↓</a>
       </div>
     </section>
+    <div class="divider"></div>
+    <!-- UNIFIED 6-CARD SSOT GUARANTEES BANNER -->
+    <!--ssot:block.guarantees_banner-->
+    <section class="reveal" id="payment-structure" style="max-width:1380px;margin:2rem auto 2rem auto;padding:0 1.5rem;">
+      <div id="guarantee" style="background:#000000;border:2px solid var(--border-gold, #fbbf24);border-radius:var(--radius-lg, 16px);padding:2rem 2.25rem;box-shadow:0 0 35px rgba(251, 191, 36, 0.15);">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
+          <div>
+            <p class="section-label" style="color:var(--gold, #fbbf24);margin:0;">// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT &amp; TRAINING</p>
+            <h2 style="font-family:var(--font-display);font-size:clamp(1.45rem, 2.4vw, 1.95rem);font-weight:800;color:var(--text-primary);margin:0.35rem 0 0 0;">
+              Risk-Free Payment Structure: <span class="accent-gold">$0 Upfront &amp; Ten Milestone Installments</span>
+            </h2>
+          </div>
+          <a class="btn btn-outline" href="guarantees.html" style="min-height:44px;align-items:center;padding:0.6rem 1.4rem;font-size:0.9rem;border-color:var(--gold);color:var(--gold);">
+            Full Guarantee Terms &amp; Apache 2.0 Rights →
+          </a>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:1.25rem;">
+
+          <div style="background:#050811;border:1.5px solid rgba(251, 191, 36, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#fbbf24;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">Strictly $0 Upfront Deposit</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(56, 189, 248, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#38bdf8;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">10% in Ten Milestone Installments</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(52, 211, 153, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#34d399;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">Walkaway Guarantee (Zero Lock-In)</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(192, 132, 252, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#c084fc;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">Zero Charge Training Materials &amp; Apache 2.0 IP</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(244, 114, 182, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#f472b6;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">100% Test Coverage &amp; Sandbox Verification</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(0, 240, 255, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#00f0ff;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">195-Country 6-Tier Parity Pricing</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia &amp; Non-Profits, and Custom Relief) for both development and training.</p>
+          </div>
+
+        </div>
+      </div>
+    </section><!--/ssot-->
     <div class="divider"></div>
     <!-- BUSINESS SERVICES SECTION -->
     <section class="home-nav-section reveal" id="services-grid" style="padding: 3rem 1.5rem 4rem;">

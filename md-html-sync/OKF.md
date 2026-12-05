@@ -3,7 +3,7 @@ type: module
 title: "Markdown HTML Synchronization Root"
 description: "Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash cache) optimized for coding agents, LLM ingestion, and clean text diffs."
 tags: [md-html-sync, markdown-mirrors, llm-friendly, state-tracking]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Markdown HTML Synchronization Root
@@ -15,7 +15,7 @@ Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash c
 - **Path**: `/md-html-sync`
 - **Direct Files**: 15 (15 Markdown)
 - **Subdirectories**: 5
-- **Total Size**: 163.0 KB | **Text/Code Lines**: 3,245
+- **Total Size**: 176.1 KB | **Text/Code Lines**: 3,362
 - **Primary Workflow**: Run `python3 python/md_html_sync.py` only when preparing a commit (or automatically via `python/hooks/pre-commit`).
 
 ## Directory Role & Agent Invariants
@@ -38,18 +38,18 @@ Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash c
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
 | [`404.md`](404.md) | Markdown | 843 B / 19L | Heading: "404 - Context Window Exhausted"; 1 H2 section(s), 120 words |
-| [`all-business-services.md`](all-business-services.md) | Markdown | 6.2 KB / 145L | Heading: "Business AI"; 3 H2 section(s), 655 words |
+| [`all-business-services.md`](all-business-services.md) | Markdown | 7.7 KB / 173L | Heading: "Business AI"; 4 H2 section(s), 891 words |
 | [`articles.md`](articles.md) | Markdown | 15.9 KB / 284L | Heading: "Thomas Cherickal - Articles & Case Studies"; 15 H2 section(s), 1,881 words |
 | [`contact.md`](contact.md) | Markdown | 2.0 KB / 37L | Heading: "Thomas Cherickal - Start an AI Transformation"; 4 H2 section(s), 217 words |
-| [`development-pricing.md`](development-pricing.md) | Markdown | 8.8 KB / 179L | Heading: "Development Pricing: Python AI, Go Cloud & Rust Systems"; 7 H2 section(s), 1,444 words |
+| [`development-pricing.md`](development-pricing.md) | Markdown | 9.4 KB / 181L | Heading: "Development Pricing: Python AI, Go Cloud & Rust Systems"; 7 H2 section(s), 1,522 words |
 | [`expertise.md`](expertise.md) | Markdown | 5.4 KB / 129L | Heading: "Thomas Cherickal - Generative AI Architecture, AI Agent Mastery & Tech Stack"; 4 H2 section(s), 749 words |
-| [`faqs.md`](faqs.md) | Markdown | 67.7 KB / 1525L | Heading: "Thomas Cherickal - Frequently Asked Questions"; 2 H2 section(s), 9,514 words |
-| [`go-cloud-engineer.md`](go-cloud-engineer.md) | Markdown | 7.7 KB / 154L | Heading: "Go Cloud Engineer"; 6 H2 section(s), 1,072 words |
-| [`guarantees.md`](guarantees.md) | Markdown | 4.9 KB / 86L | Heading: "Trust Guarantees & Payment Structure"; 5 H2 section(s), 841 words |
-| [`home.md`](home.md) | Markdown | 9.0 KB / 149L | Heading: "Thomas Cherickal"; 10 H2 section(s), 930 words |
-| [`parity-pricing.md`](parity-pricing.md) | Markdown | 4.2 KB / 49L | Heading: "Country-Wise Parity Pricing (195 Countries)"; 7 H2 section(s), 591 words |
-| [`python-ai-engineer.md`](python-ai-engineer.md) | Markdown | 8.3 KB / 159L | Heading: "Python AI Engineer"; 6 H2 section(s), 1,145 words |
-| [`rust-systems-engineer.md`](rust-systems-engineer.md) | Markdown | 7.7 KB / 153L | Heading: "Rust Systems Engineer"; 6 H2 section(s), 1,086 words |
+| [`faqs.md`](faqs.md) | Markdown | 68.1 KB / 1526L | Heading: "Thomas Cherickal - Frequently Asked Questions"; 2 H2 section(s), 9,568 words |
+| [`go-cloud-engineer.md`](go-cloud-engineer.md) | Markdown | 9.0 KB / 177L | Heading: "Go Cloud Engineer"; 7 H2 section(s), 1,269 words |
+| [`guarantees.md`](guarantees.md) | Markdown | 7.5 KB / 85L | Heading: "Trust Guarantees & Payment Structure"; 6 H2 section(s), 1,143 words |
+| [`home.md`](home.md) | Markdown | 10.3 KB / 165L | Heading: "Thomas Cherickal"; 13 H2 section(s), 1,102 words |
+| [`parity-pricing.md`](parity-pricing.md) | Markdown | 7.1 KB / 48L | Heading: "Country-Wise Parity Pricing (195 Countries)"; 7 H2 section(s), 691 words |
+| [`python-ai-engineer.md`](python-ai-engineer.md) | Markdown | 9.5 KB / 180L | Heading: "Python AI Engineer"; 7 H2 section(s), 1,338 words |
+| [`rust-systems-engineer.md`](rust-systems-engineer.md) | Markdown | 9.2 KB / 181L | Heading: "Rust Systems Engineer"; 7 H2 section(s), 1,322 words |
 | [`training-pricing.md`](training-pricing.md) | Markdown | 2.7 KB / 53L | Heading: "Thomas Cherickal - Generative AI Packages & Transparent Pricing"; 5 H2 section(s), 363 words |
 | [`writing.md`](writing.md) | Markdown | 11.7 KB / 124L | Heading: "Thomas Cherickal - Publications & Long-Form Works"; 3 H2 section(s), 1,168 words |
 

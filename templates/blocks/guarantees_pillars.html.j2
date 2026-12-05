@@ -1,0 +1,5 @@
+      <ol style="line-height:1.8;padding-left:1.4rem;color:var(--text-secondary);font-size:calc(0.96rem + 3px);">
+{% for p in data['guarantees']['trust_pillars'] %}
+        <li><strong>{{ p.title | e }}:</strong> {{ p.description | e }}</li>
+{% endfor %}
+      </ol>

@@ -32,6 +32,7 @@
     name="twitter:description" />
   <meta content="https://thedigitalfuturist.com/assets/og-card.png" name="twitter:image" />
   <!-- Favicon & Icons -->
+  <!-- START:FAVICONS -->
   <link href="../assets/favicon.ico" rel="icon" sizes="any" />
   <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
   <link href="../assets/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
@@ -39,6 +40,7 @@
   <link href="../assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
   <link href="../site.webmanifest" rel="manifest" />
   <meta content="#000000" name="theme-color" />
+  <!-- END:FAVICONS -->
   <link rel="stylesheet" href="../css/fonts.css" />
   <link rel="stylesheet" href="../css/styles.css" />
   <link rel="stylesheet" href="../css/background.css" />
@@ -205,154 +207,6 @@
 }
   </script>
   <link href="../css/responsive.css" rel="stylesheet" />
-
-  <style>
-    /* Mobile-first enhancements for pricing tier pages */
-    @media (max-width: 768px) {
-      .pricing-hero-offers {
-        padding: 0 0.5rem;
-      }
-
-      .pricing-hero-offers>div {
-        padding: 0.85rem 0.9rem !important;
-        font-size: 0.88rem !important;
-        line-height: 1.5 !important;
-      }
-
-      .pricing-hero-offers>div>div:first-child {
-        margin-bottom: 0.4rem;
-      }
-
-      .prominent-guarantee-grid {
-        grid-template-columns: 1fr !important;
-        padding: 1.15rem 1rem !important;
-        gap: 1.25rem !important;
-      }
-
-      .tier-banner-box {
-        padding: 1.25rem 1rem !important;
-      }
-
-      .tier-cta-box {
-        padding: 1.5rem 1rem !important;
-      }
-
-      .calc-tier-grid {
-        grid-template-columns: 1fr !important;
-      }
-
-      .calc-summary-row {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        gap: 0.5rem;
-        padding: 0.5rem 0 !important;
-        font-size: 0.84rem !important;
-      }
-
-      .calc-summary-label {
-        font-size: 0.78rem !important;
-      }
-
-      .calc-summary-value {
-        font-size: 0.84rem !important;
-      }
-
-      .calc-price-display {
-        font-size: 1.85rem !important;
-      }
-
-      .parity-calc-card {
-        padding: 1.25rem 0.85rem !important;
-      }
-    }
-  </style>
-
-
-  <style>
-    /* Highly prominent ultra-vibrant highlight styling for the currently selected pricing tier */
-    .parity-tier-card.tier-current-selected {
-      position: relative;
-      transform: translateY(-12px) scale(1.035);
-      z-index: 20;
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .parity-card-t1.tier-current-selected {
-      border: 4px solid #38bdf8 !important;
-      background: linear-gradient(160deg, rgba(56, 189, 248, 0.22) 0%, rgba(14, 165, 233, 0.12) 35%, rgba(10, 16, 31, 0.98) 100%) !important;
-      box-shadow: 0 0 60px rgba(56, 189, 248, 0.9), 0 0 120px rgba(56, 189, 248, 0.5), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
-    }
-
-    .parity-card-t2.tier-current-selected {
-      border: 4px solid #fbbf24 !important;
-      background: linear-gradient(160deg, rgba(251, 191, 36, 0.24) 0%, rgba(217, 119, 6, 0.14) 35%, rgba(18, 14, 8, 0.98) 100%) !important;
-      box-shadow: 0 0 60px rgba(251, 191, 36, 0.95), 0 0 120px rgba(251, 191, 36, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
-    }
-
-    .parity-card-t3.tier-current-selected {
-      border: 4px solid #34d399 !important;
-      background: linear-gradient(160deg, rgba(52, 211, 153, 0.24) 0%, rgba(16, 185, 129, 0.14) 35%, rgba(6, 20, 15, 0.98) 100%) !important;
-      box-shadow: 0 0 60px rgba(52, 211, 153, 0.95), 0 0 120px rgba(52, 211, 153, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
-    }
-
-    .parity-card-t4.tier-current-selected {
-      border: 4px solid #f472b6 !important;
-      background: linear-gradient(160deg, rgba(244, 114, 182, 0.24) 0%, rgba(236, 72, 153, 0.14) 35%, rgba(24, 8, 18, 0.98) 100%) !important;
-      box-shadow: 0 0 60px rgba(244, 114, 182, 0.95), 0 0 120px rgba(244, 114, 182, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
-    }
-
-    .parity-card-t5.tier-current-selected {
-      border: 4px solid #c084fc !important;
-      background: linear-gradient(160deg, rgba(192, 132, 252, 0.24) 0%, rgba(168, 85, 247, 0.14) 35%, rgba(18, 8, 28, 0.98) 100%) !important;
-      box-shadow: 0 0 60px rgba(192, 132, 252, 0.95), 0 0 120px rgba(192, 132, 252, 0.55), 0 0 20px rgba(255, 255, 255, 0.4) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
-    }
-
-    .parity-card-t6.tier-current-selected {
-      border: 4px solid #00f0ff !important;
-      background: linear-gradient(160deg, rgba(0, 240, 255, 0.25) 0%, rgba(6, 182, 212, 0.14) 35%, rgba(4, 18, 26, 0.98) 100%) !important;
-      box-shadow: 0 0 65px rgba(0, 240, 255, 1), 0 0 130px rgba(0, 240, 255, 0.6), 0 0 25px rgba(255, 255, 255, 0.5) inset, 0 25px 50px rgba(0, 0, 0, 0.95) !important;
-    }
-
-    .tier-current-selected-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.45rem 1.1rem;
-      border-radius: 999px;
-      font-family: var(--font-mono, monospace);
-      font-size: 0.82rem;
-      font-weight: 900;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 0.9rem;
-      box-shadow: 0 0 25px currentColor;
-      animation: pulseGlow 1.8s infinite ease-in-out;
-    }
-
-    @keyframes pulseGlow {
-
-      0%,
-      100% {
-        opacity: 1;
-        transform: scale(1);
-        filter: brightness(1.1);
-      }
-
-      50% {
-        opacity: 0.9;
-        transform: scale(1.05);
-        filter: brightness(1.35);
-      }
-    }
-
-    /* Vibrant active state on quick-select parity buttons */
-    .calc-tier-btn.active {
-      transform: translateY(-2px) scale(1.02);
-      border-width: 2.5px !important;
-      box-shadow: 0 0 24px rgba(251, 191, 36, 0.65), 0 0 8px #fbbf24 inset !important;
-    }
-  </style>
 
 </head>
 
@@ -564,70 +418,6 @@
   <a aria-label="Back to top" class="back-top" href="#top" id="backTop" title="Back to top">↑</a>
   <main id="main">
 
-
-    <!-- PAYMENT STRUCTURE & ZERO-RISK GUARANTEES BANNER -->
-    <section class="reveal" id="payment-structure"
-      style="max-width:1380px;margin:2.5rem auto 1.5rem auto;padding:0 1.5rem;">
-      <div class="tier-banner-box"
-        style="background:linear-gradient(145deg, rgba(12, 17, 29, 0.95) 0%, rgba(15, 23, 42, 0.9) 100%);border:2px solid var(--border-gold, #fbbf24);border-radius:var(--radius-lg);padding:2rem 2.25rem;box-shadow:0 0 35px rgba(251, 191, 36, 0.15);">
-        <div
-          style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
-          <div>
-            <p class="section-label" style="color:var(--gold, #fbbf24);margin:0;">// COMMERCIAL TRUST ARCHITECTURE</p>
-            <h2
-              style="font-family:var(--font-display);font-size:clamp(1.5rem, 2.5vw, 2rem);font-weight:800;color:var(--text-primary);margin:0.35rem 0 0 0;">
-              Risk-Free Payment Structure: <span class="accent-gold">$0 Upfront &amp; Ten Milestone Installments</span>
-            </h2>
-          </div>
-          <a class="btn btn-outline" href="../guarantees.html"
-            style="min-height:44px;align-items:center;padding:0.6rem 1.4rem;font-size:0.9rem;border-color:var(--gold);color:var(--gold);">
-            Full Guarantee Terms &amp; Apache 2.0 Rights →
-          </a>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:1.5rem;">
-          <div
-            style="background:rgba(255, 255, 255, 0.02);border:1px solid rgba(251, 191, 36, 0.2);border-radius:var(--radius);padding:1.25rem;">
-            <h3 style="color:var(--gold);font-size:1.1rem;margin-top:0;margin-bottom:0.4rem;">Strictly $0 Upfront
-              Deposit</h3>
-            <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.6;margin:0;">
-              Zero advance payment or deposit required before commencing technical discovery and training. You never pay
-              a single cent before experiencing live technical progress.
-            </p>
-          </div>
-          <div
-            style="background:rgba(255, 255, 255, 0.02);border:1px solid rgba(56, 189, 248, 0.2);border-radius:var(--radius);padding:1.25rem;">
-            <h3 style="color:var(--cyan);font-size:1.1rem;margin-top:0;margin-bottom:0.4rem;">10% in Ten Milestone
-              Installments</h3>
-            <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.6;margin:0;">
-              Invoiced in ten equal installments (10% each) due strictly after completed milestone blocks of training
-              progress. You verify working agents and code before every payment.
-            </p>
-          </div>
-          <div
-            style="background:rgba(255, 255, 255, 0.02);border:1px solid rgba(192, 132, 252, 0.2);border-radius:var(--radius);padding:1.25rem;">
-            <h3 style="color:var(--purple, #c084fc);font-size:1.1rem;margin-top:0;margin-bottom:0.4rem;">Zero Charge
-              Training Materials</h3>
-            <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.6;margin:0;">
-              Zero charge for training materials: All training materials will be provided to the client with an Apache
-              2.0 license for internal use, commercial use, or even resale which requires attribution and keeping the
-              licence and notice files. The Apache 2.0 licence is granted only when the full programme or service is
-              completed, and is not granted if the client walks away at any stage.
-            </p>
-          </div>
-          <div
-            style="background:rgba(255, 255, 255, 0.02);border:1px solid rgba(52, 211, 153, 0.2);border-radius:var(--radius);padding:1.25rem;">
-            <h3 style="color:#34d399;font-size:1.1rem;margin-top:0;margin-bottom:0.4rem;">Walkaway Guarantee &amp;
-              Apache 2.0</h3>
-            <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.6;margin:0;">
-              Walk away owing nothing if not satisfied after the first milestone training phase. All high-quality
-              training materials, guides, and custom client code are licensed under Apache 2.0 (commercial use, resale,
-              and relicensing permitted with attribution).
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- PARITY PRICING CALCULATOR SECTION (TOP OF PAGE WIDGET) -->
     <section class="reveal parity-tiers-section" id="parity-tiers">
       <div style="text-align:center;max-width:880px;margin:0 auto;">
@@ -657,6 +447,15 @@
               <div class="parity-rate-sub" style="color:#7dd3fc;">
                 0% DISCOUNT · BASELINE MULTIPLIER: 1.0X
               </div>
+<div class="parity-ssot-rates" style="margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.2);font-family:var(--font-mono);font-size:0.78rem;">
+<span style="color:#ffffff;"><strong>Flagship:</strong> <!--ssot:fmt.tier_price(flagship-business-training:1)-->$1,000<!--/ssot--> USD</span>
+<span style="color:#38bdf8;"><strong>Pick:</strong> <!--ssot:fmt.tier_price(individual-service-business:1)-->$100<!--/ssot--> USD</span>
+</div>
+<div class="parity-dev-min-rates" style="margin-top:0.45rem;display:flex;flex-direction:column;gap:0.25rem;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,0,0,0.55);border:1px solid rgba(56,189,248,0.26);font-family:var(--font-mono);font-size:0.74rem;text-align:left;">
+<div style="display:flex;justify-content:space-between;"><span style="color:#38bdf8;"><strong>Python Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(python-ai:1)-->$8,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#34d399;"><strong>Go Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(go-cloud:1)-->$10,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#f472b6;"><strong>Rust Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(rust-systems:1)-->$12,000<!--/ssot--> USD</span></div>
+</div>
             </div>
             <div class="parity-section-title">Examples of Examples of Qualifying Geographies &amp; Cohorts</div>
             <div class="parity-countries-tag">
@@ -691,6 +490,15 @@
               <div class="parity-rate-sub" style="color:#fde68a;">
                 75% BASE RATE · BASELINE MULTIPLIER: 0.75X
               </div>
+<div class="parity-ssot-rates" style="margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.2);font-family:var(--font-mono);font-size:0.78rem;">
+<span style="color:#ffffff;"><strong>Flagship:</strong> <!--ssot:fmt.tier_price(flagship-business-training:2)-->$750<!--/ssot--> USD</span>
+<span style="color:#fbbf24;"><strong>Pick:</strong> <!--ssot:fmt.tier_price(individual-service-business:2)-->$75<!--/ssot--> USD</span>
+</div>
+<div class="parity-dev-min-rates" style="margin-top:0.45rem;display:flex;flex-direction:column;gap:0.25rem;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,0,0,0.55);border:1px solid rgba(251,191,36,0.26);font-family:var(--font-mono);font-size:0.74rem;text-align:left;">
+<div style="display:flex;justify-content:space-between;"><span style="color:#38bdf8;"><strong>Python Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(python-ai:2)-->$6,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#34d399;"><strong>Go Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(go-cloud:2)-->$7,500<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#f472b6;"><strong>Rust Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(rust-systems:2)-->$9,000<!--/ssot--> USD</span></div>
+</div>
             </div>
             <div class="parity-section-title">Examples of Examples of Qualifying Geographies &amp; Cohorts</div>
             <div class="parity-countries-tag">
@@ -721,6 +529,15 @@
               <div class="parity-rate-sub" style="color:#a7f3d0;">
                 50% BASE RATE · BASELINE MULTIPLIER: 0.50X
               </div>
+<div class="parity-ssot-rates" style="margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.2);font-family:var(--font-mono);font-size:0.78rem;">
+<span style="color:#ffffff;"><strong>Flagship:</strong> <!--ssot:fmt.tier_price(flagship-business-training:3)-->$500<!--/ssot--> USD</span>
+<span style="color:#34d399;"><strong>Pick:</strong> <!--ssot:fmt.tier_price(individual-service-business:3)-->$50<!--/ssot--> USD</span>
+</div>
+<div class="parity-dev-min-rates" style="margin-top:0.45rem;display:flex;flex-direction:column;gap:0.25rem;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,0,0,0.55);border:1px solid rgba(52,211,153,0.26);font-family:var(--font-mono);font-size:0.74rem;text-align:left;">
+<div style="display:flex;justify-content:space-between;"><span style="color:#38bdf8;"><strong>Python Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(python-ai:3)-->$4,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#34d399;"><strong>Go Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(go-cloud:3)-->$5,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#f472b6;"><strong>Rust Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(rust-systems:3)-->$6,000<!--/ssot--> USD</span></div>
+</div>
             </div>
             <div class="parity-section-title">Examples of Examples of Qualifying Geographies &amp; Cohorts</div>
             <div class="parity-countries-tag">
@@ -752,6 +569,15 @@
               <div class="parity-rate-sub" style="color:#fbcfe8;">
                 FLAT 50% OFF ALL PACKAGES · MULTIPLIER: 0.50X
               </div>
+<div class="parity-ssot-rates" style="margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(244,114,182,0.08);border:1px solid rgba(244,114,182,0.2);font-family:var(--font-mono);font-size:0.78rem;">
+<span style="color:#ffffff;"><strong>Flagship:</strong> <!--ssot:fmt.tier_price(flagship-business-training:4)-->$500<!--/ssot--> USD</span>
+<span style="color:#f472b6;"><strong>Pick:</strong> <!--ssot:fmt.tier_price(individual-service-business:4)-->$50<!--/ssot--> USD</span>
+</div>
+<div class="parity-dev-min-rates" style="margin-top:0.45rem;display:flex;flex-direction:column;gap:0.25rem;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,0,0,0.55);border:1px solid rgba(244,114,182,0.26);font-family:var(--font-mono);font-size:0.74rem;text-align:left;">
+<div style="display:flex;justify-content:space-between;"><span style="color:#38bdf8;"><strong>Python Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(python-ai:4)-->$4,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#34d399;"><strong>Go Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(go-cloud:4)-->$5,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#f472b6;"><strong>Rust Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(rust-systems:4)-->$6,000<!--/ssot--> USD</span></div>
+</div>
             </div>
             <div class="parity-section-title">Qualifying Organizations &amp; Cohorts</div>
             <div class="parity-countries-tag">
@@ -785,6 +611,15 @@
               <div class="parity-rate-sub" style="color:#e9d5ff;">
                 25% BASE RATE · BASELINE MULTIPLIER: 0.25X
               </div>
+<div class="parity-ssot-rates" style="margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(192,132,252,0.08);border:1px solid rgba(192,132,252,0.2);font-family:var(--font-mono);font-size:0.78rem;">
+<span style="color:#ffffff;"><strong>Flagship:</strong> <!--ssot:fmt.tier_price(flagship-business-training:5)-->$250<!--/ssot--> USD</span>
+<span style="color:#c084fc;"><strong>Pick:</strong> <!--ssot:fmt.tier_price(individual-service-business:5)-->$25<!--/ssot--> USD</span>
+</div>
+<div class="parity-dev-min-rates" style="margin-top:0.45rem;display:flex;flex-direction:column;gap:0.25rem;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,0,0,0.55);border:1px solid rgba(192,132,252,0.26);font-family:var(--font-mono);font-size:0.74rem;text-align:left;">
+<div style="display:flex;justify-content:space-between;"><span style="color:#38bdf8;"><strong>Python Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(python-ai:5)-->$2,000<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#34d399;"><strong>Go Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(go-cloud:5)-->$2,500<!--/ssot--> USD</span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#f472b6;"><strong>Rust Project:</strong></span><span style="color:#f8fafc;">From <!--ssot:fmt.dev_min_tier_price(rust-systems:5)-->$3,000<!--/ssot--> USD</span></div>
+</div>
             </div>
             <div class="parity-section-title">Qualifying Organizations &amp; Cohorts</div>
             <div class="parity-countries-tag">
@@ -820,6 +655,15 @@
               <div class="parity-rate-sub" style="color:#7dd3fc;">
                 MICRO-RATES &amp; UP TO 90%+ SUBSIDIZED RELIEF
               </div>
+<div class="parity-ssot-rates" style="margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,240,255,0.08);border:1px solid rgba(0,240,255,0.2);font-family:var(--font-mono);font-size:0.78rem;">
+<span style="color:#ffffff;"><strong>Flagship:</strong> <!--ssot:fmt.tier_price(flagship-business-training:6)-->Custom<!--/ssot--></span>
+<span style="color:#00f0ff;"><strong>Pick:</strong> <!--ssot:fmt.tier_price(individual-service-business:6)-->Custom<!--/ssot--></span>
+</div>
+<div class="parity-dev-min-rates" style="margin-top:0.45rem;display:flex;flex-direction:column;gap:0.25rem;padding:0.45rem 0.75rem;border-radius:6px;background:rgba(0,0,0,0.55);border:1px solid rgba(0,240,255,0.26);font-family:var(--font-mono);font-size:0.74rem;text-align:left;">
+<div style="display:flex;justify-content:space-between;"><span style="color:#38bdf8;"><strong>Python Project:</strong></span><span style="color:#f8fafc;"><!--ssot:fmt.dev_min_tier_price(python-ai:6)-->Custom<!--/ssot--></span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#34d399;"><strong>Go Project:</strong></span><span style="color:#f8fafc;"><!--ssot:fmt.dev_min_tier_price(go-cloud:6)-->Custom<!--/ssot--></span></div>
+<div style="display:flex;justify-content:space-between;"><span style="color:#f472b6;"><strong>Rust Project:</strong></span><span style="color:#f8fafc;"><!--ssot:fmt.dev_min_tier_price(rust-systems:6)-->Custom<!--/ssot--></span></div>
+</div>
             </div>
             <div class="parity-section-title">Qualifying Beneficiaries &amp; Cohorts</div>
             <div class="parity-countries-tag">
@@ -843,6 +687,57 @@
         style="text-align:center;font-size:0.85rem;color:var(--text-muted);margin-top:1.5rem;">Classification: World
         Bank FY2027, effective 1 July 2026.</p>
     </section>
+
+    <!-- UNIFIED 6-CARD SSOT GUARANTEES BANNER -->
+    <!--ssot:block.guarantees_banner-->
+    <section class="reveal" id="payment-structure" style="max-width:1380px;margin:2rem auto 2rem auto;padding:0 1.5rem;">
+      <div id="guarantee" style="background:#000000;border:2px solid var(--border-gold, #fbbf24);border-radius:var(--radius-lg, 16px);padding:2rem 2.25rem;box-shadow:0 0 35px rgba(251, 191, 36, 0.15);">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
+          <div>
+            <p class="section-label" style="color:var(--gold, #fbbf24);margin:0;">// COMMERCIAL TRUST ARCHITECTURE · DEVELOPMENT &amp; TRAINING</p>
+            <h2 style="font-family:var(--font-display);font-size:clamp(1.45rem, 2.4vw, 1.95rem);font-weight:800;color:var(--text-primary);margin:0.35rem 0 0 0;">
+              Risk-Free Payment Structure: <span class="accent-gold">$0 Upfront &amp; Ten Milestone Installments</span>
+            </h2>
+          </div>
+          <a class="btn btn-outline" href="../guarantees.html" style="min-height:44px;align-items:center;padding:0.6rem 1.4rem;font-size:0.9rem;border-color:var(--gold);color:var(--gold);">
+            Full Guarantee Terms &amp; Apache 2.0 Rights →
+          </a>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:1.25rem;">
+
+          <div style="background:#050811;border:1.5px solid rgba(251, 191, 36, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#fbbf24;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">Strictly $0 Upfront Deposit</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Zero advance payment, registration fee, or retainer deposit before commencing any AI Training cohort or Software Development project. You never pay a cent before inspecting real progress.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(56, 189, 248, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#38bdf8;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">10% in Ten Milestone Installments</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Every AI Training program and Python, Go, or Rust development build is billed in ten equal installments of 10% each, due strictly after you inspect and approve each completed milestone.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(52, 211, 153, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#34d399;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">Walkaway Guarantee (Zero Lock-In)</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Walk away during or at the end of the first milestone owing $0. Walk away after any later milestone owing nothing further beyond milestones already completed, with zero cancellation penalties.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(192, 132, 252, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#c084fc;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">Zero Charge Training Materials &amp; Apache 2.0 IP</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">All custom production source code and Zero Charge Training Materials transfer with full commercial and resale rights under Apache 2.0 (attribution and license/notice retention) strictly upon full completion; never granted if the client walks away early.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(244, 114, 182, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#f472b6;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">100% Test Coverage &amp; Sandbox Verification</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Software development deliverables ship as modular, strictly typed codebases with 100% automated CI test coverage, and every AI training workflow and agent loop is executed in live sandboxes.</p>
+          </div>
+
+          <div style="background:#050811;border:1.5px solid rgba(0, 240, 255, 0.35);border-radius:var(--radius, 12px);padding:1.25rem;">
+            <h3 style="color:#00f0ff;font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">195-Country 6-Tier Parity Pricing</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 global tiers (100%, 75%, 50%, 50% Startups, 25% Academia &amp; Non-Profits, and Custom Relief) for both development and training.</p>
+          </div>
+
+        </div>
+      </div>
+    </section><!--/ssot-->
 
     <section class="reveal parity-calc-section" id="parity-calculator">
       <div class="parity-calc-card">
@@ -1742,63 +1637,6 @@
       </div>
     </section>
 
-    <!-- COMMERCIAL GUARANTEES STRIP -->
-    <section class="reveal" id="guarantee" style="max-width:1380px;margin:0 auto 3.5rem auto;padding:0 1.5rem;">
-      <div
-        style="background:linear-gradient(145deg, rgba(255, 255, 255, 0.03) 0%, rgba(10, 15, 28, 0.9) 100%);border:1px solid rgba(255, 255, 255, 0.1);border-radius:var(--radius-lg);padding:2.5rem 2rem;box-shadow:0 10px 30px rgba(0,0,0,0.6);">
-        <div style="text-align:center;margin-bottom:2rem;">
-          <p class="section-label">// COMMERCIAL INTEGRITY</p>
-          <h2
-            style="font-family:var(--font-display);font-size:clamp(1.5rem, 3vw, 2rem);font-weight:800;color:var(--text-primary);margin-top:0.35rem;">
-            Foundational <span class="accent-gold">Guarantees</span> on Every Engagement
-          </h2>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:1.75rem;">
-          <div style="display:flex;gap:1rem;align-items:flex-start;">
-            <div style="font-size:1.8rem;line-height:1;"></div>
-            <div>
-              <h3 style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:0.3rem;">
-                Sandbox-Verified Demonstrations</h3>
-              <p style="font-size:calc(0.86rem + 3px);color:var(--text-muted);line-height:1.6;">Every delivered AI
-                workflow demo,
-                explainer script, and agent loop is executed and verified in live sandbox training environments.</p>
-            </div>
-          </div>
-          <div style="display:flex;gap:1rem;align-items:flex-start;">
-            <div style="font-size:1.8rem;line-height:1;"></div>
-            <div>
-              <h3 style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:0.3rem;">Infinite
-                Revisions</h3>
-              <p style="font-size:calc(0.86rem + 3px);color:var(--text-muted);line-height:1.6;">Continuous iteration on
-                architecture
-                roadmaps, training syllabi, and deliverables until your team is fully satisfied.</p>
-            </div>
-          </div>
-          <div style="display:flex;gap:1rem;align-items:flex-start;">
-            <div style="font-size:1.8rem;line-height:1;"></div>
-            <div>
-              <h3 style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:0.3rem;">Equal-Weight
-                Milestones</h3>
-              <p style="font-size:calc(0.86rem + 3px);color:var(--text-muted);line-height:1.6;">Payments handled
-                transparently by
-                milestone with equal weightage across all delivery phases.</p>
-            </div>
-          </div>
-          <div style="display:flex;gap:1rem;align-items:flex-start;">
-            <div style="font-size:1.8rem;line-height:1;"></div>
-            <div>
-              <h3 style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:0.3rem;">Complete
-                Training &amp; Guide IP
-                Transfer</h3>
-              <p style="font-size:calc(0.86rem + 3px);color:var(--text-muted);line-height:1.6;">You retain 100%
-                intellectual
-                property, guide ownership, sample projects, and training assets upon milestone completion.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 6 PARITY PRICING TIERS EXPLAINED (3 CARDS PER ROW ON DESKTOP) -->
 
 
@@ -2001,17 +1839,6 @@
             </table>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ZERO CHARGE TRAINING MATERIALS POLICY -->
-    <section class="reveal" style="max-width:1150px;margin:0 auto 2.5rem auto;padding:0 1.5rem;">
-      <div style="background:rgba(13, 19, 33, 0.85);border:1px solid rgba(56, 189, 248, 0.28);border-left:3px solid var(--gold);border-radius:var(--radius-lg);padding:1.75rem 2rem;">
-        <p class="section-label" style="margin-bottom:0.4rem;">// TRAINING MATERIALS &amp; APACHE 2.0 LICENSING</p>
-        <h2 style="font-size:1.35rem;font-weight:800;color:var(--text-primary);margin:0 0 0.65rem 0;">Zero Charge Training Materials</h2>
-        <p style="font-size:calc(0.92rem + 2px);color:var(--text-muted);line-height:1.7;margin:0;">
-          All high-quality training materials, curriculum guides, architectural blueprints, and custom client code are provided at strictly $0 additional charge upon milestone completion and licensed under the <strong style="color:var(--text-primary);">Apache 2.0 license</strong> for commercial deployment, internal reuse, and adaptation. Training materials are not provided if the training ends early.
-        </p>
       </div>
     </section>
 

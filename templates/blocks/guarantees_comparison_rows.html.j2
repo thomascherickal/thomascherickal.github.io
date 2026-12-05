@@ -1,0 +1,7 @@
+{% for row in data['guarantees']['agency_comparison'] %}
+              <tr>
+                <td><strong>{{ row.criterion | e }}</strong></td>
+                <td>{{ row.typical_agency | e }}</td>
+                <td>{{ row.our_guarantee | e }}</td>
+              </tr>
+{% endfor %}

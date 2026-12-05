@@ -3,7 +3,7 @@ type: dataset
 title: "Agentic AI Systems Visual Assets"
 description: "Compressed architecture visuals supporting Agentic Assistants and persistent-memory agentic systems service pages."
 tags: [assets, agentic-systems, diagrams]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Agentic AI Systems Visual Assets

@@ -4,23 +4,29 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html",
         "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html",
-        "name": "Google Gemini 101: Frontier Multimodal Architecture | Thomas Cherickal"
+        "name": "Google Gemini Engineering Guide | Thomas Cherickal"
       },
-      "headline": "Google Gemini 101: Frontier Multimodal Architecture",
+      "headline": "Google Gemini: Frontier Multimodal Architecture",
       "description": "A complete architectural overview of Google Gemini's native multimodal design, ultra-long context windows, mixture-of-experts scaling, and developer ecosystem.",
       "image": [
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-21T00:00:00+05:30",
-      "dateModified": "2026-11-21T00:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2270,
+      "timeRequired": "PT11M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -52,15 +59,109 @@
           "height": 256
         }
       },
-      "articleSection": "Generative AI",
+      "articleSection": "Google Gemini",
       "keywords": [
-        "Google Gemini 101",
+        "Google Gemini",
         "Multimodal Architecture",
         "Long Context Window",
         "Mixture of Experts",
         "Gemini Ecosystem",
         "Context Caching"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Google Gemini"
+        },
+        {
+          "@type": "Thing",
+          "name": "Multimodal Architecture"
+        },
+        {
+          "@type": "Thing",
+          "name": "Long Context Window"
+        },
+        {
+          "@type": "Thing",
+          "name": "Mixture of Experts"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gemini Ecosystem"
+        },
+        {
+          "@type": "Thing",
+          "name": "Context Caching"
+        }
+      ],
+      "teaches": [
+        "Contents",
+        "What Native Multimodality Means in Practice",
+        "Ultra-Long Context Windows and Context Caching",
+        "How Mixture-of-Experts Scaling Delivers Both Speed and Depth",
+        "Navigating the Gemini Developer Ecosystem",
+        "A Practical Checklist for Starting Your First Gemini Project"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Contents",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "What Native Multimodality Means in Practice",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Ultra-Long Context Windows and Context Caching",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "How Mixture-of-Experts Scaling Delivers Both Speed and Depth",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Navigating the Gemini Developer Ecosystem",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "A Practical Checklist for Starting Your First Gemini Project",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Common Architectural Mistakes When Adopting Gemini",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Stateful Interactions API, Grounding, and Live Streaming",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Comparing Gemini API Surfaces and Caching Modes",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Practical Questions When Starting With Gemini",
+          "url": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -75,14 +176,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Gemini",
-          "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+          "name": "Gemini Training",
+          "item": "https://thedigitalfuturist.com/gemini-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Google Gemini 101",
+          "name": "Google Gemini",
           "item": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/gemini-training/google-gemini-101.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Google Gemini engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A complete architectural overview of Google Gemini's native multimodal design, ultra-long context windows, mixture-of-experts scaling, and developer ecosystem. Key architectural sections covered include: Contents, What Native Multimodality Means in Practice, Ultra-Long Context Windows and Context Caching, How Mixture-of-Experts Scaling Delivers Both Speed and Depth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Google Gemini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Google Gemini workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Google Gemini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Google Gemini is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

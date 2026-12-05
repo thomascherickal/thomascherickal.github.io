@@ -4,14 +4,15 @@
     {
       "@type": [
         "TechArticle",
-        "Article"
+        "Article",
+        "LearningResource"
       ],
       "@id": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#article",
       "isPartOf": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html",
         "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html",
-        "name": "Claude Artifacts: Interactive Code, Diagrams &amp; Live Previews | Thomas Cherickal"
+        "name": "Claude Artifacts Engineering Guide | Thomas Cherickal"
       },
       "headline": "Claude Artifacts: Interactive Code, Diagrams & Live Previews",
       "description": "Learn how Claude Artifacts turns static chat responses into live React components, HTML widgets, SVG diagrams, and AI-powered interactive tools.",
@@ -19,8 +20,13 @@
         "https://thedigitalfuturist.com/assets/og-card.png"
       ],
       "datePublished": "2026-11-13T00:00:00+05:30",
-      "dateModified": "2026-11-21T12:00:00+05:30",
+      "dateModified": "2026-12-05",
       "inLanguage": "en-US",
+      "wordCount": 2665,
+      "timeRequired": "PT13M",
+      "proficiencyLevel": "Expert",
+      "educationalLevel": "Professional",
+      "learningResourceType": "Technical Engineering Guide",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html"
@@ -36,7 +42,8 @@
           "https://linkedin.com/in/thomascherickal",
           "https://github.com/thomascherickal",
           "https://x.com/thomazcherickal",
-          "https://dev.to/thomascherickal"
+          "https://dev.to/thomascherickal",
+          "https://hackernoon.com/u/thomascherickal"
         ]
       },
       "publisher": {
@@ -59,7 +66,97 @@
         "Live Previews",
         "Interactive SVG",
         "Embedded AI Q&A"
-      ]
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude Artifacts"
+        },
+        {
+          "@type": "Thing",
+          "name": "React Prototyping"
+        },
+        {
+          "@type": "Thing",
+          "name": "Live Previews"
+        },
+        {
+          "@type": "Thing",
+          "name": "Interactive SVG"
+        },
+        {
+          "@type": "Thing",
+          "name": "Embedded AI Q&A"
+        }
+      ],
+      "teaches": [
+        "Table of Contents",
+        "What Claude Artifacts Can Render Live",
+        "Prompting Patterns for Rapid UI Prototyping",
+        "Integrating Claude AI Inside Your Artifact for Intelligent Q&A",
+        "Data Visualization Best Practices and Common Pitfalls",
+        "Real-World Business and Personal Use Cases"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Table of Contents",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "What Claude Artifacts Can Render Live",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#what-artifacts-can-render"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Prompting Patterns for Rapid UI Prototyping",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#prompting-for-ui-prototyping"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Integrating Claude AI Inside Your Artifact for Intelligent Q&A",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#integrating-claude-ai-for-qa"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Data Visualization Best Practices and Common Pitfalls",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#data-visualization-and-failure-modes"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Real-World Business and Personal Use Cases",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#real-world-artifact-use-cases"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Step-by-Step Checklist Before Sharing an Artifact",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#artifact-shipping-checklist"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Persistent Storage, Install as App, and Sharing Workflows",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#persistent-storage-and-desktop-apps"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Artifact Persistence, Desktop Install, and Claude Apps Comparison",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#artifact-storage-and-deployment-matrix"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Practical Questions on Persistent Artifacts and Desktop Export",
+          "url": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#claude-artifacts-faq"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".article-lead",
+          "h2"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -74,14 +171,44 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Claude",
-          "item": "https://thedigitalfuturist.com/claude-training/claude-101.html"
+          "name": "Claude Training",
+          "item": "https://thedigitalfuturist.com/claude-training/"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Claude Artifacts",
           "item": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thedigitalfuturist.com/claude-training/claude-artifacts.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this Claude Artifacts engineering guide cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Learn how Claude Artifacts turns static chat responses into live React components, HTML widgets, SVG diagrams, and AI-powered interactive tools. Key architectural sections covered include: Table of Contents, What Claude Artifacts Can Render Live, Prompting Patterns for Rapid UI Prototyping, Integrating Claude AI Inside Your Artifact for Intelligent Q&A."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should train on Claude Artifacts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Software engineers, technical architects, AI leads, product teams, and power users deploying Anthropic Claude workflows into repeatable production environments with strict cost and verification controls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my team book live hands-on training on Claude Artifacts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live remote training covering Claude Artifacts is available worldwide across 195 countries via the 2-month AI Training Flagship ($1,000 US base, 6-tier PPP) or 10-day Individual Service Picks ($100 US base, 6-tier PPP) with $0 upfront, 10 equal 10% milestones, and Apache 2.0 training materials."
+          }
         }
       ]
     }

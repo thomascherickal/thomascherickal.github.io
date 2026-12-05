@@ -3,7 +3,7 @@ type: dataset
 title: "Vector SVG Icon & Platform Badge Repository"
 description: "Scalable SVG icons for publishing platforms, coding profiles, social channels, and UI badges referenced across the site and syndicated article footers."
 tags: [icons, svg, vectors, publishing-platforms]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Vector SVG Icon & Platform Badge Repository

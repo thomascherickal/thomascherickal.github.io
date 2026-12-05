@@ -3,7 +3,7 @@ type: module
 title: "Claude Architecture & Engineering Guides"
 description: "In-depth technical engineering guides covering the Anthropic Claude ecosystem: Claude Code, Code Mode, Plugins, Apps (MCP Apps), Desktop, MCP, Projects, Artifacts, Orchestration, Local LLMs, and domain workflows."
 tags: [claude-training, claude-code, mcp, plugins, orchestration]
-timestamp: 2026-12-03T23:49:51Z
+timestamp: 2026-12-05T21:59:44Z
 ---
 
 # Claude Architecture & Engineering Guides
@@ -15,7 +15,7 @@ In-depth technical engineering guides covering the Anthropic Claude ecosystem: C
 - **Path**: `/claude-training`
 - **Direct Files**: 18 (18 HTML)
 - **Subdirectories**: 0
-- **Total Size**: 1.71 MB | **Text/Code Lines**: 19,698
+- **Total Size**: 1.79 MB | **Text/Code Lines**: 21,898
 - **Primary Workflow**: Verify guide structure, unnumbered content headings, vertical Mermaid diagrams, and standard CTAs with `python3 python/run_html_tests.py`.
 
 ## Directory Role & Agent Invariants
@@ -33,24 +33,24 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`claude-101.html`](claude-101.html) | HTML | 96.8 KB / 1088L | Title: "Claude 101 Architecture Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-apps.html`](claude-apps.html) | HTML | 96.0 KB / 1073L | Title: "Claude Apps &amp; MCP UI Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization |
-| [`claude-artifacts.html`](claude-artifacts.html) | HTML | 98.9 KB / 1105L | Title: "Claude Artifacts Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-code-mode.html`](claude-code-mode.html) | HTML | 94.3 KB / 1048L | Title: "Claude Code Mode Sandboxing Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization |
-| [`claude-code.html`](claude-code.html) | HTML | 97.0 KB / 1087L | Title: "Claude Code CLI Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-dashboards.html`](claude-dashboards.html) | HTML | 96.3 KB / 1081L | Title: "Claude Dashboards Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-design.html`](claude-design.html) | HTML | 95.7 KB / 1072L | Title: "Claude Design Systems Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-desktop.html`](claude-desktop.html) | HTML | 96.4 KB / 1074L | Title: "Claude Desktop Workflows Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-fable.html`](claude-fable.html) | HTML | 98.0 KB / 1086L | Title: "Claude Fable Creative Engine Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-local-llms.html`](claude-local-llms.html) | HTML | 96.2 KB / 1090L | Title: "Claude with Local LLMs Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-mcp.html`](claude-mcp.html) | HTML | 98.6 KB / 1106L | Title: "Claude MCP Server Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-mods.html`](claude-mods.html) | HTML | 95.8 KB / 1092L | Title: "Claude Mods Extension Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-office.html`](claude-office.html) | HTML | 96.8 KB / 1086L | Title: "Claude for Microsoft Office Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-orchestration.html`](claude-orchestration.html) | HTML | 98.3 KB / 1103L | Title: "Claude Agent Orchestration Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-plugins.html`](claude-plugins.html) | HTML | 99.8 KB / 1120L | Title: "Claude Plugins (Skills &amp; Connectors) / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-projects.html`](claude-projects.html) | HTML | 97.7 KB / 1140L | Title: "Claude Projects Context Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-science.html`](claude-science.html) | HTML | 96.3 KB / 1076L | Title: "Claude for Scientific Research / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-whiteboards.html`](claude-whiteboards.html) | HTML | 99.9 KB / 1171L | Title: "Claude Whiteboards Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-101.html`](claude-101.html) | HTML | 101.9 KB / 1221L | Title: "Claude 101 Architecture Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-apps.html`](claude-apps.html) | HTML | 102.5 KB / 1241L | Title: "Claude Apps &amp; MCP UI Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-artifacts.html`](claude-artifacts.html) | HTML | 104.2 KB / 1237L | Title: "Claude Artifacts Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-code-mode.html`](claude-code-mode.html) | HTML | 100.7 KB / 1216L | Title: "Claude Code Mode Sandboxing Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-code.html`](claude-code.html) | HTML | 102.2 KB / 1219L | Title: "Claude Code CLI Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-dashboards.html`](claude-dashboards.html) | HTML | 101.6 KB / 1213L | Title: "Claude Dashboards Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-design.html`](claude-design.html) | HTML | 101.1 KB / 1205L | Title: "Claude Design Systems Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-desktop.html`](claude-desktop.html) | HTML | 101.7 KB / 1206L | Title: "Claude Desktop Workflows Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-fable.html`](claude-fable.html) | HTML | 103.3 KB / 1218L | Title: "Claude Fable Creative Engine Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-local-llms.html`](claude-local-llms.html) | HTML | 101.6 KB / 1223L | Title: "Claude with Local LLMs Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-mcp.html`](claude-mcp.html) | HTML | 104.0 KB / 1239L | Title: "Claude MCP Server Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-mods.html`](claude-mods.html) | HTML | 101.1 KB / 1224L | Title: "Claude Mods Extension Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-office.html`](claude-office.html) | HTML | 102.1 KB / 1218L | Title: "Claude for Microsoft Office Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-orchestration.html`](claude-orchestration.html) | HTML | 103.8 KB / 1235L | Title: "Claude Agent Orchestration Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-plugins.html`](claude-plugins.html) | HTML | 105.3 KB / 1253L | Title: "Claude Plugins (Skills &amp; Connectors) / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-projects.html`](claude-projects.html) | HTML | 97.8 KB / 1145L | Title: "Claude Projects Context Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-science.html`](claude-science.html) | HTML | 102.1 KB / 1209L | Title: "Claude for Scientific Research / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-whiteboards.html`](claude-whiteboards.html) | HTML | 99.9 KB / 1176L | Title: "Claude Whiteboards Architecture / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 
 ## Context & Cross-References
 
