@@ -3,7 +3,7 @@ type: module
 title: "Markdown HTML Synchronization Root"
 description: "Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash cache) optimized for coding agents, LLM ingestion, and clean text diffs."
 tags: [md-html-sync, markdown-mirrors, llm-friendly, state-tracking]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Markdown HTML Synchronization Root
@@ -15,7 +15,7 @@ Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash c
 - **Path**: `/md-html-sync`
 - **Direct Files**: 15 (15 Markdown)
 - **Subdirectories**: 5
-- **Total Size**: 177.4 KB | **Text/Code Lines**: 3,381
+- **Total Size**: 177.5 KB | **Text/Code Lines**: 3,566
 - **Primary Workflow**: Run `python3 python/md_html_sync.py` only when preparing a commit (or automatically via `python/hooks/pre-commit`).
 
 ## Directory Role & Agent Invariants
@@ -43,9 +43,9 @@ Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash c
 | [`contact.md`](contact.md) | Markdown | 2.0 KB / 37L | Heading: "Thomas Cherickal - Start an AI Transformation"; 4 H2 section(s), 217 words |
 | [`development-pricing.md`](development-pricing.md) | Markdown | 9.4 KB / 181L | Heading: "Development Pricing: Python AI, Go Cloud & Rust Systems"; 7 H2 section(s), 1,522 words |
 | [`expertise.md`](expertise.md) | Markdown | 5.4 KB / 129L | Heading: "Thomas Cherickal - Generative AI Architecture, AI Agent Mastery & Tech Stack"; 4 H2 section(s), 749 words |
-| [`faqs.md`](faqs.md) | Markdown | 68.1 KB / 1526L | Heading: "Thomas Cherickal - Frequently Asked Questions"; 2 H2 section(s), 9,568 words |
+| [`faqs.md`](faqs.md) | Markdown | 68.2 KB / 1700L | Heading: "Thomas Cherickal - Frequently Asked Questions"; 2 H2 section(s), 9,568 words |
 | [`go-cloud-engineer.md`](go-cloud-engineer.md) | Markdown | 9.5 KB / 183L | Heading: "Go Cloud AI Engineer"; 7 H2 section(s), 1,374 words |
-| [`guarantees.md`](guarantees.md) | Markdown | 7.5 KB / 85L | Heading: "Trust Guarantees & Payment Structure"; 6 H2 section(s), 1,143 words |
+| [`guarantees.md`](guarantees.md) | Markdown | 7.5 KB / 96L | Heading: "Trust Guarantees & Payment Structure"; 6 H2 section(s), 1,143 words |
 | [`home.md`](home.md) | Markdown | 10.3 KB / 165L | Heading: "Thomas Cherickal"; 13 H2 section(s), 1,102 words |
 | [`parity-pricing.md`](parity-pricing.md) | Markdown | 7.1 KB / 48L | Heading: "Country-Wise Parity Pricing (195 Countries)"; 7 H2 section(s), 691 words |
 | [`python-ai-engineer.md`](python-ai-engineer.md) | Markdown | 9.5 KB / 180L | Heading: "Python AI Engineer"; 7 H2 section(s), 1,338 words |

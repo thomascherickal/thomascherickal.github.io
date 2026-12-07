@@ -3,7 +3,7 @@ type: dataset
 title: "AI Agent Orchestration Visual Assets"
 description: "Compressed multi-agent topology diagrams and visual assets for orchestration service pages."
 tags: [assets, orchestration, swarms, mcp]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # AI Agent Orchestration Visual Assets

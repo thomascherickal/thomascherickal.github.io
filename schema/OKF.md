@@ -3,7 +3,7 @@ type: dataset
 title: "Structured Data & Schema.org JSON-LD Definitions"
 description: "Standalone JSON-LD Schema.org graphs extracted from live HTML pages to support search engines, rich snippets, and Generative Engine Optimization (GEO/AEO)."
 tags: [schema, json-ld, structured-data, schema-org, geo-aeo]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Structured Data & Schema.org JSON-LD Definitions
@@ -15,7 +15,7 @@ Standalone JSON-LD Schema.org graphs extracted from live HTML pages to support s
 - **Path**: `/schema`
 - **Direct Files**: 91 (91 JSON)
 - **Subdirectories**: 0
-- **Total Size**: 830.3 KB | **Text/Code Lines**: 18,944
+- **Total Size**: 824.7 KB | **Text/Code Lines**: 18,795
 - **Primary Workflow**: Live HTML `<script type="application/ld+json">` blocks are the source of truth; synchronize into `schema/` before committing via `python3 python/sync_schemas.py`.
 
 ## Directory Role & Agent Invariants
@@ -84,8 +84,8 @@ Leaf directory (no child directories).
 | [`google-deep-research-schema.json`](google-deep-research-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Deep Research: Autonomous Multi-Step Web and Corpus Synthesis" |
 | [`google-deepmind-schema.json`](google-deepmind-schema.json) | JSON | 8.2 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google DeepMind: Frontier AI Research, Element Models and Scientifi..." |
 | [`google-gemini-101-schema.json`](google-gemini-101-schema.json) | JSON | 8.2 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Gemini: Frontier Multimodal Architecture" |
-| [`google-gemini-4-argon-schema.json`](google-gemini-4-argon-schema.json) | JSON | 8.3 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Argon: Frontier Reasoning and Long-Horizon Agents" |
 | [`google-gemini-4-carbon-schema.json`](google-gemini-4-carbon-schema.json) | JSON | 8.3 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Carbon: Deep Thinking and Long-Horizon Autonomous Agents" |
+| [`google-gemini-4-cobalt-schema.json`](google-gemini-4-cobalt-schema.json) | JSON | 2.7 KB / 72L | JSON-LD `@type`: TechArticle, Article, LearningResource; Entity: "Gemini 4 Cobalt: Architectural Preview of the Unreleased Pro-Tier R..." |
 | [`google-gemini-4-helium-schema.json`](google-gemini-4-helium-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Helium: The Next-Generation Flash-Lite Architecture Preview" |
 | [`google-gemini-4-hydrogen-schema.json`](google-gemini-4-hydrogen-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Hydrogen: Fast Flash Foundation and High-Throughput Swarms" |
 | [`google-gemini-4-krypton-schema.json`](google-gemini-4-krypton-schema.json) | JSON | 8.5 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Krypton: Next-Generation Frontier Architecture Preview" |

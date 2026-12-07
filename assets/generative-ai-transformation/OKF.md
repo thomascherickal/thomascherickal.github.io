@@ -3,7 +3,7 @@ type: dataset
 title: "Generative AI Transformation Visual Assets"
 description: "Compressed visuals illustrating enterprise Generative AI transformation architectures and capability progressions."
 tags: [assets, transformation, enterprise-ai]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Generative AI Transformation Visual Assets

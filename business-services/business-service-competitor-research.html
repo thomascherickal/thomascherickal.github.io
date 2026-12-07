@@ -182,6 +182,9 @@
   ]
 }
   </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="../css/fonts.css" rel="stylesheet"/>
 <link href="../css/styles.css" rel="stylesheet"/>
 <link href="../css/background.css" rel="stylesheet"/>
@@ -358,11 +361,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -514,7 +517,7 @@ flowchart TD
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Raw web pages are full of noisy navigation menus, cookie banners, and rotating hero copy. If you feed raw HTML diffs straight to an LLM, you get false alarms every time a competitor tweaks a CSS class. During training, teams learn to normalize fetched pages into clean Markdown, isolate high-signal sections (pricing tables, feature matrices, release notes, and API endpoints), and run deterministic diffing before invoking any AI model.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">We also integrate public RSS/Atom feeds using <a class="gold-link" href="#references">W3C RSS and Atom syndication standards</a> and public GitHub release APIs so engineering and product teams catch competitor SDK launches and documentation updates the same day they go live.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">competitor_diff.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>import difflib
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">competitor_diff.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>import difflib
 from dataclasses import dataclass
 
 @dataclass
@@ -538,7 +541,7 @@ def extract_material_diff(competitor: str, url: str, prev_md: str, curr_md: str)
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Information only creates revenue when it is formatted for the people who use it. A 15-page weekly dump goes unread. Instead, the pipeline produces a crisp, one-page executive battlecard split into four scannable blocks: Pricing &amp; Packaging Shifts, New Product Capabilities, Customer Sentiment Themes, and Recommended Sales Talk Tracks. Every single claim must carry a verified source URL and capture date.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">To keep sales teams confident, we enforce a strict citation schema modeled after <a class="gold-link" href="#references">JSON Schema validation standards</a>: if the AI attempts to output a competitive claim without a matching source URL from that week's diff payload, the validator rejects it automatically before the brief ever reaches Slack or email.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">battlecard_schema.json (JSON)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>{
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">battlecard_schema.json (JSON)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>{
   "type": "object",
   "required": ["week_of", "competitor", "verified_changes", "sales_talk_track"],
   "properties": {
@@ -1057,7 +1060,7 @@ graph TD
 <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

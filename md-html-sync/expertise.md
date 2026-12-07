@@ -24,7 +24,7 @@ Tailored curriculums delivered live and remotely for Employees (AI adoption &
 
 ### 3. Local LLM Deployment & Cost Slashing
 Lowering recurring cloud AI inference bills by 60-90% using open-weight local LLMs
- (Qwen3.5, DeepSeek V3.2, GPT-OSS-120B, Gemma 4, Mistral). Expertise in Ollama, vLLM, llama.cpp, GGUF/AWQ
+ (Qwen, DeepSeek, GPT-OSS, Gemma, Mistral). Expertise in Ollama, vLLM, llama.cpp, GGUF/AWQ
  quantization, and private
  on-prem hosting.
 

@@ -88,7 +88,7 @@ The configuration snippet below shows how a team can document its model routing 
 ```python
 {
   "routing_policy": {
-    "architecture_and_research": "gemini-4-argon",
+    "architecture_and_research": "gemini-4-carbon",
     "coding_and_orchestration": "gemini-4-neon",
     "classification_and_swarms": "gemini-4-hydrogen",
     "offline_private_inference": "gemma-local"
@@ -141,7 +141,7 @@ def evolve_candidate(best_code: str, best_score: float, metric_note: str) -> str
         "invariants and returns pure Python code only:\n\n" + best_code
     )
     resp = client.models.generate_content(
-        model="gemini-4-argon",
+        model="gemini-4-carbon",
         contents=prompt,
         config=types.GenerateContentConfig(temperature=0.3),
     )

@@ -60,7 +60,7 @@ def verified_step(task: str, max_attempts: int = 3) -> str:
     for attempt in range(1, max_attempts + 1):
         prompt = f"Task: {task}\nPrevious feedback: {feedback}"
         draft = client.models.generate_content(
-            model="gemini-4-argon",
+            model="gemini-4-carbon",
             contents=prompt,
             config=types.GenerateContentConfig(temperature=0.2),
         ).text
@@ -80,7 +80,7 @@ Keep a clean budget policy file so your team can swap in official next-generatio
 #### `frontier_budget_policy.yaml`
 ```python
 frontier_policy:
-  active_model: gemini-4-argon   # Update when official Krypton endpoint launches
+  active_model: gemini-4-carbon   # Update when official Krypton endpoint launches
   max_verification_rounds: 3
   require_external_tool_check: true
   log_token_usage_per_stage: true
@@ -128,7 +128,7 @@ client = genai.Client()
 
 # Config-driven model contract using released endpoints today
 MODEL_CONFIG = {
-    "solver": "gemini-4-argon",    # Evaluate future official frontier IDs here post-launch
+    "solver": "gemini-4-carbon",    # Evaluate future official frontier IDs here post-launch
     "verifier": "gemini-4-carbon",
 }
 

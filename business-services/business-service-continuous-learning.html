@@ -191,7 +191,10 @@
   ]
 }
   </script>
-  <link href="../css/fonts.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
+<link href="../css/fonts.css" rel="stylesheet" />
   <link href="../css/styles.css" rel="stylesheet" />
   <link href="../css/background.css" rel="stylesheet" />
   <link href="../css/buttons.css" rel="stylesheet" />
@@ -369,11 +372,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -611,7 +614,7 @@
           <div class="code-window-header"
             style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);">
             <span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">curation_scorer.py
-              (Python)</span><button type="button" onclick="copyCode(this)"
+              (Python)</span><button type="button" data-copy-code="true"
               style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button>
           </div>
           <pre
@@ -645,7 +648,7 @@ def score_technical_update(title: str, tags: set[str], is_breaking_change: bool)
             style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);">
             <span
               style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">living_playbook_entry.yaml
-              (YAML)</span><button type="button" onclick="copyCode(this)"
+              (YAML)</span><button type="button" data-copy-code="true"
               style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button>
           </div>
           <pre
@@ -1212,7 +1215,7 @@ review_schedule_days: [7, 30, 90]</code></pre>
   <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

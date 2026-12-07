@@ -182,6 +182,9 @@
   ]
 }
   </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="../css/fonts.css" rel="stylesheet"/>
 <link href="../css/styles.css" rel="stylesheet"/>
 <link href="../css/background.css" rel="stylesheet"/>
@@ -358,11 +361,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -514,7 +517,7 @@ flowchart TD
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Why Markdown? Plain Markdown files are lightweight, vendor-neutral, easy for both humans and LLMs to read, and naturally compatible with Git pull requests and version history. When a policy changes, a team member edits one Markdown file, opens a quick pull request, and the Second Brain re-indexes only the changed file within seconds. There is no proprietary database lock-in and no mystery about who approved a change.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Every note in the vault includes a tiny YAML header specifying the document owner, review date, access scope, and canonical status (active, draft, or deprecated). During retrieval, deprecated documents are excluded automatically so employees never accidentally follow last year's pricing or security rules.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">vault_note_template.md (Markdown)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>---
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">vault_note_template.md (Markdown)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>---
 doc_id: ops-incident-escalation
 title: Production Incident Escalation Policy
 owner: platform-engineering
@@ -537,7 +540,7 @@ and a status page update every 30 minutes until resolved.
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Pure vector search is great at understanding concepts ("how do we handle refunds?") but terrible at exact identifiers like error codes, SKU numbers, or internal acronyms ("ERR-4092" or "Project Kestrel"). Pure keyword search finds exact strings but misses synonyms. Combining both using Reciprocal Rank Fusion - a technique well documented in <a class="gold-link" href="#references">PostgreSQL pgvector and full-text search</a> and <a class="gold-link" href="#references">Elasticsearch hybrid search guides</a> - delivers the best of both worlds.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">This precision directly saves money. Instead of stuffing 30,000 tokens of raw company documents into every prompt, hybrid retrieval plus a lightweight reranker selects only the top four or five paragraphs (around 1,500 tokens total) that actually answer the question. Responses arrive faster, cost a fraction as much, and stay strictly grounded in verified company text.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">hybrid_rrf.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>def reciprocal_rank_fusion(
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">hybrid_rrf.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>def reciprocal_rank_fusion(
     keyword_hits: list[str],
     vector_hits: list[str],
     k: int = 60,
@@ -1064,7 +1067,7 @@ window.addEventListener("load",function(){if(document.querySelector(".mermaid"))
 <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

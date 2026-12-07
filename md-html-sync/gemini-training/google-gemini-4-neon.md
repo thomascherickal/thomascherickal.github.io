@@ -12,7 +12,7 @@
 
 ## What Gemini Neon Is and Where It Fits
 
-Google DeepMind uses chemical element names - Argon, Carbon, Neon, and Hydrogen - to mark clear points on the tradeoff between deep reasoning, speed, and operational efficiency. Instead of forcing every job onto one slow heavyweight model or one lightweight model that misses subtle details, engineering teams pick the element that matches each task.
+Google DeepMind uses chemical element names - Cobalt, Carbon, Neon, and Hydrogen - to mark clear points on the tradeoff between deep reasoning, speed, and operational efficiency. Instead of forcing every job onto one slow heavyweight model or one lightweight model that misses subtle details, engineering teams pick the element that matches each task.
 
 Gemini Neon sits right in the production sweet spot of this lineup. Adapted from the deeper reasoning foundations of Gemini Carbon, Neon delivers strong multi-step problem solving and dependable multi-file coding while staying fast enough for continuous daily workloads. As detailed in the Google DeepMind overview, Neon processes text, code, images, audio, and video natively inside a unified 1 million-token context window.
 

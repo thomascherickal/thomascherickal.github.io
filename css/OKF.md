@@ -3,7 +3,7 @@ type: module
 title: "Global Stylesheets & Design System"
 description: "Shared design-system stylesheets defining color tokens (`--gold`, `--cyan`), uniform button components (`buttons.css`), responsive tables, code windows, and guide typography."
 tags: [css, design-system, tokens, responsive, buttons]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Global Stylesheets & Design System

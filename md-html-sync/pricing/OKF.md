@@ -3,7 +3,7 @@ type: module
 title: "PPP Tier Pages Markdown Mirrors"
 description: "Synchronized Markdown mirrors for the 6 Purchasing Power Parity regional tier HTML pages in `pricing/`."
 tags: [md-html-sync, pricing, ppp-tiers, markdown]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # PPP Tier Pages Markdown Mirrors
@@ -30,12 +30,12 @@ Leaf directory (no child directories).
 
 | File | Type | Size / Lines | In-Context Details & Cross-References |
 | :--- | :---: | :---: | :--- |
-| [`pricing-tier-1-usa-uk-eu-100.md`](pricing-tier-1-usa-uk-eu-100.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 6 H2 section(s), 1,542 words |
-| [`pricing-tier-2-brazil-malaysia-75.md`](pricing-tier-2-brazil-malaysia-75.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 6 H2 section(s), 1,542 words |
-| [`pricing-tier-3-india-egypt-50.md`](pricing-tier-3-india-egypt-50.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 6 H2 section(s), 1,542 words |
-| [`pricing-tier-4-tech-startups-50.md`](pricing-tier-4-tech-startups-50.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 6 H2 section(s), 1,546 words |
-| [`pricing-tier-5-colleges-non-profits-25.md`](pricing-tier-5-colleges-non-profits-25.md) | Markdown | 10.0 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 6 H2 section(s), 1,554 words |
-| [`pricing-tier-6-crisis-affected-10.md`](pricing-tier-6-crisis-affected-10.md) | Markdown | 10.0 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 6 H2 section(s), 1,558 words |
+| [`pricing-tier-1-usa-uk-eu-100.md`](pricing-tier-1-usa-uk-eu-100.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 12 H2 section(s), 1,542 words |
+| [`pricing-tier-2-brazil-malaysia-75.md`](pricing-tier-2-brazil-malaysia-75.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 12 H2 section(s), 1,542 words |
+| [`pricing-tier-3-india-egypt-50.md`](pricing-tier-3-india-egypt-50.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 12 H2 section(s), 1,542 words |
+| [`pricing-tier-4-tech-startups-50.md`](pricing-tier-4-tech-startups-50.md) | Markdown | 9.9 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 12 H2 section(s), 1,546 words |
+| [`pricing-tier-5-colleges-non-profits-25.md`](pricing-tier-5-colleges-non-profits-25.md) | Markdown | 10.0 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 12 H2 section(s), 1,554 words |
+| [`pricing-tier-6-crisis-affected-10.md`](pricing-tier-6-crisis-affected-10.md) | Markdown | 10.0 KB / 230L | Heading: "The Six Global Equity & Parity Tiers Explained"; 12 H2 section(s), 1,558 words |
 
 ## Context & Cross-References
 

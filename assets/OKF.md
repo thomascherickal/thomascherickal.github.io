@@ -3,7 +3,7 @@ type: dataset
 title: "Global Site Assets, Branding & Generated Data Hub"
 description: "Site-wide branding assets (logos, favicons, OG cards, profile portraits), generated client-side JSON (`assets/data/`), self-hosted Mermaid JS (`assets/js/`), and 11 topic-specific visual subfolders."
 tags: [assets, branding, media, favicons, opengraph]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Global Site Assets, Branding & Generated Data Hub

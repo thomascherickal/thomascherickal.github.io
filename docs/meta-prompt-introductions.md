@@ -189,8 +189,8 @@ Use any 50-word introduction below as an editable meta-prompt to guide or regene
 57. **`google-gemini-101.html` - Google Gemini 101: Frontier Multimodal Architecture**
     A complete architectural overview of Google Gemini's native multimodal design, ultra-long context windows, mixture-of-experts scaling, and developer ecosystem. Designed to give engineers and decision-makers a clear mental model of the entire Gemini platform.
 
-58. **`google-gemini-4-argon.html` - Gemini 4 Argon: Frontier Reasoning & Long-Horizon Agents**
-    Examine Gemini Argon's flagship reasoning architecture engineered for deep algorithmic problem-solving, multi-hour agent execution, and complex enterprise synthesis. Covers benchmark performance, context caching, tool-use reliability, and production Python SDK integration.
+58. **`google-gemini-4-cobalt.html` - Gemini 4 Cobalt: Frontier Reasoning & Long-Horizon Agents**
+    Examine Gemini Cobalt's flagship reasoning architecture engineered for deep algorithmic problem-solving, multi-hour agent execution, and complex enterprise synthesis. Covers benchmark performance, context caching, tool-use reliability, and production Python SDK integration.
 
 59. **`google-gemini-4-carbon.html` - Gemini 4 Carbon: Deep Thinking & Long-Horizon Autonomous Agents**
     Analyze Gemini Carbon's balanced frontier tier combining sustained multi-step thinking with practical production latency. Covers agentic coding loops, verifiable constraint checking, enterprise deployment patterns, and cost-performance optimization across demanding engineering workloads.

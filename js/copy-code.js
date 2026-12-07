@@ -1,4 +1,4 @@
-/* Shared clipboard copy helper for .code-window blocks across training guides */
+/* Shared clipboard copy & delegated UI action helper across guides and pricing pages */
 function copyCode(btn) {
   var win = btn && btn.closest ? btn.closest(".code-window") : null;
   if (!win) return;
@@ -14,4 +14,20 @@ function copyCode(btn) {
       }, 2000);
     });
   }
+}
+
+if (typeof document !== "undefined" && document.addEventListener) {
+  document.addEventListener("click", function (e) {
+    var el = e.target && e.target.closest ? e.target : null;
+    if (!el) return;
+    var copyBtn = el.closest("[data-copy-code]");
+    if (copyBtn) {
+      copyCode(copyBtn);
+      return;
+    }
+    var tierBtn = el.closest("[data-select-tier]");
+    if (tierBtn && typeof window !== "undefined" && typeof window.selectTierAndScroll === "function") {
+      window.selectTierAndScroll(Number(tierBtn.getAttribute("data-select-tier")));
+    }
+  });
 }

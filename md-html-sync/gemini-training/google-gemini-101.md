@@ -89,7 +89,7 @@ required_checks:
   - valid_json_schema
   - zero_fabricated_clauses
   - latency_under_8s
-escalation_model: gemini-4-argon
+escalation_model: gemini-4-carbon
 ```
 
 ---

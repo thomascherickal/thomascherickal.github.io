@@ -34,6 +34,9 @@
   <link href="site.webmanifest" rel="manifest" />
   <meta content="#000000" name="theme-color" />
   <!-- END:FAVICONS -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="css/fonts.css" rel="stylesheet"/>
 <link href="css/styles.css" rel="stylesheet"/>
 <link href="css/background.css" rel="stylesheet"/>
@@ -337,11 +340,11 @@
           <li><a href="gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -590,7 +593,7 @@
                 Saudi Arabia, Switzerland, Netherlands, Sweden, Norway, Denmark, Ireland, Austria, Belgium, Finland
               </div>
 </div>
-<button class="btn btn-glow-cyan" onclick="selectTierAndScroll(1)" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #38bdf8;" type="button">
+<button class="btn btn-glow-cyan" data-select-tier="1" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #38bdf8;" type="button">
               Calculate Tier 1 Investment ↓
             </button>
 </div>
@@ -626,7 +629,7 @@
                 Türkiye, Malaysia, Thailand, Indonesia, South Africa, Vietnam, the Philippines, Sri Lanka
               </div>
 </div>
-<button class="btn btn-glow-gold" onclick="selectTierAndScroll(2)" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #fbbf24;" type="button">
+<button class="btn btn-glow-gold" data-select-tier="2" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #fbbf24;" type="button">
               Calculate Tier 2 Investment ↓
             </button>
 </div>
@@ -663,7 +666,7 @@
                 Uganda, Rwanda
               </div>
 </div>
-<button class="btn btn-glow-emerald" onclick="selectTierAndScroll(3)" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #34d399;" type="button">
+<button class="btn btn-glow-emerald" data-select-tier="3" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #34d399;" type="button">
               Calculate Tier 3 Investment ↓
             </button>
 </div>
@@ -701,7 +704,7 @@
                 Global, Entrepreneur First, and regional angel syndicates
               </div>
 </div>
-<button class="btn btn-glow-gold" onclick="selectTierAndScroll(4)" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #f472b6;color:#f472b6;" type="button">
+<button class="btn btn-glow-gold" data-select-tier="4" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #f472b6;color:#f472b6;" type="button">
               Calculate Tier 4 Investment ↓
             </button>
 </div>
@@ -744,7 +747,7 @@
 <strong>Civic Open Source:</strong> International NGOs, environmental groups, open civic foundations
               </div>
 </div>
-<button class="btn btn-glow-violet" onclick="selectTierAndScroll(5)" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #c084fc;" type="button">
+<button class="btn btn-glow-violet" data-select-tier="5" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #c084fc;" type="button">
               Calculate Tier 5 Investment ↓
             </button>
 </div>
@@ -785,7 +788,7 @@
                 builders
               </div>
 </div>
-<button class="btn btn-glow-cyan" onclick="selectTierAndScroll(6)" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #00f0ff;" type="button">
+<button class="btn btn-glow-cyan" data-select-tier="6" style="width:100%;justify-content:center;padding:0.85rem 1rem;font-size:calc(0.86rem + 3px);font-weight:800;border:2px solid #00f0ff;" type="button">
               Calculate Tier 6 Investment ↓
             </button>
 </div>
@@ -1553,5 +1556,6 @@
 <script src="training-pricing-calculator.js"></script>
 <!-- PAYMENT SCHEDULE & TRUST ARCHITECTURE WIDGET -->
 <script src="payment-schedule.js"></script>
+<script src="js/copy-code.js" defer></script>
 </body>
 </html>

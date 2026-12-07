@@ -55,7 +55,7 @@ The configuration and Python harness below show how to run on a released fast mo
 models:
   fast_classifier: gemini-4-hydrogen   # Swap to official Helium ID after launch
   balanced_worker: gemini-4-neon
-  deep_reasoner: gemini-4-argon
+  deep_reasoner: gemini-4-carbon
 evaluation:
   min_json_validity: 0.995
   max_p95_latency_ms: 900

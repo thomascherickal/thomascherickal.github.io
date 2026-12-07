@@ -4,26 +4,29 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Google Gemini Krypton Engineering | Thomas Cherickal</title>
-<meta content="Thomas Cherickal - Generative AI Consultant and The Digital Futurist. An architectural analysis of Gemini Krypton's anticipated ultra-scale MoE routing, expanded unified context memory, and recursive verification, clearly noting it is not yet released." name="description"/>
+<meta content="Thomas Cherickal - Generative AI Consultant and The Digital Futurist. Honest architectural preview of unreleased Gemini 4 Krypton ultra-scale MoE." name="description"/>
 <meta content="Thomas Cherickal" name="author"/>
 <link href="https://thedigitalfuturist.com/gemini-training/google-gemini-4-krypton.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
 <meta content="https://thedigitalfuturist.com/gemini-training/google-gemini-4-krypton.html" property="og:url"/>
 <meta content="Thomas Cherickal | The Digital Futurist" property="og:site_name"/>
 <meta content="Google Gemini Krypton Engineering | Thomas Cherickal" property="og:title"/>
-<meta content="Thomas Cherickal - Generative AI Consultant and The Digital Futurist. An architectural analysis of Gemini Krypton"s anticipated ultra-scale MoE routing, expanded unified context memory, and recursive verification, clearly noting it is not yet released." property="og:description"/>
+<meta content="Thomas Cherickal - Generative AI Consultant and The Digital Futurist. Honest architectural preview of unreleased Gemini 4 Krypton ultra-scale MoE."s anticipated ultra-scale MoE routing, expanded unified context memory, and recursive verification, clearly noting it is not yet released." property="og:description"/>
 <meta content="https://thedigitalfuturist.com/assets/og-card.png" property="og:image"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="@thomazcherickal" name="twitter:site"/>
 <meta content="Google Gemini Krypton Engineering | Thomas Cherickal" name="twitter:title"/>
-<meta content="Thomas Cherickal - Generative AI Consultant and The Digital Futurist. An architectural analysis of Gemini Krypton"s anticipated ultra-scale MoE routing, expanded unified context memory, and recursive verification, clearly noting it is not yet released." name="twitter:description"/>
+<meta content="Thomas Cherickal - Generative AI Consultant and The Digital Futurist. Honest architectural preview of unreleased Gemini 4 Krypton ultra-scale MoE."s anticipated ultra-scale MoE routing, expanded unified context memory, and recursive verification, clearly noting it is not yet released." name="twitter:description"/>
 <meta content="https://thedigitalfuturist.com/assets/og-card.png" name="twitter:image"/>
 <link href="../assets/favicon.ico" rel="icon" sizes="any"/>
 <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="../site.webmanifest" rel="manifest"/>
 <meta content="#020408" name="theme-color"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="../css/fonts.css" rel="stylesheet"/>
 <link href="../css/styles.css" rel="stylesheet"/>
 <link href="../css/background.css" rel="stylesheet"/>
@@ -415,11 +418,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -557,7 +560,7 @@ graph TD
 <div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid var(--cyan);border-radius:10px;margin:1.5rem 0;overflow:hidden;">
 <div class="code-bar" style="display:flex;justify-content:space-between;align-items:center;padding:0.55rem 1rem;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.08);">
 <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--cyan);">recursive_gate_today.py</span>
-<button class="copy-btn" onclick="copyCode(this)" style="text-decoration:none !important;" type="button">Copy</button>
+<button class="copy-btn" data-copy-code="true" style="text-decoration:none !important;" type="button">Copy</button>
 </div>
 <pre style="white-space:pre-wrap;word-break:break-word;overflow-x:hidden;padding:1rem;margin:0;color:#e2e8f0;font-size:0.88rem;"><code>from google import genai
 from google.genai import types
@@ -569,7 +572,7 @@ def verified_step(task: str, max_attempts: int = 3) -&gt; str:
     for attempt in range(1, max_attempts + 1):
         prompt = f"Task: {task}\nPrevious feedback: {feedback}"
         draft = client.models.generate_content(
-            model="gemini-4-argon",
+            model="gemini-4-carbon",
             contents=prompt,
             config=types.GenerateContentConfig(temperature=0.2),
         ).text
@@ -587,10 +590,10 @@ def verified_step(task: str, max_attempts: int = 3) -&gt; str:
 <div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid var(--cyan);border-radius:10px;margin:1.5rem 0;overflow:hidden;">
 <div class="code-bar" style="display:flex;justify-content:space-between;align-items:center;padding:0.55rem 1rem;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.08);">
 <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--cyan);">frontier_budget_policy.yaml</span>
-<button class="copy-btn" onclick="copyCode(this)" style="text-decoration:none !important;" type="button">Copy</button>
+<button class="copy-btn" data-copy-code="true" style="text-decoration:none !important;" type="button">Copy</button>
 </div>
 <pre style="white-space:pre-wrap;word-break:break-word;overflow-x:hidden;padding:1rem;margin:0;color:#e2e8f0;font-size:0.88rem;"><code>frontier_policy:
-  active_model: gemini-4-argon   # Update when official Krypton endpoint launches
+  active_model: gemini-4-carbon   # Update when official Krypton endpoint launches
   max_verification_rounds: 3
   require_external_tool_check: true
   log_token_usage_per_stage: true</code></pre>
@@ -622,7 +625,7 @@ def verified_step(task: str, max_attempts: int = 3) -&gt; str:
 <div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid var(--cyan);border-radius:10px;margin:1.5rem 0;overflow:hidden;">
 <div class="code-bar" style="display:flex;justify-content:space-between;align-items:center;padding:0.55rem 1rem;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.08);">
 <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--cyan);">interactions_verifier_contract.py</span>
-<button class="copy-btn" onclick="copyCode(this)" style="text-decoration:none !important;" type="button">Copy</button>
+<button class="copy-btn" data-copy-code="true" style="text-decoration:none !important;" type="button">Copy</button>
 </div>
 <pre style="white-space:pre-wrap;word-break:break-word;overflow-x:hidden;padding:1rem;margin:0;color:#e2e8f0;font-size:0.88rem;"><code>import json
 from google import genai
@@ -631,7 +634,7 @@ client = genai.Client()
 
 # Config-driven model contract using released endpoints today
 MODEL_CONFIG = {
-    "solver": "gemini-4-argon",    # Evaluate future official frontier IDs here post-launch
+    "solver": "gemini-4-carbon",    # Evaluate future official frontier IDs here post-launch
     "verifier": "gemini-4-carbon",
 }
 
@@ -1213,7 +1216,7 @@ def run_verified_contract(task_spec: str, max_rounds: int = 3) -&gt; dict:
   <script src="../js/copy-code.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

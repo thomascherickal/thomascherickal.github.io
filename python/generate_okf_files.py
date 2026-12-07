@@ -353,7 +353,7 @@ def build_directory_metadata(ssot: SSOTData) -> dict:
             "related": ["data", "claude-training", "md-html-sync/gemini-training", "schema"],
             "guidelines": [
                 "Do not create new offers, new services, or custom CTAs; use the standard `section.cta-banner` linking to `../training-pricing.html`, `../contact.html`, and Free LinkedIn Consultation.",
-                "Keep model family names version-free in prose (Gemini, Gemini Pro, Gemini Flash, Gemini Argon, Gemma), except inside code snippets or explicit pricing tables.",
+                "Keep model family names version-free in prose (Gemini, Gemini Pro, Gemini Flash, Gemini Cobalt, Gemma), except inside code snippets or explicit pricing tables.",
                 "Every code sample must have sharp dark boundaries and a working Copy button; Mermaid diagrams must be vertical (`TD`/`TB`) or square.",
             ],
         },

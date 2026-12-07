@@ -128,6 +128,9 @@
   ]
 }
   </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="../css/fonts.css" rel="stylesheet"/>
 <link href="../css/styles.css" rel="stylesheet"/>
 <link href="../css/background.css" rel="stylesheet"/>
@@ -304,11 +307,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -458,7 +461,7 @@ flowchart TD
 <h2 style="color:#fbbf24;margin-bottom:1rem;">Designing Clean Schemas and Solving Entity Resolution</h2>
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">The most common reason enterprise knowledge graphs fail is letting an LLM invent random node and edge types from raw text. Within a week, the graph contains "Acme Corp", "ACME Inc.", and "Acme" as three disconnected nodes, breaking every multi-hop query. We prevent this by defining a tight, business-focused schema (typically 8 to 15 core entity types and 10 to 20 relationship types) grounded in <a class="gold-link" href="#references">W3C RDF and semantic graph principles</a>, paired with deterministic entity resolution that merges aliases to canonical IDs before writing to the graph.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">multi_hop_query.cypher (Cypher)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>// Find active enterprise customers depending on a specific vendor API and their owners
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">multi_hop_query.cypher (Cypher)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>// Find active enterprise customers depending on a specific vendor API and their owners
 MATCH (c:Customer {tier: "enterprise", status: "active"})-[:USES_SERVICE]-&gt;(s:Service)
       -[:DEPENDS_ON]-&gt;(v:VendorAPI {name: "PaymentsGatewayX"})
 MATCH (c)-[:OWNED_BY]-&gt;(owner:Employee)
@@ -473,7 +476,7 @@ ORDER BY c.renewal_date ASC;</code></pre></div>
 <h2 style="color:#fbbf24;margin-bottom:1rem;">Hybrid Graph + Vector Retrieval and Token Efficiency</h2>
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Graphs excel at exact structure (who owns what, which contract supersedes which, which service depends on which database), while vector search excels at nuance and prose (why a customer complained or what a policy clause means). By combining both in one retrieval step, agents get exact structural truth from the graph and rich explanatory context from the top two or three linked text chunks. Because irrelevant documents are filtered out structurally before the LLM ever sees them, prompt sizes shrink by sixty to eighty percent.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">subgraph_serializer.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>def serialize_subgraph_for_llm(edges: list[dict]) -&gt; str:
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">subgraph_serializer.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>def serialize_subgraph_for_llm(edges: list[dict]) -&gt; str:
     """Convert verified graph edges into a compact, token-efficient context block."""
     lines = ["VERIFIED KNOWLEDGE GRAPH FACTS (cite edge_id for every claim):"]
     for edge in edges:
@@ -979,7 +982,7 @@ graph TD
 <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

@@ -182,6 +182,9 @@
   ]
 }
   </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="../css/fonts.css" rel="stylesheet"/>
 <link href="../css/styles.css" rel="stylesheet"/>
 <link href="../css/background.css" rel="stylesheet"/>
@@ -358,11 +361,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -513,7 +516,7 @@ flowchart TD
 <h2 style="color:#fbbf24;margin-bottom:1rem;">Configuring Private GPU Clusters and Zero-Egress Network Policies</h2>
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">True air-gapped security is verified by infrastructure rules, not promises. During hands-on sessions, security and platform engineers deploy model weights from verified, checksum-validated internal registries, disable all telemetry and automatic update pings, and enforce default-deny outbound firewall rules using <a class="gold-link" href="#references">Kubernetes NetworkPolicies</a> or host-level firewall rules. Even if a compromised prompt tries to instruct an agent to curl an external server, the network layer drops the packet immediately.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">zero-egress-netpol.yaml (YAML)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>apiVersion: networking.k8s.io/v1
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">zero-egress-netpol.yaml (YAML)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
   name: ai-inference-zero-egress
@@ -541,7 +544,7 @@ spec:
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">A subtle leak in many "local" AI setups happens when teams run the chat model locally but still call a cloud embedding API to index their documents. We eliminate that gap completely by running open-weights embedding models locally alongside a private PostgreSQL `pgvector` or Qdrant instance. Every document chunk is tagged with access-control lists matching your corporate identity provider so an analyst in one division can never retrieve restricted legal or HR files.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Every query, retrieved document ID, and model response is written to an append-only local audit log aligned with <a class="gold-link" href="#references">NIST SP 800-53 security controls</a>, giving compliance officers complete traceability during audits.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">rbac_retrieval_guard.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>def filter_chunks_by_rbac(
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">rbac_retrieval_guard.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>def filter_chunks_by_rbac(
     candidate_chunks: list[dict],
     user_roles: set[str],
     user_clearance: int,
@@ -1066,7 +1069,7 @@ graph TD
 <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

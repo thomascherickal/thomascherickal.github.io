@@ -3,7 +3,7 @@ type: dataset
 title: "Editorial & Article WebP Graphics"
 description: "Standalone WebP technical illustrations featured on `articles.html` and publication listings."
 tags: [images, webp, editorial, articles]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Editorial & Article WebP Graphics

@@ -188,7 +188,7 @@ To command effortless authority across all 24 guides and 32 services, drill your
 1. **The 8-Minute Custom MCP Server Build (Claude Suite)**:
    - Practice writing a clean Python `FastMCP` or TypeScript MCP server from a blank file in under 8 minutes, connecting it to a local SQLite database or REST API, registering it in `claude_desktop_config.json` / Claude Code, and executing a multi-step tool call live.
 2. **The Live Cost-Slashing Benchmark (Local LLMs + Budget Governance)**:
-   - Have a split-screen terminal ready: Top pane running `nvtop` / `htop` showing real-time GPU VRAM and token/sec throughput on Ollama/vLLM; Bottom pane running a LiteLLM proxy routing 80% of classification/summarization prompts to local Gemma/Qwen at $0.00 cost while escalating only complex reasoning to Claude Opus or Gemini Argon with prompt caching enabled.
+   - Have a split-screen terminal ready: Top pane running `nvtop` / `htop` showing real-time GPU VRAM and token/sec throughput on Ollama/vLLM; Bottom pane running a LiteLLM proxy routing 80% of classification/summarization prompts to local Gemma/Qwen at $0.00 cost while escalating only complex reasoning to Claude Opus or Gemini Cobalt with prompt caching enabled.
 3. **The AI-Assisted TDD Self-Healing Loop (Developer Training)**:
    - Demonstrate writing a failing `pytest` test suite *first*, then invoking Claude Code CLI or Google Antigravity in headless/agentic mode to iterate on the implementation until `pytest` returns 100% green - proving how TDD prevents LLM regressions.
 4. **The Zero-Code Executive Automation (Personal & Business Workflows)**:

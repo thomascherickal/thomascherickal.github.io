@@ -166,7 +166,7 @@ flowchart TD
 
 ### 3. Technical Training Guides (`claude-training/` & `gemini-training/`)
 - **Anthropic Claude Guides ([`claude-training/`](file:///home/thomas/GitHub.io/thomascherickal.github.io/claude-training) & [`data/claude.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/claude.json))**: Claude 101, Claude Projects, Claude Code, Claude Code Mode, Claude Desktop, Claude Office, Claude MCP, Claude Plugins, Claude Apps, Claude Orchestration, Claude Design, Claude for Science, Claude with Local LLMs, Claude Artifacts, Claude Dashboards, Claude Mods, Claude Whiteboards, and Claude Fable.
-- **Google Gemini & Antigravity Guides ([`gemini-training/`](file:///home/thomas/GitHub.io/thomascherickal.github.io/gemini-training) & [`data/gemini.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/gemini.json))**: Gemini 101, Google AI Studio, Google Antigravity IDE, Google Antigravity Chat, Gemini Desktop, Google DeepMind, Gemini Spark, Gemini Skills, Gemini Notebook, Google Deep Research, Google Multimodality, Google Gemma Local Models, and DeepMind element-series model guides (Argon, Carbon, Hydrogen, Krypton, Neon, Helium).
+- **Google Gemini & Antigravity Guides ([`gemini-training/`](file:///home/thomas/GitHub.io/thomascherickal.github.io/gemini-training) & [`data/gemini.json`](file:///home/thomas/GitHub.io/thomascherickal.github.io/data/gemini.json))**: Gemini 101, Google AI Studio, Google Antigravity IDE, Google Antigravity Chat, Gemini Desktop, Google DeepMind, Gemini Spark, Gemini Skills, Gemini Notebook, Google Deep Research, Google Multimodality, Google Gemma Local Models, and DeepMind element-series model guides (Cobalt, Carbon, Hydrogen, Krypton, Neon, Helium).
 
 ---
 

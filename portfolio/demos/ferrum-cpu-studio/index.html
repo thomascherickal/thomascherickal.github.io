@@ -7,7 +7,7 @@
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="canonical" href="https://thedigitalfuturist.com/portfolio/demos/ferrum-cpu-studio/index.html">
-  <meta name="description" content="Full interactive Ferrum SLM Studio (CPU) web shell running a preloaded GGUF checkpoint via WebAssembly for local model inspection, dataset preparation, and live generation.">
+  <meta name="description" content="Interactive Ferrum SLM Studio (CPU) web shell running a preloaded GGUF checkpoint via WebAssembly for model inspection and live local generation.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -186,7 +186,7 @@
       <span data-tip="Total CPU load of the whole machine in percent, counting every program, not only Ferrum. It is refreshed by the system monitor, every 1.5 seconds by default, and freezes when monitoring is switched off on the System tab." class="mini">CPU <b id="miniCpu">–</b></span>
       <span data-tip="Share of this machine's memory in use, in percent, counting every program. Training, fine-tuning and serving a model raise it. It is refreshed by the system monitor and freezes when monitoring is switched off on the System tab." class="mini">MEM <b id="miniMem">–</b></span>
       <span data-tip="Number of worker threads Ferrum's matrix kernels use, taken from the FERRUM_NUM_THREADS environment variable or, when that is not set, the detected core count. Generation and evaluation give identical results at any thread count; only speed changes." class="mini">THREADS <b id="miniThreads">–</b></span>
-      <button id="themeSwitch" type="button" class="linkbtn" onclick="(function(b){var l=document.documentElement.getAttribute('data-theme')!=='light';if(l){document.documentElement.setAttribute('data-theme','light');b.textContent='Dark Mode';}else{document.documentElement.removeAttribute('data-theme');b.textContent='Light Mode';}})(this)">Light Mode</button>
+      <button id="themeSwitch" type="button" class="linkbtn">Light Mode</button>
       <button id="resetSettings" class="linkbtn">Reset settings</button>
       <span data-tip="Backend connection. A filled green dot means the window talks to the Ferrum backend and every job works; a hollow red ring means the page runs outside the Tauri app, so training, the shell and the system monitor are unavailable." class="conn" id="connDot" role="img" aria-label="Backend not connected">○</span>
     </div>
@@ -957,5 +957,11 @@
   <script src="tabs/serve_tab.js"></script>
   <script src="tabs/system_tab.js"></script>
   <script src="core/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('themeSwitch');
+  if (btn) btn.addEventListener('click', function () { (function(b){var l=document.documentElement.getAttribute('data-theme')!=='light';if(l){document.documentElement.setAttribute('data-theme','light');b.textContent='Dark Mode';}else{document.documentElement.removeAttribute('data-theme');b.textContent='Light Mode';}})(btn); });
+});
+</script>
 </body>
 </html>

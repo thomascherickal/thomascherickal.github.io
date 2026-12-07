@@ -134,7 +134,10 @@
 }
   </script>
   </script>
-  <link href="../css/fonts.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
+<link href="../css/fonts.css" rel="stylesheet" />
   <link href="../css/styles.css" rel="stylesheet" />
   <link href="../css/background.css" rel="stylesheet" />
   <link href="../css/buttons.css" rel="stylesheet" />
@@ -311,11 +314,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -468,7 +471,7 @@ flowchart TD
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Building a demo retrieval pipeline takes twenty minutes; building one that answers customer and employee questions accurately in production takes disciplined engineering. Developers learn why naive fixed-size text chunking breaks tables and code blocks, and how to replace it with structure-aware chunking paired with hybrid search (combining keyword BM25 matching with dense vector embeddings). Every retrieved snippet carries source metadata so the application can render verifiable citations and refuse to answer when evidence is missing.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">We pair retrieval with strict structured outputs. Every AI call in production returns a typed object containing the answer, the list of exact source IDs used, and a confidence flag. That structure makes downstream integration trivial and lets automated test suites verify grounding on every pull request.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">structured_rag_response.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>from pydantic import BaseModel, Field
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">structured_rag_response.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>from pydantic import BaseModel, Field
 
 class GroundedAnswer(BaseModel):
     answer: str = Field(..., min_length=10, description="Plain-English answer grounded in sources.")
@@ -485,7 +488,7 @@ def validate_grounding(response: GroundedAnswer, allowed_ids: set[str]) -&gt; bo
 
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">One of the highest-ROI skills engineers learn in this program is using AI systematically on unfamiliar or legacy repositories. When joining a new service or inheriting a five-year-old codebase, developers often waste days tracing undocumented call graphs by hand. We teach a repeatable mapping workflow: generating module dependency summaries, tracing request lifecycles from API routes to database tables, and writing characterization tests with <a class="gold-link" href="#references">pytest automated testing</a> to lock down existing behavior before changing a single line of production code.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">In our automated test-driven development (TDD) labs, developers write clear behavioral specifications first, let the AI generate thorough unit and edge-case tests, verify that those tests fail for the right reason, and then iterate on the implementation until every test and static check passes. Because the human engineer reviews both the test assertions and the final diff, code quality improves rather than degrades as speed increases.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">test_invoice_parser.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>import pytest
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">test_invoice_parser.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>import pytest
 from app.invoice_parser import parse_invoice_payload
 
 @pytest.mark.parametrize(
@@ -1004,7 +1007,7 @@ graph TD
   <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

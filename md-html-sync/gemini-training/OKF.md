@@ -3,7 +3,7 @@ type: module
 title: "Gemini Training Markdown Mirrors"
 description: "Synchronized Markdown mirrors for all Google Gemini and Gemma engineering guides in `gemini-training/`."
 tags: [md-html-sync, gemini-training, markdown]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Gemini Training Markdown Mirrors
@@ -15,7 +15,7 @@ Synchronized Markdown mirrors for all Google Gemini and Gemma engineering guides
 - **Path**: `/md-html-sync/gemini-training`
 - **Direct Files**: 20 (20 Markdown)
 - **Subdirectories**: 0
-- **Total Size**: 273.1 KB | **Text/Code Lines**: 3,795
+- **Total Size**: 263.2 KB | **Text/Code Lines**: 3,670
 - **Primary Workflow**: Synchronized automatically from `gemini-training/*.html` via `python3 python/md_html_sync.py`.
 
 ## Directory Role & Agent Invariants
@@ -37,9 +37,9 @@ Leaf directory (no child directories).
 | [`google-deep-research.md`](google-deep-research.md) | Markdown | 14.5 KB / 218L | Heading: "Google Deep Research: Autonomous Multi-Step Web & Corpus Synthesis"; 12 H2 section(s), 1,963 words |
 | [`google-deepmind.md`](google-deepmind.md) | Markdown | 14.8 KB / 192L | Heading: "Google DeepMind: Frontier AI Research, Element Models & Scientific Breakthroughs"; 13 H2 section(s), 1,937 words |
 | [`google-gemini-101.md`](google-gemini-101.md) | Markdown | 13.5 KB / 176L | Heading: "Google Gemini 101: Frontier Multimodal Architecture"; 12 H2 section(s), 1,927 words |
-| [`google-gemini-4-argon.md`](google-gemini-4-argon.md) | Markdown | 15.0 KB / 210L | Heading: "Gemini 4 Argon: Frontier Reasoning & Long-Horizon Agents"; 13 H2 section(s), 2,064 words |
 | [`google-gemini-4-carbon.md`](google-gemini-4-carbon.md) | Markdown | 15.5 KB / 219L | Heading: "Gemini 4 Carbon: Deep Thinking & Long-Horizon Autonomous Agents"; 13 H2 section(s), 2,087 words |
-| [`google-gemini-4-helium.md`](google-gemini-4-helium.md) | Markdown | 14.3 KB / 204L | Heading: "Gemini Helium: The Next-Generation Flash-Lite Architecture Preview"; 13 H2 section(s), 1,953 words |
+| [`google-gemini-4-cobalt.md`](google-gemini-4-cobalt.md) | Markdown | 5.0 KB / 85L | Heading: "Gemini 4 Cobalt: Architectural Preview of the Unreleased Pro-Tier Reasoning Model"; 9 H2 section(s), 720 words |
+| [`google-gemini-4-helium.md`](google-gemini-4-helium.md) | Markdown | 14.4 KB / 204L | Heading: "Gemini Helium: The Next-Generation Flash-Lite Architecture Preview"; 13 H2 section(s), 1,953 words |
 | [`google-gemini-4-helix.md`](google-gemini-4-helix.md) | Markdown | 9.3 KB / 139L | Heading: "Gemini 4 Helix: High-Throughput Sparse Routing Architecture"; 12 H2 section(s), 1,202 words |
 | [`google-gemini-4-hydrogen.md`](google-gemini-4-hydrogen.md) | Markdown | 14.3 KB / 197L | Heading: "Gemini 4 Hydrogen: Fast Flash-Tier Foundation & High-Throughput Swarms"; 13 H2 section(s), 1,937 words |
 | [`google-gemini-4-krypton.md`](google-gemini-4-krypton.md) | Markdown | 15.0 KB / 209L | Heading: "Gemini 4 Krypton: Next-Generation Frontier Architecture"; 13 H2 section(s), 1,937 words |

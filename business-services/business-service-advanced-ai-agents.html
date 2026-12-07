@@ -182,6 +182,9 @@
   ]
 }
   </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Open+Sans:wght@400;500;600;700;800&display=swap"/>
 <link href="../css/fonts.css" rel="stylesheet"/>
 <link href="../css/styles.css" rel="stylesheet"/>
 <link href="../css/background.css" rel="stylesheet"/>
@@ -358,11 +361,11 @@
           <li><a href="../gemini-training/google-gemini-4-hydrogen.html">Gemini 4 Hydrogen</a></li>
           <li><a href="../gemini-training/google-gemini-4-neon.html">Gemini 4 Neon</a></li>
           <li><a href="../gemini-training/google-gemini-4-cobalt.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Cobalt (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-krypton.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Krypton (Soon)</a></li>
           <li><a href="../gemini-training/google-gemini-4-helium.html" aria-disabled="true" tabindex="-1"
-              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium</a></li>
+              style="pointer-events: none; opacity: 0.45; cursor: not-allowed;">Gemini 4 Helium (Soon)</a></li>
         </ul>
         <p class="section-sub" style="max-width:880px;margin:0.75rem auto 0 auto;line-height:1.8;">
           Everything you need to know about our AI engineering services and workforce training programs for
@@ -527,7 +530,7 @@ flowchart TD
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Real business tasks rarely finish in two seconds. An agent investigating a customer billing dispute might read three support tickets, query an order database, wait four hours for a finance manager to approve a credit, and then send a final summary. If the server restarts or a network call times out during that wait, a stateless script loses everything and starts from scratch. That is why durable state management is the backbone of reliable enterprise agents.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">During training, engineering teams implement a two-layer memory design inspired by <a class="gold-link" href="#references">LangGraph persistence and checkpointing</a>. The first layer is short-term execution state: a structured snapshot saved to PostgreSQL or SQLite after every single tool call. This snapshot stores the task ID, completed steps, tool outputs, remaining token budget, and whether the agent is waiting for human approval. If a worker process crashes, another worker picks up the exact checkpoint and continues without repeating already-executed tool calls.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">The second layer is long-term operational memory. Instead of dumping raw chat history into the prompt until the context window overflows, teams learn to summarize completed runs into structured facts, verified procedures, and known edge cases. When a similar request arrives next week, the agent retrieves only the relevant past lessons rather than re-reading thousands of old log lines. This keeps latency low, reduces token costs, and prevents old errors from polluting new decisions.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">agent_guardrails.py (Python)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>from dataclasses import dataclass, field
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">agent_guardrails.py (Python)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>from dataclasses import dataclass, field
 from typing import Any, Callable
 
 @dataclass
@@ -565,7 +568,7 @@ def run_bounded_step(
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Giving an AI agent access to company tools is where most pilot projects fail security review. If an agent can run shell commands, query production SQL directly, or send HTTP requests to arbitrary URLs, a single prompt injection hidden inside a customer email or PDF attachment can trick the model into leaking private data. Security teams rightly block any deployment that mixes untrusted text with unrestricted tool permissions.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">We solve this by combining strict tool contracts with container isolation. Every tool exposed to the agent is defined with an explicit <a class="gold-link" href="#references">JSON Schema specification</a> that restricts field names, data types, allowed enum values, and string lengths. Instead of giving an agent a generic "run_sql" tool, engineers expose narrow, purpose-built tools like "get_order_status_by_id" or "draft_refund_ticket". Narrow tools make it impossible for the model to invent destructive queries.</p>
 <p style="color:#e2e8f0;line-height:1.78;margin-bottom:1rem;">Whenever an agent needs to run code, parse untrusted files, or transform spreadsheets, execution happens inside an ephemeral container configured using <a class="gold-link" href="#references">Docker security best practices</a>: read-only root filesystem, dropped Linux capabilities, strict CPU and memory limits, and zero outbound internet access by default. We also map every agent workflow against the <a class="gold-link" href="#references">OWASP Top 10 for LLM Applications</a>, specifically testing for prompt injection, excessive agency, and sensitive data disclosure before production launch.</p>
-<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">tool_contract.json (JSON)</span><button type="button" onclick="copyCode(this)" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>{
+<div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid #38bdf8;border-radius:10px;margin:1.5rem 0;overflow:hidden;"><div class="code-window-header" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 1rem;background:#090f1f;border-bottom:1px solid rgba(56,189,248,0.2);"><span style="color:#fbbf24;font-family:var(--font-mono,monospace);font-size:0.82rem;">tool_contract.json (JSON)</span><button type="button" data-copy-code="true" style="background:#000000;color:#fbbf24;border:1px solid rgba(251,191,36,0.5);border-radius:6px;padding:0.25rem 0.65rem;font-size:0.78rem;cursor:pointer;text-decoration:none !important;">Copy</button></div><pre style="margin:0;padding:1.1rem 1.25rem;overflow-x:auto;color:#e2e8f0;font-family:var(--font-mono,monospace);font-size:0.86rem;line-height:1.6;"><code>{
   "tool_name": "create_refund_draft",
   "risk_level": "high",
   "requires_human_approval": true,
@@ -1091,7 +1094,7 @@ graph TD
 <script src="../components.js"></script>
   <!-- START:MERMAID_INIT -->
   <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true, theme: 'dark' });
   </script>
   <!-- END:MERMAID_INIT -->

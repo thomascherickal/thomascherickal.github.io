@@ -15,9 +15,12 @@ let mermaid = typeof window !== 'undefined' ? window.mermaid : undefined;
  * into the syntax: <a href="mermaid.html?file=[FILENAME].md">[Link Text]</a>
  * Preserves existing link text or dynamically formats it from the filename.
  */
-function transformMdLinks(root = document) {
+function transformMdLinks(root = typeof document !== 'undefined' ? document : null) {
+  if (!root || typeof root.querySelectorAll !== 'function') return;
   // Determine if current page is in a subdirectory (e.g. /claude-training/, /gemini-training/, etc.)
-  const scriptEl = document.querySelector('script[src*="mermaid.js"]');
+  const scriptEl = (typeof document !== 'undefined' && typeof document.querySelector === 'function')
+    ? document.querySelector('script[src*="mermaid.js"]')
+    : null;
   const pathname = (typeof window !== 'undefined' && window.location && typeof window.location.pathname === 'string')
     ? window.location.pathname
     : '';

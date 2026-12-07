@@ -3,7 +3,7 @@ type: module
 title: "Git & Editor Lifecycle Hooks"
 description: "Pre-commit, pre-push, and IDE post-edit hooks enforcing SSOT validation, marker rendering, schema/Markdown sync, category-summary test gates, and `LAST-COMMIT-REPORT.md` generation."
 tags: [python, git-hooks, pre-commit, pre-push, quality-gate]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Git & Editor Lifecycle Hooks

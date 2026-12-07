@@ -3,7 +3,7 @@ type: module
 title: "Repository Python Automation & Build Tooling"
 description: "Core Python 3 automation suite for header/footer component inlining, SSOT validation/rendering (`python/ssot/`), link checking, JSON-LD schema extraction, Markdown mirroring, metrics, OKF generation, and unified test execution."
 tags: [python, build-system, automation, tooling, ssot]
-timestamp: 2026-12-05T23:16:11Z
+timestamp: 2026-12-07T14:16:00Z
 ---
 
 # Repository Python Automation & Build Tooling
