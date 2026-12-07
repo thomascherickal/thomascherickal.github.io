@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-12-05 22:56:53 UTC` | Branch: `main` | Head Commit: `a08ee81`
+> **Automated Status Report** | Generated on `2026-12-07 12:59:48 UTC` | Branch: `main` | Head Commit: `5ff8517`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -10,15 +10,15 @@
 
 | Metric | Count | Details |
 | :--- | :--- | :--- |
-| **Total Tracked Files** | **966** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **265,125** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **241,937** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **7,884** | In-code and architectural documentation |
-| **Blank / Spacing Lines** | **15,304** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **57.01 MB (59,780,830 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **447,683 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **609** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-12-06** | Subject: "Merge Portfolio-Hub into /portfolio/ subpage and update links" |
+| **Total Tracked Files** | **988** | Fully tracked Git artifacts |
+| **Total Lines of Source Code & Content** | **267,061** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **243,757** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **7,899** | In-code and architectural documentation |
+| **Blank / Spacing Lines** | **15,405** | Code formatting and structural layout |
+| **Total Repository Size (Tracked Assets)** | **57.09 MB (59,858,785 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **446,081 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **610** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-12-06** | Subject: "Developer Portfolio Component Added" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,13 +27,13 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 99 | 118,363 | 9.28 MB (9,730,624 bytes) | Production static web pages, services, frameworks & guides |
+| **HTML Documents** | 99 | 118,363 | 9.29 MB (9,736,690 bytes) | Production static web pages, services, frameworks & guides |
 | **CSS Stylesheets** | 25 | 15,884 | 393.31 KB (402,753 bytes) | Design tokens, animations, responsive layout & themes |
-| **JavaScript Scripts** | 99 | 36,798 | 5.01 MB (5,249,821 bytes) | Client-side interactivity, search, filter & components |
-| **Python Tooling** | 174 | 35,645 | 1.91 MB (2,002,691 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 146 | 17,631 | 1.22 MB (1,280,111 bytes) | Project documentation, sync mirrors, guidelines & rules |
-| **JSON Schemas & Data** | 113 | 40,705 | 1.79 MB (1,879,879 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
-| **Vector SVG Icons & Graphics** | 49 | 99 | 259.27 KB (265,492 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
+| **JavaScript Scripts** | 100 | 37,042 | 5.02 MB (5,260,801 bytes) | Client-side interactivity, search, filter & components |
+| **Python Tooling** | 184 | 36,236 | 1.94 MB (2,032,799 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
+| **Markdown Documentation** | 146 | 17,143 | 1.19 MB (1,252,160 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **JSON Schemas & Data** | 123 | 42,283 | 1.85 MB (1,938,029 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
+| **Vector SVG Icons & Graphics** | 50 | 110 | 259.86 KB (266,094 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 191 | 0 | 24.86 MB (26,069,504 bytes) | Optimized feature hero graphics, social cards & assets |
 | **Config & Metadata** | 70 | 0 | 12.30 MB (12,899,955 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
 
@@ -43,17 +43,17 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 99 | 118,363 | 9.28 MB (9,730,624 bytes) | 10.2% |
-| `.json` | 113 | 40,705 | 1.79 MB (1,879,879 bytes) | 11.7% |
-| `.js` | 99 | 36,798 | 5.01 MB (5,249,821 bytes) | 10.2% |
-| `.py` | 174 | 35,645 | 1.91 MB (2,002,691 bytes) | 18.0% |
-| `.md` | 146 | 17,631 | 1.22 MB (1,280,111 bytes) | 15.1% |
-| `.css` | 25 | 15,884 | 393.31 KB (402,753 bytes) | 2.6% |
-| `.svg` | 49 | 99 | 259.27 KB (265,492 bytes) | 5.1% |
-| `.jpg` | 141 | 0 | 18.43 MB (19,330,293 bytes) | 14.6% |
+| `.html` | 99 | 118,363 | 9.29 MB (9,736,690 bytes) | 10.0% |
+| `.json` | 123 | 42,283 | 1.85 MB (1,938,029 bytes) | 12.4% |
+| `.js` | 100 | 37,042 | 5.02 MB (5,260,801 bytes) | 10.1% |
+| `.py` | 184 | 36,236 | 1.94 MB (2,032,799 bytes) | 18.6% |
+| `.md` | 146 | 17,143 | 1.19 MB (1,252,160 bytes) | 14.8% |
+| `.css` | 25 | 15,884 | 393.31 KB (402,753 bytes) | 2.5% |
+| `.svg` | 50 | 110 | 259.86 KB (266,094 bytes) | 5.1% |
+| `.jpg` | 141 | 0 | 18.43 MB (19,330,293 bytes) | 14.3% |
 | `.wasm` | 5 | 0 | 9.49 MB (9,948,978 bytes) | 0.5% |
-| `.png` | 29 | 0 | 4.59 MB (4,815,801 bytes) | 3.0% |
-| `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 1.9% |
+| `.png` | 29 | 0 | 4.59 MB (4,815,801 bytes) | 2.9% |
+| `.webp` | 18 | 0 | 1.66 MB (1,745,378 bytes) | 1.8% |
 | `.gguf` | 4 | 0 | 1.49 MB (1,564,960 bytes) | 0.4% |
 | `.zip` | 2 | 0 | 741.75 KB (759,557 bytes) | 0.2% |
 | `.csv` | 1 | 0 | 441.79 KB (452,392 bytes) | 0.1% |
@@ -61,9 +61,9 @@
 | `.txt` | 4 | 0 | 45.44 KB (46,530 bytes) | 0.4% |
 | `.xml` | 2 | 0 | 44.28 KB (45,345 bytes) | 0.2% |
 | `.docx` | 2 | 0 | 29.26 KB (29,963 bytes) | 0.2% |
-| `.wgsl` | 28 | 0 | 28.18 KB (28,858 bytes) | 2.9% |
+| `.wgsl` | 28 | 0 | 28.18 KB (28,858 bytes) | 2.8% |
 | `.ico` | 2 | 0 | 21.47 KB (21,985 bytes) | 0.2% |
-| `[no extension]` | 15 | 0 | 15.64 KB (16,015 bytes) | 1.6% |
+| `[no extension]` | 15 | 0 | 15.64 KB (16,015 bytes) | 1.5% |
 | `.j2` | 4 | 0 | 2.49 KB (2,548 bytes) | 0.4% |
 | `.go` | 1 | 0 | 2.27 KB (2,320 bytes) | 0.1% |
 | `.yml` | 1 | 0 | 1.91 KB (1,951 bytes) | 0.1% |
@@ -117,8 +117,8 @@
 | [`python/generate_favicons.py`](python/generate_favicons.py) | Dynamic multi-size favicon generator | Icon Resizer, Asset Pipeline |
 | [`python/generate_og_card.py`](python/generate_og_card.py) | OpenGraph social preview image generator | Pillow Compositor, Brand Styler |
 | [`python/hooks/post_edit_hook.py`](python/hooks/post_edit_hook.py) | IDE lifecycle hook triggering component updates on file modification | Hook Trigger, Event Dispatcher |
-| **Python Function Definitions** | **582 functions** across tooling scripts | Modular execution units |
-| **Python Class Definitions** | **144 classes** | Structured state containers |
+| **Python Function Definitions** | **620 functions** across tooling scripts | Modular execution units |
+| **Python Class Definitions** | **153 classes** | Structured state containers |
 
 ---
 
@@ -140,8 +140,8 @@
 
 - **Framework**: `BeautifulSoup4 + lxml (unittest)`
 - **Pages Scanned**: **72 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `8.06s`, Status: **PASSED**)
-- **Last Verified**: `2026-12-05 22:56:51 UTC`
+- **Summary**: **105 / 105 PASSED** (`0` failures, `7.75s`, Status: **PASSED**)
+- **Last Verified**: `2026-12-07 12:59:07 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |

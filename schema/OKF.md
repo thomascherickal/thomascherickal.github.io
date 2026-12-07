@@ -3,7 +3,7 @@ type: dataset
 title: "Structured Data & Schema.org JSON-LD Definitions"
 description: "Standalone JSON-LD Schema.org graphs extracted from live HTML pages to support search engines, rich snippets, and Generative Engine Optimization (GEO/AEO)."
 tags: [schema, json-ld, structured-data, schema-org, geo-aeo]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Structured Data & Schema.org JSON-LD Definitions
@@ -15,7 +15,7 @@ Standalone JSON-LD Schema.org graphs extracted from live HTML pages to support s
 - **Path**: `/schema`
 - **Direct Files**: 91 (91 JSON)
 - **Subdirectories**: 0
-- **Total Size**: 830.5 KB | **Text/Code Lines**: 18,944
+- **Total Size**: 830.3 KB | **Text/Code Lines**: 18,944
 - **Primary Workflow**: Live HTML `<script type="application/ld+json">` blocks are the source of truth; synchronize into `schema/` before committing via `python3 python/sync_schemas.py`.
 
 ## Directory Role & Agent Invariants
@@ -61,14 +61,14 @@ Leaf directory (no child directories).
 | [`claude-desktop-schema.json`](claude-desktop-schema.json) | JSON | 8.4 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Desktop: Native Workstation & MCP Workflows" |
 | [`claude-fable-schema.json`](claude-fable-schema.json) | JSON | 8.4 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Fable: Frontier Models & Long-Horizon Reasoning" |
 | [`claude-local-llms-schema.json`](claude-local-llms-schema.json) | JSON | 8.4 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Integration with Sovereign Local LLMs" |
-| [`claude-mcp-schema.json`](claude-mcp-schema.json) | JSON | 8.4 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude MCP: Model Context Protocol & Custom Tool Servers" |
+| [`claude-mcp-schema.json`](claude-mcp-schema.json) | JSON | 8.3 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude MCP: Model Context Protocol & Custom Tool Servers" |
 | [`claude-mods-schema.json`](claude-mods-schema.json) | JSON | 8.3 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Mods: Custom Extensions, Hooks & Behavior Tuning" |
 | [`claude-office-schema.json`](claude-office-schema.json) | JSON | 8.4 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Office: Enterprise Spreadsheets, Decks & Document Automation" |
 | [`claude-orchestration-schema.json`](claude-orchestration-schema.json) | JSON | 8.6 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Multi-Agent Swarm Orchestration" |
 | [`claude-plugins-schema.json`](claude-plugins-schema.json) | JSON | 8.5 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude Plugins Architecture & Production Ecosystems" |
 | [`claude-projects-schema.json`](claude-projects-schema.json) | JSON | 4.7 KB / 119L | JSON-LD `@type`: TechArticle, Article, BreadcrumbList, FAQPage; Entity: "Claude Projects: Persistent Context & Knowledge Workspaces" |
 | [`claude-science-schema.json`](claude-science-schema.json) | JSON | 8.8 KB / 216L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Claude for Scientific Discovery & Quantitative Research" |
-| [`claude-whiteboards-schema.json`](claude-whiteboards-schema.json) | JSON | 5.4 KB / 127L | JSON-LD `@type`: TechArticle, Article, BreadcrumbList, FAQPage; Entity: "Claude Whiteboards: Visual Architecture & Collaborative Diagramming" |
+| [`claude-whiteboards-schema.json`](claude-whiteboards-schema.json) | JSON | 5.3 KB / 127L | JSON-LD `@type`: TechArticle, Article, BreadcrumbList, FAQPage; Entity: "Claude Whiteboards: Visual Architecture & Collaborative Diagramming" |
 | [`contact-schema.json`](contact-schema.json) | JSON | 4.9 KB / 131L | JSON-LD `@type`: ContactPage, BreadcrumbList, ProfessionalService; Entity: "Contact & Project Intake - Thomas Cherickal / The Digital Futurist" |
 | [`development-pricing-schema.json`](development-pricing-schema.json) | JSON | 21.5 KB / 400L | JSON-LD `@type`: WebPage, BreadcrumbList, OfferCatalog, FAQPage; Entity: "Development Pricing - Python AI, Go Cloud & Rust Systems / Thomas C..." |
 | [`enterprise-ai-gateway-schema.json`](enterprise-ai-gateway-schema.json) | JSON | 13.2 KB / 320L | JSON-LD `@type`: WebPage, BreadcrumbList, SoftwareApplication, SoftwareSourceCode, FAQPage; Entity: "Enterprise AI Gateway - AI Traffic Control Plane / Thomas Cherickal" |
@@ -80,12 +80,12 @@ Leaf directory (no child directories).
 | [`go-cloud-engineer-schema.json`](go-cloud-engineer-schema.json) | JSON | 13.2 KB / 274L | JSON-LD `@type`: WebPage, BreadcrumbList, Service, ProfessionalService, ItemList; Entity: "Go Cloud AI Engineer / Thomas Cherickal" |
 | [`google-ai-studio-schema.json`](google-ai-studio-schema.json) | JSON | 8.3 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google AI Studio: Rapid Prototyping and System Instructions" |
 | [`google-antigravity-chat-schema.json`](google-antigravity-chat-schema.json) | JSON | 8.4 KB / 222L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Antigravity Chat: Agentic Workspace Conversations and Tool O..." |
-| [`google-antigravity-ide-schema.json`](google-antigravity-ide-schema.json) | JSON | 8.5 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Antigravity IDE: Autonomous Multi-Agent Development" |
+| [`google-antigravity-ide-schema.json`](google-antigravity-ide-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Antigravity IDE: Autonomous Multi-Agent Development" |
 | [`google-deep-research-schema.json`](google-deep-research-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Deep Research: Autonomous Multi-Step Web and Corpus Synthesis" |
 | [`google-deepmind-schema.json`](google-deepmind-schema.json) | JSON | 8.2 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google DeepMind: Frontier AI Research, Element Models and Scientifi..." |
 | [`google-gemini-101-schema.json`](google-gemini-101-schema.json) | JSON | 8.2 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Google Gemini: Frontier Multimodal Architecture" |
 | [`google-gemini-4-argon-schema.json`](google-gemini-4-argon-schema.json) | JSON | 8.3 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Argon: Frontier Reasoning and Long-Horizon Agents" |
-| [`google-gemini-4-carbon-schema.json`](google-gemini-4-carbon-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Carbon: Deep Thinking and Long-Horizon Autonomous Agents" |
+| [`google-gemini-4-carbon-schema.json`](google-gemini-4-carbon-schema.json) | JSON | 8.3 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Carbon: Deep Thinking and Long-Horizon Autonomous Agents" |
 | [`google-gemini-4-helium-schema.json`](google-gemini-4-helium-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Helium: The Next-Generation Flash-Lite Architecture Preview" |
 | [`google-gemini-4-hydrogen-schema.json`](google-gemini-4-hydrogen-schema.json) | JSON | 8.4 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Hydrogen: Fast Flash Foundation and High-Throughput Swarms" |
 | [`google-gemini-4-krypton-schema.json`](google-gemini-4-krypton-schema.json) | JSON | 8.5 KB / 221L | JSON-LD `@type`: TechArticle, Article, LearningResource, BreadcrumbList, FAQPage; Entity: "Gemini Krypton: Next-Generation Frontier Architecture Preview" |

@@ -3,7 +3,7 @@ type: module
 title: "Article Footers Module"
 description: "Reusable syndication footer templates (dark HTML, Markdown, and Word `.docx`) appended to external articles on Dev.to, Medium, Hashnode, Substack, and HackerNoon."
 tags: [article-footers, templates, reusable-components, syndication]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Article Footers Module
@@ -15,7 +15,7 @@ Reusable syndication footer templates (dark HTML, Markdown, and Word `.docx`) ap
 - **Path**: `/article-footers`
 - **Direct Files**: 3 (1 DOCX, 1 HTML, 1 Markdown)
 - **Subdirectories**: 0
-- **Total Size**: 93.9 KB | **Text/Code Lines**: 1,542
+- **Total Size**: 94.0 KB | **Text/Code Lines**: 1,542
 - **Primary Workflow**: Keep all three formats (`article-footer.md`, `article-footer_dark.html`, `article-footer-plain.docx`) aligned whenever social links, portfolio icon, or book descriptions change.
 
 ## Directory Role & Agent Invariants

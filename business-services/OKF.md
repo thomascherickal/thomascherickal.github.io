@@ -3,7 +3,7 @@ type: module
 title: "Enterprise & Business AI Services Catalog (16 Services)"
 description: "Dedicated specification pages for all 16 enterprise AI training services, including architecture blueprints, hands-on curricula, deliverables, and PPP pricing links."
 tags: [business-services, enterprise-ai, service-catalog, syllabi]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Enterprise & Business AI Services Catalog (16 Services)

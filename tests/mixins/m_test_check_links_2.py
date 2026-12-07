@@ -58,3 +58,24 @@ class TestCheckLinksMixin2:
         finally:
             check_links.REPO_DIR = REPO_DIR
 
+    @patch("check_links.get_html_files")
+    def test_check_links_verifies_picture_and_image_links(self, mock_get_files):
+        """Verifies check_links validates <picture> srcset, <img src>, and data-dark-src/data-light-src."""
+        check_links.REPO_DIR = self.temp_dir
+        img_ok = os.path.join(self.temp_dir, "ok.webp")
+        with open(img_ok, "wb") as f:
+            f.write(b"RIFF")
+        good = os.path.join(self.temp_dir, "good.html")
+        with open(good, "w", encoding="utf-8") as f:
+            f.write('<picture><source srcset="ok.webp 1x, /ok.webp 2x"><img src="ok.webp" data-dark-src="ok.webp"></picture><img src="https://example.org/a.png"><script>var s="a"+x;</script><img src="?q=1">')
+        bad = os.path.join(self.temp_dir, "bad.html")
+        with open(bad, "w", encoding="utf-8") as f:
+            f.write('<picture><source srcset="missing.webp 2x"><img src="missing.png"></picture><img src="a+b">')
+        try:
+            mock_get_files.return_value = [good]
+            self.assertTrue(check_links.check_links())
+            mock_get_files.return_value = [bad]
+            self.assertFalse(check_links.check_links())
+        finally:
+            check_links.REPO_DIR = REPO_DIR
+

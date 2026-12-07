@@ -3,7 +3,7 @@ type: module
 title: "Repository Python Automation & Build Tooling"
 description: "Core Python 3 automation suite for header/footer component inlining, SSOT validation/rendering (`python/ssot/`), link checking, JSON-LD schema extraction, Markdown mirroring, metrics, OKF generation, and unified test execution."
 tags: [python, build-system, automation, tooling, ssot]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Repository Python Automation & Build Tooling
@@ -15,7 +15,7 @@ Core Python 3 automation suite for header/footer component inlining, SSOT valida
 - **Path**: `/python`
 - **Direct Files**: 23 (22 Python, 1 Markdown)
 - **Subdirectories**: 2
-- **Total Size**: 330.0 KB | **Text/Code Lines**: 7,581
+- **Total Size**: 333.0 KB | **Text/Code Lines**: 7,667
 - **Primary Workflow**: Run `python3 python/run_tests.py` (executes Python, JS, and HTML UI suites; `--summary-only` for category tables; `--python-only` for Python only).
 
 ## Directory Role & Agent Invariants
@@ -40,7 +40,7 @@ Core Python 3 automation suite for header/footer component inlining, SSOT valida
 | [`build.py`](build.py) | Python | 464 B / 24L | build.py - Backward-compatible wrapper for build_components.py.; Functions: `main` |
 | [`build_components.py`](build_components.py) | Python | 11.3 KB / 265L | build_components.py - Build-time component includer for thomascherickal.github.io.; Functions: `extract_nav`, `extract_footer`, `build`, `watch` |
 | [`build_md_files.py`](build_md_files.py) | Python | 38.5 KB / 907L | build_md_files.py - Extract structured, high-fidelity Markdown from all HTML pages; Functions: `recruited_status_phrase`, `clean_text`, `convert_articles`, `convert_writing`, `convert_general_document` (+9) |
-| [`check_links.py`](check_links.py) | Python | 4.4 KB / 112L | Internal Link and Anchor Checker; Functions: `get_html_files`, `collect_file_targets`, `check_links` |
+| [`check_links.py`](check_links.py) | Python | 7.5 KB / 198L | Exhaustive Internal Link, Anchor, Picture, Image, and JSON-LD Checker; Functions: `get_html_files`, `collect_file_targets`, `check_links` |
 | [`delete_page.py`](delete_page.py) | Python | 13.3 KB / 365L | delete_page.py - Page Deletion and Synchronization Cleanup Utility.; Functions: `find_html_file`, `find_schema_files`, `find_markdown_files`, `purge_sync_state`, `clean_sitemap` (+5) |
 | [`generate_favicons.py`](generate_favicons.py) | Python | 3.5 KB / 85L | generate_favicons.py - Generate all website favicon files from assets/site-icon.webp.; Functions: `generate_favicons` |
 | [`generate_last_commit_report.py`](generate_last_commit_report.py) | Python | 25.0 KB / 569L | generate_last_commit_report.py - Automated Pre-Commit Report Generator.; Functions: `run_git_cmd`, `load_python_test_data`, `load_html_test_data`, `load_js_test_data`, `load_references_data` (+4) |
@@ -52,7 +52,7 @@ Core Python 3 automation suite for header/footer component inlining, SSOT valida
 | [`generate_rss.py`](generate_rss.py) | Python | 4.0 KB / 104L | generate_rss.py - Generates rss.xml (RSS 2.0) for thedigitalfuturist.com.; Functions: `get_git_rfc2822`, `extract_meta`, `generate_rss` |
 | [`generate_sitemap.py`](generate_sitemap.py) | Python | 4.2 KB / 138L | generate_sitemap.py - Dynamically regenerates sitemap.xml from the repository file tree.; Functions: `is_noindex`, `get_git_lastmod`, `discover_dir_html`, `discover_core_html`, `generate_sitemap` |
 | [`generate_test_coverage_report.py`](generate_test_coverage_report.py) | Python | 15.0 KB / 411L | generate_test_coverage_report.py - Comprehensive Test Coverage Engine & Reporter.; Functions: `get_git_info`, `run_python_coverage`, `format_line_ranges`, `run_javascript_coverage`, `generate_coverage_report` |
-| [`md_html_sync.py`](md_html_sync.py) | Python | 30.5 KB / 628L | md_html_sync.py - Bidirectional Synchronization Engine for HTML and Markdown.; Functions: `get_html_path`, `get_file_hash`, `get_file_mtime`, `load_state`, `save_state` (+6) |
+| [`md_html_sync.py`](md_html_sync.py) | Python | 30.4 KB / 628L | md_html_sync.py - Bidirectional Synchronization Engine for HTML and Markdown.; Functions: `get_html_path`, `get_file_hash`, `get_file_mtime`, `load_state`, `save_state` (+6) |
 | [`precommit_auto_loop.py`](precommit_auto_loop.py) | Python | 12.3 KB / 290L | precommit_auto_loop.py - Repo-Scoped Autonomous Pre-Commit Test & Fix Loop.; Functions: `compute_data_hashes`, `verify_data_immutable`, `parse_failures`, `run_all_tests`, `print_category_test_summaries` (+2) |
 | [`run_html_tests.py`](run_html_tests.py) | Python | 7.1 KB / 207L | run_html_tests.py - Dedicated HTML UI Test Suite Runner & Metrics Cache Generator.; Classes: `HTMLUITestResult`; Functions: `run_html_ui_tests` |
 | [`run_tests.py`](run_tests.py) | Python | 14.8 KB / 363L | run_tests.py - Comprehensive Unit Test Suite Runner.; Classes: `RecordingTestResult`; Functions: `get_data_dir_hashes`, `run_all_tests`, `run_js_and_html_suites`, `run_full_test_suite` |

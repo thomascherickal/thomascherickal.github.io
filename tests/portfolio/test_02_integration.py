@@ -13,8 +13,8 @@ class TestPortfolioIntegration(unittest.TestCase):
         for fname in ("index.html", "header.html"):
             soup = parse_soup(REPO_DIR / fname)
             hrefs = {a.get("href", "") for a in soup.find_all("a", href=True)}
-            self.assertTrue(bool({"/portfolio/", "portfolio/index.html"} & hrefs), f"{fname} missing portfolio hub link")
-            self.assertIn("/portfolio/#apps", hrefs, f"{fname} missing /portfolio/#apps link")
+            self.assertTrue(bool({"https://thedigitalfuturist.com/portfolio/index.html", "portfolio/index.html"} & hrefs), f"{fname} missing portfolio hub link")
+            self.assertIn("https://thedigitalfuturist.com/portfolio/index.html#apps", hrefs, f"{fname} missing portfolio #apps link")
 
     def test_portfolio_hub_links_back_to_home_pricing_and_intelligence_repo(self):
         """Verifies portfolio/index.html links to /, /development-pricing.html, and /portfolio/the-intelligence-repository.html."""

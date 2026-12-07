@@ -3,7 +3,7 @@ type: module
 title: "Unified Test Suite & Verification Harness"
 description: "Python unittest modules covering the SSOT build pipeline, pricing/policy invariants, 101 HTML UI checks across all 85+ pages, internal link integrity, build tooling, coverage reporting, and commit reporting."
 tags: [tests, unittest, verification, qa, html-ui]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Unified Test Suite & Verification Harness

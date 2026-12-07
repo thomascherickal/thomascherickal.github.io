@@ -3,7 +3,7 @@ type: module
 title: "Purchasing Power Parity (PPP) Regional Tier Pages"
 description: "Six dedicated regional landing pages implementing the 195-country World Bank FY2027 Purchasing Power Parity pricing model (Tiers 1 through 6)."
 tags: [pricing, ppp-tiers, global-parity, world-bank-fy2027]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Purchasing Power Parity (PPP) Regional Tier Pages

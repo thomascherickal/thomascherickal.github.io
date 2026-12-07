@@ -119,7 +119,7 @@ All services are backed by transparent flat rates and our full 195-country Purch
 ### RECRUITED - The Inbound Recruiter Blueprint: How to Make Recruiters Chase You
 *(<!--ssot:fmt.book_preorder_status(recruited)-->Pre-Order Status - $10.00 USD pre-release until December 31, 2026 ($20.00 USD after release) · Free with an active Patreon subscription<!--/ssot-->)*
 
-![RECRUITED Book Cover](https://thedigitalfuturist.com/assets/RECRUITED-Book-Cover.jpeg)
+![RECRUITED Book Cover](https://thedigitalfuturist.com/assets/Book-Cover.webp)
 
 A comprehensive transformation system showing professionals how to use frontier AI tools - GitHub, LinkedIn, Perplexity, Claude, Google Antigravity, and Gemini Notebook - to rebuild their professional presence so that inbound recruiter offers find them.
 
@@ -172,7 +172,7 @@ A comprehensive transformation system showing professionals how to use frontier 
 - [TakeUForward (takeuforward.org/profile/thomascherickal)](https://takeuforward.org/profile/thomascherickal)
 - [Carrd (thomascherickal.carrd.co)](https://thomascherickal.carrd.co/)
 - [About.me (about.me/thomascherickal)](https://about.me/thomascherickal/)
-- [Portfolio (thedigitalfuturist.com/portfolio/)](/portfolio/)
+- [Portfolio (thedigitalfuturist.com/portfolio/)](https://thedigitalfuturist.com/portfolio/index.html)
 - [Kit (thomascherickal.kit.com)](https://thomascherickal.kit.com)
 - [Linktree (linktr.ee/thomascherickal)](https://linktr.ee/thomascherickal)
 - [Telegram (t.me/thomascherickal)](https://t.me/thomascherickal)

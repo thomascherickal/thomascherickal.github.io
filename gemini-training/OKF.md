@@ -3,7 +3,7 @@ type: module
 title: "Google Gemini & Gemma Engineering Guides"
 description: "Technical architecture guides covering Google AI Studio, Google Antigravity IDE & Chat, Gemini Deep Research, DeepMind, NotebookLM, Skills, Spark, Multimodality, Gemma local models, and Gemini model tracks."
 tags: [gemini-training, gemini, gemma, antigravity-ide, multimodal]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Google Gemini & Gemma Engineering Guides

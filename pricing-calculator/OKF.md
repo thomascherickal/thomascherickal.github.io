@@ -3,7 +3,7 @@ type: module
 title: "Tier-Specific Interactive Pricing Calculator Modules"
 description: "Modular JavaScript calculator implementations (`pricing-calculator-tier-1.js` through `pricing-calculator-tier-6.js`) powering the 6 PPP tier landing pages."
 tags: [pricing-calculator, javascript-modules, parity-calc]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Tier-Specific Interactive Pricing Calculator Modules

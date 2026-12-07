@@ -3,7 +3,7 @@ type: module
 title: "Markdown HTML Synchronization Root"
 description: "Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash cache) optimized for coding agents, LLM ingestion, and clean text diffs."
 tags: [md-html-sync, markdown-mirrors, llm-friendly, state-tracking]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Markdown HTML Synchronization Root

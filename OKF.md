@@ -3,7 +3,7 @@ type: module
 title: "Repository Root & Web Portal Hub"
 description: "Static site root housing core portal HTML pages, master header/footer component templates, client-side pricing calculators, and repository governance documents."
 tags: [root, portal, entry-points, architecture, ssot]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Repository Root & Web Portal Hub
@@ -15,7 +15,7 @@ Static site root housing core portal HTML pages, master header/footer component 
 - **Path**: `/` (Repository Root)
 - **Direct Files**: 46 (19 HTML, 11 Markdown, 6 JavaScript, 3 Text, 2 TXT, 2 XML, 1 Config, 1 Python, 1 WEBMANIFEST)
 - **Subdirectories**: 21
-- **Total Size**: 2.62 MB | **Text/Code Lines**: 36,312
+- **Total Size**: 2.59 MB | **Text/Code Lines**: 35,824
 - **Primary Workflow**: Edit facts in `data/*.json` -> run `python3 python/ssot/validate.py && python3 python/ssot/render.py && python3 python/ssot/export_site_data.py`. After editing `header.html` or `footer.html`, immediately run `python3 python/build_components.py`.
 
 ## Directory Role & Agent Invariants
@@ -62,9 +62,9 @@ Static site root housing core portal HTML pages, master header/footer component 
 | [`CLAUDE.md`](CLAUDE.md) | Markdown | 30.6 KB / 244L | Heading: "Project Automation & Agent Rules"; 34 H2 section(s), 4,221 words; Symlink -> `AGENTS.md` |
 | [`CNAME`](CNAME) | Config | 22 B / 1L | GitHub Pages custom domain: `thedigitalfuturist.com` |
 | [`GEMINI.md`](GEMINI.md) | Markdown | 30.6 KB / 244L | Heading: "Project Automation & Agent Rules"; 34 H2 section(s), 4,221 words; Symlink -> `AGENTS.md` |
-| [`LAST-COMMIT-REPORT.md`](LAST-COMMIT-REPORT.md) | Markdown | 137.4 KB / 1574L | Heading: "Pre-Commit Report"; 11 H2 section(s), 15,634 words |
+| [`LAST-COMMIT-REPORT.md`](LAST-COMMIT-REPORT.md) | Markdown | 110.1 KB / 1086L | Heading: "Pre-Commit Report"; 11 H2 section(s), 14,544 words |
 | [`LICENSE`](LICENSE) | Text | 2.0 KB / 38L | Text file (38 lines) |
-| [`METRICS.md`](METRICS.md) | Markdown | 12.2 KB / 167L | Heading: "Repository Code & Engineering Metrics"; 9 H2 section(s), 1,828 words |
+| [`METRICS.md`](METRICS.md) | Markdown | 12.3 KB / 167L | Heading: "Repository Code & Engineering Metrics"; 9 H2 section(s), 1,828 words |
 | [`Private-Repo-Instructions.md`](Private-Repo-Instructions.md) | Markdown | 5.7 KB / 66L | Heading: "Private GitHub Repository & Cloudflare Pages Cutover Instructions"; 2 H2 section(s), 747 words |
 | [`README.md`](README.md) | Markdown | 30.4 KB / 269L | Heading: "The Digital Futurist - Thomas Cherickal"; 9 H2 section(s), 2,595 words |
 | [`TECH-STACK.md`](TECH-STACK.md) | Markdown | 20.8 KB / 379L | Heading: "Technical Architecture & Systems Engineering"; 8 H2 section(s), 2,438 words |
@@ -74,7 +74,7 @@ Static site root housing core portal HTML pages, master header/footer component 
 | [`components.js`](components.js) | JavaScript | 24.1 KB / 706L | (function () {; Functions: `syncActiveNav`, `bindNavEvents`, `closeAllDropdowns`, `initArticlesCarousel`, `getCardsPerView` (+18); Used by: `404.html`, `all-business-services.html` (+79 more) |
 | [`contact.html`](contact.html) | HTML | 102.0 KB / 1427L | Title: "Contact &amp; AI Consulting Intake / Thomas Cherickal"; 4 SSOT marker(s); JSON-LD: ContactPage, BreadcrumbList, ListItem, ProfessionalService |
 | [`development-pricing-calculator.js`](development-pricing-calculator.js) | JavaScript | 12.8 KB / 278L | development-pricing-calculator.js - Standalone 6-Tier Parity Calculator for; Functions: `formatUsd`, `calculateDevPricing`, `initDevCalculatorDOM`, `populateScopeOptions`, `render`; Used by: `development-pricing.html` |
-| [`development-pricing.html`](development-pricing.html) | HTML | 142.8 KB / 2014L | Title: "Development Pricing - Python AI, Go Cloud &amp; Rust Systems / Thomas Cherickal"; 136 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
+| [`development-pricing.html`](development-pricing.html) | HTML | 142.9 KB / 2014L | Title: "Development Pricing - Python AI, Go Cloud &amp; Rust Systems / Thomas Cherickal"; 136 SSOT marker(s); JSON-LD: WebPage, ImageObject, SpeakableSpecification, BreadcrumbList |
 | [`expertise.html`](expertise.html) | HTML | 89.4 KB / 1215L | Title: "AI Consulting Expertise &amp; Stack / Thomas Cherickal"; JSON-LD: AboutPage, BreadcrumbList, ListItem, FAQPage |
 | [`faqs.html`](faqs.html) | HTML | 343.1 KB / 4308L | Title: "Generative AI Consulting FAQs / Thomas Cherickal"; 158 SSOT marker(s); JSON-LD: FAQPage, Question, Answer |
 | [`footer.html`](footer.html) | HTML | 49.8 KB / 487L | Master component template inlined by `python/build_components.py` |
@@ -84,7 +84,7 @@ Static site root housing core portal HTML pages, master header/footer component 
 | [`guarantees.html`](guarantees.html) | HTML | 89.5 KB / 1179L | Title: "Service Guarantees &amp; Zero-Risk Terms / Thomas Cherickal"; 7 SSOT marker(s); JSON-LD: ImageObject, SpeakableSpecification, BreadcrumbList, ListItem |
 | [`header.html`](header.html) | HTML | 22.4 KB / 517L | Master component template inlined by `python/build_components.py` |
 | [`home.md`](home.md) | Markdown | 15.1 KB / 187L | Heading: "Thomas Cherickal"; 14 H2 section(s), 1,554 words |
-| [`index.html`](index.html) | HTML | 272.2 KB / 4293L | Title: "Thomas Cherickal - Generative AI Consultant &amp; Futurist"; 31 SSOT marker(s); JSON-LD: WebSite, SearchAction, Organization, ImageObject |
+| [`index.html`](index.html) | HTML | 272.1 KB / 4293L | Title: "Thomas Cherickal - Generative AI Consultant &amp; Futurist"; 31 SSOT marker(s); JSON-LD: WebSite, SearchAction, Organization, ImageObject |
 | [`llms-full.txt`](llms-full.txt) | TXT | 28.2 KB / 106L | The Digital Futurist - Full LLM Knowledge Compendium |
 | [`llms.txt`](llms.txt) | Text | 15.8 KB / 144L | LLM-ready site index; 30 SSOT marker(s) |
 | [`mermaid.html`](mermaid.html) | HTML | 65.7 KB / 778L | Title: "Article Viewer - The Digital Futurist" |

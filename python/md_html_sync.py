@@ -266,7 +266,7 @@ def sync_html_to_md(html_name: str, md_name: str):
             "### RECRUITED - The Inbound Recruiter Blueprint: How to Make Recruiters Chase You",
             f"*({build_md_files.recruited_status_phrase()})*",
             "",
-            "![RECRUITED Book Cover](assets/RECRUITED-Book-Cover.jpeg)",
+            "![RECRUITED Book Cover](assets/Book-Cover.webp)",
             "",
             "A comprehensive transformation system showing professionals how to use frontier AI tools - GitHub, LinkedIn, Perplexity, Claude, Google Antigravity, and Gemini Notebook - to rebuild their professional presence so that inbound recruiter offers find them.",
             "",

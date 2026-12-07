@@ -3,7 +3,7 @@ type: module
 title: "Claude Architecture & Engineering Guides"
 description: "In-depth technical engineering guides covering the Anthropic Claude ecosystem: Claude Code, Code Mode, Plugins, Apps (MCP Apps), Desktop, MCP, Projects, Artifacts, Orchestration, Local LLMs, and domain workflows."
 tags: [claude-training, claude-code, mcp, plugins, orchestration]
-timestamp: 2026-12-05T22:56:52Z
+timestamp: 2026-12-05T23:16:11Z
 ---
 
 # Claude Architecture & Engineering Guides
@@ -38,7 +38,7 @@ Leaf directory (no child directories).
 | [`claude-artifacts.html`](claude-artifacts.html) | HTML | 103.9 KB / 1234L | Title: "Claude Artifacts Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 | [`claude-code-mode.html`](claude-code-mode.html) | HTML | 100.5 KB / 1213L | Title: "Claude Code Mode Sandboxing Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 | [`claude-code.html`](claude-code.html) | HTML | 101.9 KB / 1216L | Title: "Claude Code CLI Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
-| [`claude-dashboards.html`](claude-dashboards.html) | HTML | 101.4 KB / 1210L | Title: "Claude Dashboards Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
+| [`claude-dashboards.html`](claude-dashboards.html) | HTML | 101.3 KB / 1210L | Title: "Claude Dashboards Engineering Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 | [`claude-design.html`](claude-design.html) | HTML | 100.8 KB / 1202L | Title: "Claude Design Systems Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 | [`claude-desktop.html`](claude-desktop.html) | HTML | 101.4 KB / 1203L | Title: "Claude Desktop Workflows Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
 | [`claude-fable.html`](claude-fable.html) | HTML | 103.0 KB / 1215L | Title: "Claude Fable Creative Engine Guide / Thomas Cherickal"; JSON-LD: WebPage, Person, Organization, ImageObject |
