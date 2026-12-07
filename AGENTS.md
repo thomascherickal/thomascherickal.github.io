@@ -46,10 +46,11 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 
 ## Model Version Numbers Rule (Claude, Gemini, and all LLMs)
 - **DO NOT include version numbers for any LLM models** (e.g., avoid Claude 3, Claude 3.5, Gemini 1.5, Gemini 2.5, Llama 3, Qwen 2.5, DeepSeek V3, etc.) anywhere across general website prose, documentation, or schemas.
-- Refer to models exclusively by their model family names without version numbers (e.g. Claude, Claude Opus, Claude Sonnet, Claude Haiku, Gemini, Gemini Pro, Gemini Flash, Gemini Argon, Qwen, DeepSeek, Mistral, Gemma).
-- **STRICT EXCEPTIONS (Model version numbers are permitted ONLY in these two cases)**:
+- Refer to models exclusively by their model family names without version numbers (e.g. Claude, Claude Opus, Claude Sonnet, Claude Haiku, Gemini, Gemini Pro, Gemini Flash, Gemini Cobalt, Qwen, DeepSeek, Mistral, Gemma).
+- **STRICT EXCEPTIONS (Model version numbers are permitted ONLY in these three cases)**:
   1. **Endpoints and Model Strings in Code Examples**: Do NOT change model numbers in API endpoints, parameters, or model identifiers within code blocks, script samples, configuration snippets, or test payloads.
   2. **Pricing Mentions**: When quoting specific pricing, token rates, cost calculations, pricing tables, or break-even analyses, always include the specific model version numbers tied to those prices.
+  3. **Gemini 4 Product Family**: The `Gemini 4` generation designation (e.g. `Gemini 4 Neon`, `Gemini 4 Carbon`, `Gemini 4 Cobalt`, `Gemini 4 Krypton`, `Gemini 4 Helium`) is permitted in navigation labels, titles, and guide prose as an explicit product-family exception.
 
 ## No Emojis Rule
 - **DO NOT use emojis** in any further generation of any file in the future in this repo.
@@ -63,7 +64,7 @@ Whenever `header.html` or `footer.html` is modified, created, or updated:
 ## Platform Rules
 - Dev.to is an allowed platform. Include `https://dev.to/thomascherickal` in platform lists, `sameAs` arrays, and footers wherever the other publishing platforms appear.
 - Never remove existing Dev.to links.
-- Mastodon is excluded.
+- Mastodon (`https://mastodon.social/@thomascherickalonline`) is an allowed platform and must be kept in `footer.html` and social registries.
 
 ## Mermaid Diagrams Layout & Vertical Orientation Rule
 - **Vertical or Square Layouts by Default**: All Mermaid diagrams in HTML files (`<div class="mermaid">`) or Markdown files (````mermaid`) must be designed in a vertical (`TD`, `TB`) or square orientation to ensure minimal horizontal scrolling across viewport sizes.

@@ -67,7 +67,7 @@ Alongside schemas, AI Studio lets you configure safety filters across harassment
 
 ## Multimodal Tools Built Into the AI Studio Workbench
 
-Google AI Studio is not limited to plain text prompts. It acts as a unified testing ground for Google's broader generative media and multimodal ecosystem. Inside the same workspace, you can experiment with the Gemini element family - including Gemini Argon, Gemini Carbon, Gemini Neon, and Gemini Hydrogen - alongside specialized media generation and speech tools.
+Google AI Studio is not limited to plain text prompts. It acts as a unified testing ground for Google's broader generative media and multimodal ecosystem. Inside the same workspace, you can experiment with the Gemini element family - including Gemini Cobalt, Gemini Carbon, Gemini Neon, and Gemini Hydrogen - alongside specialized media generation and speech tools.
 
 - Automatic Speech Recognition (ASR) and Audio Understanding: Upload meeting recordings, customer support calls, or voice notes to transcribe speech, identify speakers, and extract action items with timestamps.
 - Text-to-Speech (TTS) and Live Voice: Generate natural spoken audio for tutorials, narration, and interactive voice assistants, and test low-latency two-way voice conversations through the Live API sandbox.

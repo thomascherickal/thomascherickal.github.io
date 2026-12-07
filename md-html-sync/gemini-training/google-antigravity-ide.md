@@ -45,7 +45,7 @@ One of the strongest design choices in Antigravity IDE is multi-model routing. N
 
 Effective teams match models to task complexity across three tiers:
 
-- Heavy Reasoning Tier (Gemini Argon / Gemini Carbon): Use for architectural design, hard concurrency bugs, security reviews, and multi-hour refactors where getting the plan right saves days of rework.
+- Heavy Reasoning Tier (Gemini Cobalt / Gemini Carbon): Use for architectural design, hard concurrency bugs, security reviews, and multi-hour refactors where getting the plan right saves days of rework.
 - Balanced Production Tier (Gemini Neon): Use for everyday feature development, multi-file coding, pull request reviews, and coordinating subagents.
 - High-Speed Worker Tier (Gemini Hydrogen): Use for parallel file searches, boilerplate generation, documentation formatting, and rapid test scaffolding.
 

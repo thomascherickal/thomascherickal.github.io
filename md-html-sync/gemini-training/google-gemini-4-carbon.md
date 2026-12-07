@@ -188,7 +188,7 @@ Use the reference matrix below to position Gemini Carbon cleanly alongside sibli
 
 ## Practical Questions When Running Gemini Carbon in Production
 
-How should teams choose between Gemini Carbon and Gemini Argon on a new workflow? Both share the same unified 1M-token context window, thinking_level controls, and built-in tool surface. Reach for Gemini Carbon first on sustained agentic coding loops, constraint verification, scientific exploration, and cybersecurity defense lifecycles, and evaluate both side by side on your own golden dataset before locking in a default.
+How should teams choose between Gemini Carbon and Gemini Cobalt on a new workflow? Both share the same unified 1M-token context window, thinking_level controls, and built-in tool surface. Reach for Gemini Carbon first on sustained agentic coding loops, constraint verification, scientific exploration, and cybersecurity defense lifecycles, and evaluate both side by side on your own golden dataset before locking in a default.
 
 When does a Gemini Carbon workflow actually need Long Decode? Most coding, refactoring, and compliance checks finish well under 64K output tokens and should stay on standard calls. Enable Long Decode via background=True or continuation tokens only when a single turn requires exhaustive deep reasoning plus large structured output - such as formal verification proofs, full-module security dossiers, or complex multi-file synthesis.
 

@@ -36,7 +36,7 @@ Early dense transformers activated every single parameter in the network for eve
 
 Think of an MoE model like a hospital with a smart triage desk and many specialist departments. Rather than asking every doctor in the building to examine every patient, a lightweight router directs each token to only the small subset of specialist sub-networks best suited for it - such as code syntax, mathematical logic, visual geometry, or multilingual translation. The total model holds vast knowledge, yet each forward pass uses only a fraction of the compute.
 
-Combined with Google's custom Tensor Processing Units (TPUs), MoE routing allows the Gemini family to offer distinct element tiers - from ultra-fast Gemini Hydrogen workers to deep-thinking Gemini Argon and Gemini Carbon engines - all sharing the same developer API and tool-calling conventions.
+Combined with Google's custom Tensor Processing Units (TPUs), MoE routing allows the Gemini family to offer distinct element tiers - from ultra-fast Gemini Hydrogen workers to deep-thinking Gemini Cobalt and Gemini Carbon engines - all sharing the same developer API and tool-calling conventions.
 
 ---
 
@@ -98,7 +98,7 @@ escalation_model: gemini-4-argon
 
 Teams moving to Gemini from older text-only models often carry over outdated habits that add complexity without improving accuracy. The first habit is building elaborate OCR and audio-transcription preprocessing pipelines before calling the model. Because Gemini is natively multimodal, passing the original PDF, image, or audio file directly via the Files API is usually simpler, faster to maintain, and more accurate on charts and layout-heavy pages.
 
-The second mistake is treating every prompt as a single-model problem. Build a lightweight routing layer early so simple classification and extraction run on fast tiers like Gemini Hydrogen, everyday coding and synthesis run on Gemini Neon, and deep architectural reasoning runs on Gemini Argon or Gemini Carbon. Finally, always log input token counts, latency, and schema-validation pass rates from day one so you have real telemetry guiding every optimization decision.
+The second mistake is treating every prompt as a single-model problem. Build a lightweight routing layer early so simple classification and extraction run on fast tiers like Gemini Hydrogen, everyday coding and synthesis run on Gemini Neon, and deep architectural reasoning runs on Gemini Cobalt or Gemini Carbon. Finally, always log input token counts, latency, and schema-validation pass rates from day one so you have real telemetry guiding every optimization decision.
 
 ---
 

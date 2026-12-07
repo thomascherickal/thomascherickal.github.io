@@ -127,7 +127,7 @@ The agent_config dictionary exposes fine-grained orchestration controls for prod
 - Thinking Summaries (thinking_summaries: "auto"): Emits concise progress summaries during streaming or polling so applications can show users which sources and hypotheses the agent is evaluating in real time.
 - Visualizations (visualization: "auto"): Enables the agent to generate supporting charts and visual summaries alongside cited narrative tables.
 - Blended Enterprise Grounding (file_search and mcp_server): Combines live Google Search with persistent embeddings in Gemini File Search stores and authenticated remote Model Context Protocol (MCP) servers - with optional allowed_tools allowlisting - so the agent cross-references private company records, deployment trackers, or BigQuery datasets against public web findings.
-- Stateful Follow-Up Analysis (previous_interaction_id): Once the background report completes, your application can pass the finished interaction ID to Gemini Argon or Gemini Carbon to drill into specific sections, reformat tables, or extract JSON without re-running the research loop.
+- Stateful Follow-Up Analysis (previous_interaction_id): Once the background report completes, your application can pass the finished interaction ID to Gemini Cobalt or Gemini Carbon to drill into specific sections, reformat tables, or extract JSON without re-running the research loop.
 
 #### `deep_research_interactions.py`
 ```python

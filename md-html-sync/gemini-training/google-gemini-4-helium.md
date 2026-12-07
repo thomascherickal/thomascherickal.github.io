@@ -34,12 +34,12 @@ As the expected successor in the element-named lineup, Gemini Helium is position
 
 While exact internal parameters remain unannounced until launch, modern ultra-lightweight models in Google's ecosystem share four consistent engineering priorities:
 
-- Aggressive Distillation From Frontier Teachers: Training a compact student model on high-quality reasoning traces produced by larger models like Gemini Argon and Gemini Carbon so it punches above its weight on structured tasks.
+- Aggressive Distillation From Frontier Teachers: Training a compact student model on high-quality reasoning traces produced by larger models like Gemini Cobalt and Gemini Carbon so it punches above its weight on structured tasks.
 - Ultra-Low Time-to-First-Token (TTFT): Optimizing attention and decoding pathways so interactive UI features, live captions, and voice pipelines feel instantaneous to end users.
 - Strict Schema Compliance: Ensuring that even a lightweight model reliably outputs valid JSON without extra chatter, making it safe for automated backend pipelines.
 - High Concurrency and Batching: Serving thousands of parallel classification, tagging, or moderation requests per minute without queue spikes.
 
-Notice what this tier is not meant to replace: deep multi-file software architecture, complex legal reasoning, or long-horizon autonomous planning. Those workloads remain the domain of Gemini Neon, Gemini Carbon, and Gemini Argon.
+Notice what this tier is not meant to replace: deep multi-file software architecture, complex legal reasoning, or long-horizon autonomous planning. Those workloads remain the domain of Gemini Neon, Gemini Carbon, and Gemini Cobalt.
 
 ---
 

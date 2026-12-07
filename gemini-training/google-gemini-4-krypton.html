@@ -499,11 +499,11 @@
 <article class="content-card" id="release-status" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>Release Status: Not Yet Officially Released</h2>
 <p>Let us be completely transparent right at the start: <strong>Gemini Krypton has not yet been officially released or launched by Google DeepMind.</strong> No official public API endpoint, no verified frontier benchmark scores, and no finalized token-budget specifications have been published for Gemini Krypton.</p>
-<p>Because responsible engineering depends on verified facts rather than hype, this article does not fabricate released benchmark numbers. Instead, we examine the core architectural directions that next-generation frontier models are designed to advance - ultra-scale sparse routing, multi-million-token unified memory, and recursive verification - and explain how engineering teams can build on released models like Gemini Argon and Gemini Carbon today while staying ready for future announcements on the <a class="gold-link" href="#references">Google DeepMind research blog</a>.</p>
+<p>Because responsible engineering depends on verified facts rather than hype, this article does not fabricate released benchmark numbers. Instead, we examine the core architectural directions that next-generation frontier models are designed to advance - ultra-scale sparse routing, multi-million-token unified memory, and recursive verification - and explain how engineering teams can build on released models like Gemini Cobalt and Gemini Carbon today while staying ready for future announcements on the <a class="gold-link" href="#references">Google DeepMind research blog</a>.</p>
 <div class="diagram-container content-card" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);padding:1.5rem;margin:1.75rem 0;">
 <div class="mermaid">
 flowchart TD
-    A["Today's Complex Frontier Workloads"]:::gold --> B["Deploy Released Gemini Argon and Carbon"]:::emerald
+    A["Today's Complex Frontier Workloads"]:::gold --> B["Deploy Released Gemini Cobalt and Carbon"]:::emerald
     B --> C["Build Automated Domain Evaluation Suite"]:::cyan
     C --> D{"Google Officially Releases Gemini Krypton?"}:::rose
     D -- "Not Yet" --> B
@@ -553,7 +553,7 @@ graph TD
 </article>
 <article class="content-card" id="building-today" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>How to Build Recursive Verification Today on Released Models</h2>
-<p>You do not need to wait for Gemini Krypton to benefit from recursive verification and strict token budgets. You can implement the exact same pattern today using released models like Gemini Argon and Gemini Carbon through the <a class="gold-link" href="#references">Google Gemini API documentation</a>.</p>
+<p>You do not need to wait for Gemini Krypton to benefit from recursive verification and strict token budgets. You can implement the exact same pattern today using released models like Gemini Cobalt and Gemini Carbon through the <a class="gold-link" href="#references">Google Gemini API documentation</a>.</p>
 <div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid var(--cyan);border-radius:10px;margin:1.5rem 0;overflow:hidden;">
 <div class="code-bar" style="display:flex;justify-content:space-between;align-items:center;padding:0.55rem 1rem;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.08);">
 <span style="font-family:var(--font-mono);font-size:0.8rem;color:var(--cyan);">recursive_gate_today.py</span>
@@ -599,7 +599,7 @@ def verified_step(task: str, max_attempts: int = 3) -&gt; str:
 <article class="content-card" id="preparing-frontier-evals" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>How to Build a Frontier Evaluation Suite While Waiting for Official Release</h2>
 <p>Because Gemini Krypton has not yet been officially released, the smartest investment an engineering or research team can make today is building a private, high-difficulty evaluation suite. Public leaderboards quickly become noisy and rarely reflect the messy realities of your own codebase, scientific data, or regulatory domain.</p>
-<p>Start by collecting twenty to thirty genuinely hard tasks that currently stump fast models or require hours of senior human effort: a multi-service concurrency bug, a dense cross-document compliance audit, a complex mathematical optimization problem, or a large legacy refactor. For each task, store the exact input files, the strict pass/fail grading criteria, and a baseline score recorded on today's released Gemini Argon and Gemini Carbon models.</p>
+<p>Start by collecting twenty to thirty genuinely hard tasks that currently stump fast models or require hours of senior human effort: a multi-service concurrency bug, a dense cross-document compliance audit, a complex mathematical optimization problem, or a large legacy refactor. For each task, store the exact input files, the strict pass/fail grading criteria, and a baseline score recorded on today's released Gemini Cobalt and Gemini Carbon models.</p>
 <p>Once Google DeepMind officially announces and releases Gemini Krypton, you will not have to guess whether it is worth adopting. You simply run your private benchmark suite, compare accuracy, verification reliability, and turnaround time directly against your baseline, and route only the exact workloads where the new frontier tier delivers a clear, measurable advantage.</p>
 </article>
 <article class="content-card" id="architectural-readiness" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
@@ -612,7 +612,7 @@ def verified_step(task: str, max_attempts: int = 3) -&gt; str:
 
 <article class="content-card" id="interactions-api-frontier-contract" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>Standardizing on the Interactions API, Long Decode, and Verifier Governance Today</h2>
-<p>While Gemini Krypton remains unreleased with no public endpoint or published benchmark profile, Google has already shipped the core API primitives that frontier verification pipelines depend on. Standardizing your architecture on the released <a class="gold-link" href="#references">Gemini Interactions API</a> (<code>client.interactions.create</code> in <code>google-genai</code>) today lets you run disciplined multi-stage verification on released <a class="gold-link" href="google-gemini-4-cobalt.html">Gemini Argon</a>, <a class="gold-link" href="google-gemini-4-carbon.html">Gemini Carbon</a>, and <a class="gold-link" href="google-gemini-4-neon.html">Gemini Neon</a> while keeping any future frontier upgrade a single configuration swap.</p>
+<p>While Gemini Krypton remains unreleased with no public endpoint or published benchmark profile, Google has already shipped the core API primitives that frontier verification pipelines depend on. Standardizing your architecture on the released <a class="gold-link" href="#references">Gemini Interactions API</a> (<code>client.interactions.create</code> in <code>google-genai</code>) today lets you run disciplined multi-stage verification on released <a class="gold-link" href="google-gemini-4-cobalt.html">Gemini Cobalt</a>, <a class="gold-link" href="google-gemini-4-carbon.html">Gemini Carbon</a>, and <a class="gold-link" href="google-gemini-4-neon.html">Gemini Neon</a> while keeping any future frontier upgrade a single configuration swap.</p>
 <ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;">
 <li><strong>Stateful Multi-Round Verification:</strong> Chain draft generation and independent critique rounds with <code>previous_interaction_id</code> so the server maintains full context and structured thought steps without fragile client-side history reconstruction.</li>
 <li><strong>Background Execution and Long Decode:</strong> Released element-named models already share a unified 1,048,576-token window across input, thinking, and output tokens. Setting <code>background=True</code> enables long-decode runs beyond the 65,536-token synchronous ceiling up to 1,048,576 tokens across continuation hops, with repeated hop inputs automatically discounted up to 95 percent via implicit caching as described in the <a class="gold-link" href="#references">Gemini Long Decode guide</a>.</li>
@@ -701,7 +701,7 @@ def run_verified_contract(task_spec: str, max_rounds: int = 3) -&gt; dict:
 <td style="padding:0.75rem;">Production lead for multi-file coding, 24/7 assistants, security patching</td>
 </tr>
 <tr style="border-bottom:1px solid rgba(148,163,184,0.2);">
-<td style="padding:0.75rem;font-weight:600;color:#f8fafc;">Gemini Argon &amp; Gemini Carbon</td>
+<td style="padding:0.75rem;font-weight:600;color:#f8fafc;">Gemini Cobalt &amp; Gemini Carbon</td>
 <td style="padding:0.75rem;">Released</td>
 <td style="padding:0.75rem;">1M unified window; background long decode supported</td>
 <td style="padding:0.75rem;"><code>medium</code> (default), <code>high</code></td>
@@ -722,7 +722,7 @@ def run_verified_contract(task_spec: str, max_rounds: int = 3) -&gt; dict:
 <article class="content-card" id="krypton-faq" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>Practical Questions About Gemini Krypton and Frontier Readiness</h2>
 <p><strong>Has Google DeepMind officially released Gemini Krypton or published verified benchmarks?</strong> No. As of now, Gemini Krypton has not been officially released, and there are no public API identifiers, pricing schedules, or verified benchmark tables. Always verify active models against the official <a class="gold-link" href="#references">Google Gemini API Models registry</a>.</p>
-<p><strong>Should engineering teams delay frontier AI projects until Gemini Krypton launches?</strong> No. Waiting for an unannounced release stalls immediate engineering value. Deploy production verification pipelines today on released <a class="gold-link" href="google-gemini-4-cobalt.html">Gemini Argon</a>, <a class="gold-link" href="google-gemini-4-carbon.html">Gemini Carbon</a>, and <a class="gold-link" href="google-gemini-4-neon.html">Gemini Neon</a> behind a config-driven model registry so future frontier tiers drop in cleanly.</p>
+<p><strong>Should engineering teams delay frontier AI projects until Gemini Krypton launches?</strong> No. Waiting for an unannounced release stalls immediate engineering value. Deploy production verification pipelines today on released <a class="gold-link" href="google-gemini-4-cobalt.html">Gemini Cobalt</a>, <a class="gold-link" href="google-gemini-4-carbon.html">Gemini Carbon</a>, and <a class="gold-link" href="google-gemini-4-neon.html">Gemini Neon</a> behind a config-driven model registry so future frontier tiers drop in cleanly.</p>
 <p><strong>Why does standardizing on the Interactions API help with future frontier upgrades?</strong> The Interactions API decouples your workflow orchestration - stateful turns via <code>previous_interaction_id</code>, asynchronous <code>background=True</code> long decode, thinking controls, and schema-enforced <code>response_format</code> payloads - from individual model strings. When a stronger frontier tier launches, you benchmark it against the exact same orchestration contract without rewriting application plumbing.</p>
 <p><strong>What makes a private frontier evaluation suite trustworthy?</strong> Build twenty to thirty genuinely hard tasks drawn from your own repositories, data pipelines, or regulatory audits, each paired with objective automated graders (unit tests, compiler checks, deterministic schema assertions, or golden reference calculations) rather than subjective prose ratings.</p>
 </article>
@@ -738,7 +738,7 @@ def run_verified_contract(task_spec: str, max_rounds: int = 3) -&gt; dict:
 <li><a class="gold-link" href="https://ai.google.dev/gemini-api/docs/thinking" rel="noopener noreferrer" target="_blank">Gemini API Thinking Guide</a> - Official thinking-level specifications across released Gemini models.</li>
 <li><a class="gold-link" href="https://ai.google.dev/gemini-api/docs/long-decode" rel="noopener noreferrer" target="_blank">Gemini API Long Decode Guide</a> - Unified 1M-token window, background continuation, and implicit caching mechanics.</li>
 <li><a class="gold-link" href="https://ai.google.dev/gemini-api/docs/structured-output" rel="noopener noreferrer" target="_blank">Gemini API Structured Outputs</a> - Constraining verifier verdicts with unified <code>response_format</code> schemas.</li>
-<li><a class="gold-link" href="google-gemini-4-cobalt.html">Gemini Argon Engineering Guide</a> - Deploying today's released frontier reasoning architecture.</li>
+<li><a class="gold-link" href="google-gemini-4-cobalt.html">Gemini Cobalt Engineering Guide</a> - Deploying today's released frontier reasoning architecture.</li>
 <li><a class="gold-link" href="google-gemini-4-carbon.html">Gemini Carbon Engineering Guide</a> - Deep multi-step debugging and architectural verification on released models.</li>
 </ul>
 </article>

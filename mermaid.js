@@ -3,7 +3,7 @@ let mermaid = typeof window !== 'undefined' ? window.mermaid : undefined;
 (async () => {
   try {
     if (!mermaid) {
-      mermaid = (await import('https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs')).default;
+      mermaid = (await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')).default;
     }
   } catch (e) {
     // Fallback to window.mermaid if already loaded
@@ -16,13 +16,20 @@ let mermaid = typeof window !== 'undefined' ? window.mermaid : undefined;
  * Preserves existing link text or dynamically formats it from the filename.
  */
 function transformMdLinks(root = document) {
-  // Determine if current page is in a subdirectory (e.g. /claude/, /google/, etc.)
+  // Determine if current page is in a subdirectory (e.g. /claude-training/, /gemini-training/, etc.)
   const scriptEl = document.querySelector('script[src*="mermaid.js"]');
-  const isSubdir = (scriptEl && scriptEl.getAttribute('src').startsWith('../')) ||
-                   window.location.pathname.includes('/claude/') ||
-                   window.location.pathname.includes('/google/') ||
-                   window.location.pathname.includes('/business-services/') ||
-                   window.location.pathname.includes('/personal-services/');
+  const pathname = (typeof window !== 'undefined' && window.location && typeof window.location.pathname === 'string')
+    ? window.location.pathname
+    : '';
+  const isSubdir = (scriptEl && scriptEl.getAttribute('src') && scriptEl.getAttribute('src').startsWith('../')) ||
+                   pathname.includes('/claude/') ||
+                   pathname.includes('/claude-training/') ||
+                   pathname.includes('/google/') ||
+                   pathname.includes('/gemini-training/') ||
+                   pathname.includes('/pricing/') ||
+                   pathname.includes('/portfolio/') ||
+                   pathname.includes('/business-services/') ||
+                   pathname.includes('/personal-services/');
   const mermaidBase = isSubdir ? '../mermaid.html' : 'mermaid.html';
 
   const mdLinks = root.querySelectorAll('a[href*=".md"]');

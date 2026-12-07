@@ -528,12 +528,12 @@ flowchart TD
 <article class="content-card" id="element-model-family" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>The Gemini Element Model Family Explained Simply</h2>
 <p>To make model selection intuitive for developers, Google DeepMind organizes its frontier Gemini lineup using chemical elements. Each element represents a clear balance between reasoning depth, response speed, and compute efficiency:</p>
-<ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;"><li><strong>Gemini Argon and Gemini Carbon:</strong> Flagship deep-thinking tiers engineered for long-horizon reasoning, complex software architecture, scientific synthesis, and demanding multi-hour agent runs.</li><li><strong>Gemini Neon:</strong> The balanced production workhorse designed for everyday multi-file coding, active reasoning with adjustable thinking levels, and 24/7 agentic assistants.</li><li><strong>Gemini Hydrogen:</strong> The fast, low-latency foundation built for real-time voice and video streaming, high-volume classification, and parallel subagent swarms.</li><li><strong>Gemma Open Models:</strong> Lightweight open-weights models derived from the same research lineage for teams that need local, private, or on-device execution.</li></ul>
+<ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;"><li><strong>Gemini Cobalt and Gemini Carbon:</strong> Flagship deep-thinking tiers engineered for long-horizon reasoning, complex software architecture, scientific synthesis, and demanding multi-hour agent runs.</li><li><strong>Gemini Neon:</strong> The balanced production workhorse designed for everyday multi-file coding, active reasoning with adjustable thinking levels, and 24/7 agentic assistants.</li><li><strong>Gemini Hydrogen:</strong> The fast, low-latency foundation built for real-time voice and video streaming, high-volume classification, and parallel subagent swarms.</li><li><strong>Gemma Open Models:</strong> Lightweight open-weights models derived from the same research lineage for teams that need local, private, or on-device execution.</li></ul>
 <p>Rather than treating all AI tasks as identical, this tiered family lets architects design multi-model systems where each component runs on the right engine for its latency and accuracy needs.</p>
 <div class="diagram-container content-card" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);padding:1.5rem;margin:1.75rem 0;">
 <div class="mermaid">
 graph TD
-    R["Workload Requirement"]:::gold --> A["Deepest Reasoning: Gemini Argon / Carbon"]:::purple
+    R["Workload Requirement"]:::gold --> A["Deepest Reasoning: Gemini Cobalt / Carbon"]:::purple
     R --> B["Balanced Coding & Agents: Gemini Neon"]:::cyan
     R --> C["High-Throughput Swarms: Gemini Hydrogen"]:::emerald
     R --> D["Private Local Execution: Gemma Open Models"]:::rose
@@ -710,7 +710,7 @@ def evolve_candidate(best_code: str, best_score: float, metric_note: str) -&gt; 
 <p><strong>How can a standard software organization apply the lessons of AlphaFold and AlphaEvolve?</strong> Never rely on single-pass unconstrained model generation for high-stakes tasks. Mirror DeepMind's architecture by pairing a creative Gemini reasoning pass with an automated, deterministic verifier - unit test suites, SQL explain plans, schema validators, or latency benchmarks - and accept outputs only when they clear objective gates.</p>
 <p><strong>What role does MuJoCo play alongside Genie and Gemini Robotics?</strong> MuJoCo provides fast, physically calibrated rigid-body and contact dynamics simulation. Teams validate manipulation policies, torque limits, and edge-case perturbations inside MuJoCo before running controllers on physical arms or humanoids, while Genie complements physics engines by generating diverse interactive visual worlds.</p>
 <p><strong>What are Critical Capability Levels (CCLs) in Google DeepMind's Frontier Safety Framework?</strong> CCLs are explicit capability thresholds in high-risk domains such as cybersecurity exploitation, biosecurity, and autonomous self-replication. Before deploying a model approaching any threshold, DeepMind applies targeted security controls and deployment mitigations - a governance blueprint enterprises can adapt into internal pre-production AI release checklists.</p>
-<p><strong>How do DeepMind's scientific breakthroughs flow into the Gemini element lineup?</strong> Advances in test-time search, long-context cross-modal attention, spatial grounding, and formal verification developed across AlphaProof, AlphaEvolve, and robotics feed directly into Gemini Argon, Gemini Carbon, Gemini Neon, Gemini Hydrogen, and open-weight Gemma models.</p>
+<p><strong>How do DeepMind's scientific breakthroughs flow into the Gemini element lineup?</strong> Advances in test-time search, long-context cross-modal attention, spatial grounding, and formal verification developed across AlphaProof, AlphaEvolve, and robotics feed directly into Gemini Cobalt, Gemini Carbon, Gemini Neon, Gemini Hydrogen, and open-weight Gemma models.</p>
 </article>
 
 <article class="content-card" id="references" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
@@ -733,7 +733,7 @@ def evolve_candidate(best_code: str, best_score: float, metric_note: str) -&gt; 
       <h2 style="margin-top:0;font-size:1.25rem;">Related Engineering Guides &amp; Training</h2>
       <ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0.65rem 1.25rem;padding-left:1.2rem;margin:0.75rem 0 0;">
         <li><a class="gold-link" href="google-gemini-101.html">Google Gemini 101 Engineering Guide</a></li>
-        <li><a class="gold-link" href="google-gemini-4-cobalt.html">Google Gemini Argon Reasoning Guide</a></li>
+        <li><a class="gold-link" href="google-gemini-4-cobalt.html">Google Gemini Cobalt Reasoning Guide</a></li>
         <li><a class="gold-link" href="google-gemini-4-carbon.html">Google Gemini Carbon Agentic Guide</a></li>
         <li><a class="gold-link" href="../business-services/business-service-gemini-research-training.html">Business Service: Google Gemini Research &amp; Engineering Training</a></li>
       </ul>

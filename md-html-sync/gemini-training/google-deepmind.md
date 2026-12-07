@@ -34,7 +34,7 @@ Why should an enterprise software engineer care about AlphaFold or AlphaProof? B
 
 To make model selection intuitive for developers, Google DeepMind organizes its frontier Gemini lineup using chemical elements. Each element represents a clear balance between reasoning depth, response speed, and compute efficiency:
 
-- Gemini Argon and Gemini Carbon: Flagship deep-thinking tiers engineered for long-horizon reasoning, complex software architecture, scientific synthesis, and demanding multi-hour agent runs.
+- Gemini Cobalt and Gemini Carbon: Flagship deep-thinking tiers engineered for long-horizon reasoning, complex software architecture, scientific synthesis, and demanding multi-hour agent runs.
 - Gemini Neon: The balanced production workhorse designed for everyday multi-file coding, active reasoning with adjustable thinking levels, and 24/7 agentic assistants.
 - Gemini Hydrogen: The fast, low-latency foundation built for real-time voice and video streaming, high-volume classification, and parallel subagent swarms.
 - Gemma Open Models: Lightweight open-weights models derived from the same research lineage for teams that need local, private, or on-device execution.
@@ -167,7 +167,7 @@ What role does MuJoCo play alongside Genie and Gemini Robotics? MuJoCo provides 
 
 What are Critical Capability Levels (CCLs) in Google DeepMind's Frontier Safety Framework? CCLs are explicit capability thresholds in high-risk domains such as cybersecurity exploitation, biosecurity, and autonomous self-replication. Before deploying a model approaching any threshold, DeepMind applies targeted security controls and deployment mitigations - a governance blueprint enterprises can adapt into internal pre-production AI release checklists.
 
-How do DeepMind's scientific breakthroughs flow into the Gemini element lineup? Advances in test-time search, long-context cross-modal attention, spatial grounding, and formal verification developed across AlphaProof, AlphaEvolve, and robotics feed directly into Gemini Argon, Gemini Carbon, Gemini Neon, Gemini Hydrogen, and open-weight Gemma models.
+How do DeepMind's scientific breakthroughs flow into the Gemini element lineup? Advances in test-time search, long-context cross-modal attention, spatial grounding, and formal verification developed across AlphaProof, AlphaEvolve, and robotics feed directly into Gemini Cobalt, Gemini Carbon, Gemini Neon, Gemini Hydrogen, and open-weight Gemma models.
 
 ---
 

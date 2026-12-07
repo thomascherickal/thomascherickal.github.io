@@ -14,27 +14,27 @@ Our engagement rates are calibrated across six distinct economic classifications
  academic mandate, or early venture stage should never preclude ambitious engineering teams from deploying
  frontier Generative AI agents and local LLM pipelines.
 
-### Tier 1: High-Income
+## Tier 1: High-Income
 
 World Bank High-Income Economies & Global Enterprise Hubs
 
-### Upper-Middle-Income Economies
+## Upper-Middle-Income Economies
 
 World Bank Upper-Middle-Income Digital Ecosystems & Emerging Tech Hubs
 
-### Lower-Middle & Low-Income Economies
+## Lower-Middle & Low-Income Economies
 
 World Bank Lower-Middle & Low-Income Tech Ecosystems
 
-### Early-Stage Tech Startups
+## Early-Stage Tech Startups
 
 Global Pre-Seed, Seed & Bootstrapped Software Builders
 
-### Universities, Labs & Non-Profits
+## Universities, Labs & Non-Profits
 
 Higher Education, Research Labs & Registered Non-Profits (including US 501(c)(3))
 
-### Crisis-Affected & Under-Resourced Regions
+## Crisis-Affected & Under-Resourced Regions
 
 Crisis-Affected Regions, Displaced Builders & Under-Resourced Tech Collectives
 

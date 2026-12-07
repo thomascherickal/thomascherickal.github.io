@@ -541,13 +541,13 @@ agy run \
 <h2>Multi-Model Selection Across Engineering Workloads</h2>
 <p>One of the strongest design choices in Antigravity IDE is multi-model routing. Not every step in a software project requires the heaviest reasoning model. Using a slow frontier model to rename twenty CSS classes wastes both time and quota, while using a tiny fast model to design a distributed locking protocol invites subtle bugs.</p>
 <p>Effective teams match models to task complexity across three tiers:</p>
-<ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;"><li><strong>Heavy Reasoning Tier (Gemini Argon / Gemini Carbon):</strong> Use for architectural design, hard concurrency bugs, security reviews, and multi-hour refactors where getting the plan right saves days of rework.</li><li><strong>Balanced Production Tier (Gemini Neon):</strong> Use for everyday feature development, multi-file coding, pull request reviews, and coordinating subagents.</li><li><strong>High-Speed Worker Tier (Gemini Hydrogen):</strong> Use for parallel file searches, boilerplate generation, documentation formatting, and rapid test scaffolding.</li></ul>
+<ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;"><li><strong>Heavy Reasoning Tier (Gemini Cobalt / Gemini Carbon):</strong> Use for architectural design, hard concurrency bugs, security reviews, and multi-hour refactors where getting the plan right saves days of rework.</li><li><strong>Balanced Production Tier (Gemini Neon):</strong> Use for everyday feature development, multi-file coding, pull request reviews, and coordinating subagents.</li><li><strong>High-Speed Worker Tier (Gemini Hydrogen):</strong> Use for parallel file searches, boilerplate generation, documentation formatting, and rapid test scaffolding.</li></ul>
 <p>By letting a coordinator agent plan on a strong reasoning model and fan out mechanical file edits to faster workers, teams achieve both high code quality and fast turnaround. This same pattern applies whether you are working on an individual developer plan or an enterprise team deployment.</p>
 <div class="diagram-container content-card" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);padding:1.5rem;margin:1.75rem 0;">
 <div class="mermaid">
 graph TD
     T["Incoming Engineering Task"]:::gold --> Q{"Complexity Level?"}:::rose
-    Q -- "Architecture or Hard Bug" --> H["Gemini Argon / Carbon"]:::purple
+    Q -- "Architecture or Hard Bug" --> H["Gemini Cobalt / Carbon"]:::purple
     Q -- "Multi-File Feature or PR" --> M["Gemini Neon"]:::cyan
     Q -- "Bulk Edits or Fast Search" --> F["Gemini Hydrogen"]:::emerald
     H --> G["Shared Verification Gate"]:::gold

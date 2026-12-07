@@ -627,7 +627,7 @@ if response.candidates and response.candidates[0].grounding_metadata:
 <li><strong>Thinking Summaries (<code>thinking_summaries: "auto"</code>):</strong> Emits concise progress summaries during streaming or polling so applications can show users which sources and hypotheses the agent is evaluating in real time.</li>
 <li><strong>Visualizations (<code>visualization: "auto"</code>):</strong> Enables the agent to generate supporting charts and visual summaries alongside cited narrative tables.</li>
 <li><strong>Blended Enterprise Grounding (<code>file_search</code> and <code>mcp_server</code>):</strong> Combines live Google Search with persistent embeddings in <a class="gold-link" href="#references">Gemini File Search stores</a> and authenticated remote Model Context Protocol (MCP) servers - with optional <code>allowed_tools</code> allowlisting - so the agent cross-references private company records, deployment trackers, or BigQuery datasets against public web findings.</li>
-<li><strong>Stateful Follow-Up Analysis (<code>previous_interaction_id</code>):</strong> Once the background report completes, your application can pass the finished interaction ID to Gemini Argon or Gemini Carbon to drill into specific sections, reformat tables, or extract JSON without re-running the research loop.</li>
+<li><strong>Stateful Follow-Up Analysis (<code>previous_interaction_id</code>):</strong> Once the background report completes, your application can pass the finished interaction ID to Gemini Cobalt or Gemini Carbon to drill into specific sections, reformat tables, or extract JSON without re-running the research loop.</li>
 </ul>
 <div class="code-window" style="background:#040711;border:1px solid rgba(56,189,248,0.32);border-left:3px solid var(--cyan);border-radius:10px;margin:1.5rem 0;overflow:hidden;">
 <div class="code-bar" style="display:flex;justify-content:space-between;align-items:center;padding:0.55rem 1rem;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.08);">
@@ -768,7 +768,7 @@ print(followup.output_text)</code></pre>
       <ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0.65rem 1.25rem;padding-left:1.2rem;margin:0.75rem 0 0;">
         <li><a class="gold-link" href="google-gemini-101.html">Google Gemini 101 Engineering Guide</a></li>
         <li><a class="gold-link" href="google-deepmind.html">Google DeepMind Systems Guide</a></li>
-        <li><a class="gold-link" href="google-gemini-4-cobalt.html">Google Gemini Argon Reasoning Guide</a></li>
+        <li><a class="gold-link" href="google-gemini-4-cobalt.html">Google Gemini Cobalt Reasoning Guide</a></li>
         <li><a class="gold-link" href="../business-services/business-service-gemini-research-training.html">Business Service: Google Gemini Research &amp; Engineering Training</a></li>
       </ul>
     </section>

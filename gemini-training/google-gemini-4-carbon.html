@@ -683,7 +683,7 @@ print("".join(chunks))</code></pre>
 <tr style="border-bottom:2px solid rgba(251,191,36,0.45);text-align:left;color:var(--gold);">
 <th style="padding:0.75rem;">Capability / Attribute</th>
 <th style="padding:0.75rem;">Gemini Carbon (<code>gemini-4-carbon</code>)</th>
-<th style="padding:0.75rem;">Gemini Argon (<code>gemini-4-argon</code>)</th>
+<th style="padding:0.75rem;">Gemini Cobalt (<code>gemini-4-argon</code>)</th>
 <th style="padding:0.75rem;">Gemini Neon (<code>gemini-4-neon</code>) &amp; Hydrogen (<code>gemini-4-hydrogen</code>)</th>
 </tr>
 </thead>
@@ -739,7 +739,7 @@ print("".join(chunks))</code></pre>
 
 <article class="content-card" id="gemini-carbon-faq" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>Practical Questions When Running Gemini Carbon in Production</h2>
-<p><strong>How should teams choose between Gemini Carbon and Gemini Argon on a new workflow?</strong> Both share the same unified 1M-token context window, <code>thinking_level</code> controls, and built-in tool surface. Reach for Gemini Carbon first on sustained agentic coding loops, constraint verification, scientific exploration, and cybersecurity defense lifecycles, and evaluate both side by side on your own golden dataset before locking in a default.</p>
+<p><strong>How should teams choose between Gemini Carbon and Gemini Cobalt on a new workflow?</strong> Both share the same unified 1M-token context window, <code>thinking_level</code> controls, and built-in tool surface. Reach for Gemini Carbon first on sustained agentic coding loops, constraint verification, scientific exploration, and cybersecurity defense lifecycles, and evaluate both side by side on your own golden dataset before locking in a default.</p>
 <p><strong>When does a Gemini Carbon workflow actually need Long Decode?</strong> Most coding, refactoring, and compliance checks finish well under 64K output tokens and should stay on standard calls. Enable Long Decode via <code>background=True</code> or continuation tokens only when a single turn requires exhaustive deep reasoning plus large structured output - such as formal verification proofs, full-module security dossiers, or complex multi-file synthesis.</p>
 <p><strong>Can Gemini Carbon combine File Search, Code Execution, and custom function calling together?</strong> Yes. Through the Interactions API, you can bind persistent File Search stores for private documentation alongside built-in Code Execution and typed custom functions, allowing Carbon to query internal policy docs, test hypotheses in code, and return schema-validated audit reports in one coordinated flow.</p>
 <p><strong>How do engineering teams keep costs predictable when running Carbon inside CI pipelines?</strong> Trigger Gemini Carbon selectively on high-risk paths (such as authentication, billing, or infrastructure-as-code changes) rather than trivial documentation commits, default to <code>thinking_level="medium"</code>, keep rubric prefixes identical for implicit cache hits, and offload non-blocking nightly audits to the Batch API.</p>

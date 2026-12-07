@@ -14,7 +14,7 @@
 
 Let us be completely transparent right at the start: Gemini Krypton has not yet been officially released or launched by Google DeepMind. No official public API endpoint, no verified frontier benchmark scores, and no finalized token-budget specifications have been published for Gemini Krypton.
 
-Because responsible engineering depends on verified facts rather than hype, this article does not fabricate released benchmark numbers. Instead, we examine the core architectural directions that next-generation frontier models are designed to advance - ultra-scale sparse routing, multi-million-token unified memory, and recursive verification - and explain how engineering teams can build on released models like Gemini Argon and Gemini Carbon today while staying ready for future announcements on the Google DeepMind research blog.
+Because responsible engineering depends on verified facts rather than hype, this article does not fabricate released benchmark numbers. Instead, we examine the core architectural directions that next-generation frontier models are designed to advance - ultra-scale sparse routing, multi-million-token unified memory, and recursive verification - and explain how engineering teams can build on released models like Gemini Cobalt and Gemini Carbon today while staying ready for future announcements on the Google DeepMind research blog.
 
 ---
 
@@ -46,7 +46,7 @@ Because deeper verification consumes more thinking tokens, future frontier APIs 
 
 ## How to Build Recursive Verification Today on Released Models
 
-You do not need to wait for Gemini Krypton to benefit from recursive verification and strict token budgets. You can implement the exact same pattern today using released models like Gemini Argon and Gemini Carbon through the Google Gemini API documentation.
+You do not need to wait for Gemini Krypton to benefit from recursive verification and strict token budgets. You can implement the exact same pattern today using released models like Gemini Cobalt and Gemini Carbon through the Google Gemini API documentation.
 
 #### `recursive_gate_today.py`
 ```python
@@ -92,7 +92,7 @@ frontier_policy:
 
 Because Gemini Krypton has not yet been officially released, the smartest investment an engineering or research team can make today is building a private, high-difficulty evaluation suite. Public leaderboards quickly become noisy and rarely reflect the messy realities of your own codebase, scientific data, or regulatory domain.
 
-Start by collecting twenty to thirty genuinely hard tasks that currently stump fast models or require hours of senior human effort: a multi-service concurrency bug, a dense cross-document compliance audit, a complex mathematical optimization problem, or a large legacy refactor. For each task, store the exact input files, the strict pass/fail grading criteria, and a baseline score recorded on today's released Gemini Argon and Gemini Carbon models.
+Start by collecting twenty to thirty genuinely hard tasks that currently stump fast models or require hours of senior human effort: a multi-service concurrency bug, a dense cross-document compliance audit, a complex mathematical optimization problem, or a large legacy refactor. For each task, store the exact input files, the strict pass/fail grading criteria, and a baseline score recorded on today's released Gemini Cobalt and Gemini Carbon models.
 
 Once Google DeepMind officially announces and releases Gemini Krypton, you will not have to guess whether it is worth adopting. You simply run your private benchmark suite, compare accuracy, verification reliability, and turnaround time directly against your baseline, and route only the exact workloads where the new frontier tier delivers a clear, measurable advantage.
 
@@ -112,7 +112,7 @@ Until an official launch announcement arrives, keep iterating on your verificati
 
 ## Standardizing on the Interactions API, Long Decode, and Verifier Governance Today
 
-While Gemini Krypton remains unreleased with no public endpoint or published benchmark profile, Google has already shipped the core API primitives that frontier verification pipelines depend on. Standardizing your architecture on the released Gemini Interactions API (client.interactions.create in google-genai) today lets you run disciplined multi-stage verification on released Gemini Argon, Gemini Carbon, and Gemini Neon while keeping any future frontier upgrade a single configuration swap.
+While Gemini Krypton remains unreleased with no public endpoint or published benchmark profile, Google has already shipped the core API primitives that frontier verification pipelines depend on. Standardizing your architecture on the released Gemini Interactions API (client.interactions.create in google-genai) today lets you run disciplined multi-stage verification on released Gemini Cobalt, Gemini Carbon, and Gemini Neon while keeping any future frontier upgrade a single configuration swap.
 
 - Stateful Multi-Round Verification: Chain draft generation and independent critique rounds with previous_interaction_id so the server maintains full context and structured thought steps without fragile client-side history reconstruction.
 - Background Execution and Long Decode: Released element-named models already share a unified 1,048,576-token window across input, thinking, and output tokens. Setting background=True enables long-decode runs beyond the 65,536-token synchronous ceiling up to 1,048,576 tokens across continuation hops, with repeated hop inputs automatically discounted up to 95 percent via implicit caching as described in the Gemini Long Decode guide.
@@ -179,7 +179,7 @@ Keep architectural roadmaps strictly grounded by separating officially released,
 
 Has Google DeepMind officially released Gemini Krypton or published verified benchmarks? No. As of now, Gemini Krypton has not been officially released, and there are no public API identifiers, pricing schedules, or verified benchmark tables. Always verify active models against the official Google Gemini API Models registry.
 
-Should engineering teams delay frontier AI projects until Gemini Krypton launches? No. Waiting for an unannounced release stalls immediate engineering value. Deploy production verification pipelines today on released Gemini Argon, Gemini Carbon, and Gemini Neon behind a config-driven model registry so future frontier tiers drop in cleanly.
+Should engineering teams delay frontier AI projects until Gemini Krypton launches? No. Waiting for an unannounced release stalls immediate engineering value. Deploy production verification pipelines today on released Gemini Cobalt, Gemini Carbon, and Gemini Neon behind a config-driven model registry so future frontier tiers drop in cleanly.
 
 Why does standardizing on the Interactions API help with future frontier upgrades? The Interactions API decouples your workflow orchestration - stateful turns via previous_interaction_id, asynchronous background=True long decode, thinking controls, and schema-enforced response_format payloads - from individual model strings. When a stronger frontier tier launches, you benchmark it against the exact same orchestration contract without rewriting application plumbing.
 
@@ -198,7 +198,7 @@ Official documentation, research papers, and developer guides referenced in this
 - Gemini API Thinking Guide - Official thinking-level specifications across released Gemini models.
 - Gemini API Long Decode Guide - Unified 1M-token window, background continuation, and implicit caching mechanics.
 - Gemini API Structured Outputs - Constraining verifier verdicts with unified response_format schemas.
-- Gemini Argon Engineering Guide - Deploying today's released frontier reasoning architecture.
+- Gemini Cobalt Engineering Guide - Deploying today's released frontier reasoning architecture.
 - Gemini Carbon Engineering Guide - Deep multi-step debugging and architectural verification on released models.
 
 ---

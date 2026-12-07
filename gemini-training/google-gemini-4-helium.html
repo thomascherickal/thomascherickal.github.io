@@ -528,15 +528,15 @@ flowchart TD
 <article class="content-card" id="expected-architecture" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);">
 <h2>Expected Architectural Focus Areas for Ultra-Fast Inference</h2>
 <p>While exact internal parameters remain unannounced until launch, modern ultra-lightweight models in Google's ecosystem share four consistent engineering priorities:</p>
-<ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;"><li><strong>Aggressive Distillation From Frontier Teachers:</strong> Training a compact student model on high-quality reasoning traces produced by larger models like Gemini Argon and Gemini Carbon so it punches above its weight on structured tasks.</li><li><strong>Ultra-Low Time-to-First-Token (TTFT):</strong> Optimizing attention and decoding pathways so interactive UI features, live captions, and voice pipelines feel instantaneous to end users.</li><li><strong>Strict Schema Compliance:</strong> Ensuring that even a lightweight model reliably outputs valid JSON without extra chatter, making it safe for automated backend pipelines.</li><li><strong>High Concurrency and Batching:</strong> Serving thousands of parallel classification, tagging, or moderation requests per minute without queue spikes.</li></ul>
-<p>Notice what this tier is <em>not</em> meant to replace: deep multi-file software architecture, complex legal reasoning, or long-horizon autonomous planning. Those workloads remain the domain of Gemini Neon, Gemini Carbon, and Gemini Argon.</p>
+<ul style="padding-left:1.5rem;color:var(--text-secondary);line-height:1.8;margin-bottom:1.25rem;"><li><strong>Aggressive Distillation From Frontier Teachers:</strong> Training a compact student model on high-quality reasoning traces produced by larger models like Gemini Cobalt and Gemini Carbon so it punches above its weight on structured tasks.</li><li><strong>Ultra-Low Time-to-First-Token (TTFT):</strong> Optimizing attention and decoding pathways so interactive UI features, live captions, and voice pipelines feel instantaneous to end users.</li><li><strong>Strict Schema Compliance:</strong> Ensuring that even a lightweight model reliably outputs valid JSON without extra chatter, making it safe for automated backend pipelines.</li><li><strong>High Concurrency and Batching:</strong> Serving thousands of parallel classification, tagging, or moderation requests per minute without queue spikes.</li></ul>
+<p>Notice what this tier is <em>not</em> meant to replace: deep multi-file software architecture, complex legal reasoning, or long-horizon autonomous planning. Those workloads remain the domain of Gemini Neon, Gemini Carbon, and Gemini Cobalt.</p>
 <div class="diagram-container content-card" style="background:#000000;border:1.5px solid rgba(251, 191, 36, 0.45);padding:1.5rem;margin:1.75rem 0;">
 <div class="mermaid">
 graph TD
     I["Incoming Application Request"]:::gold --> R["Fast Intent and Complexity Router"]:::cyan
     R -- "Simple Classify / Extract / Tag" --> L["Flash-Lite Tier (Future Gemini Helium)"]:::emerald
     R -- "Coding / Multi-Step Tool Use" --> M["Gemini Neon"]:::purple
-    R -- "Deep Architecture / Synthesis" --> H["Gemini Argon or Carbon"]:::rose
+    R -- "Deep Architecture / Synthesis" --> H["Gemini Cobalt or Carbon"]:::rose
     L --> O["Fast Structured Response"]:::gold
     M --> O
     H --> O
