@@ -2,7 +2,8 @@
 ## Business AI Transformation Service - Thomas Cherickal
 
 > **// BUSINESS SERVICE - AI DEVELOPER TRAINING**  
-> **Business transformation, verification, and implementation.**
+> **Everything you need to know about our AI engineering services and workforce training programs for
+ Individuals, Freshers, Developers, Corporate Staff, Management, and CXOs.**
 
 ---
 

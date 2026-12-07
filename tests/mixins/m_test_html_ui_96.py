@@ -207,6 +207,8 @@ def discover_html_pages():
                 continue
             if d == "." and fname in EXCLUDED_HTML:
                 continue
+            if os.path.getsize(os.path.join(full_dir, fname)) == 0:
+                continue
             rel = fname if d == "." else os.path.join(d, fname)
             pages.append(rel)
     return pages

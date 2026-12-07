@@ -8,58 +8,105 @@
 
 ## Frequently Asked Questions
 
-### 1. How is custom software development priced for Python AI, Go Cloud, and Rust Systems projects?
+### 1. How is custom software development priced for Python AI, Go Cloud, and Rust
+ Systems projects?
 *Development: Rates · FAQ #67*  
 Custom engineering projects are priced independently of AI Training workshops on our dedicated
- Development Pricing page, using standard US company baseline rates for highly modular, 100% test-coverage codebases:
+ Development Pricing page, using standard US
+ company baseline rates for highly modular, 100% test-coverage codebases:
 
-- Python AI Engineer ($150/hr US Baseline, 6 Focused Projects): $8,000 Local LLM Serving Stack, $9,000 LLM Eval & TDD Suite, $10,000 Multi-Agent & MCP Server, $11,000 FastAPI Microservice, $14,000 LoRA/QLoRA Pipeline, and $15,000 Private GraphRAG Engine.
+- Python AI Engineer ($150/hr US
+ Baseline, 6 Focused Projects):
+$8,000 Local LLM Serving
+ Stack, $9,000 LLM Eval &
+ TDD Suite, $10,000
+ Multi-Agent & MCP Server,
+ $11,000 FastAPI
+ Microservice, $14,000
+ LoRA/QLoRA Pipeline, and
+ $15,000 Private GraphRAG
+ Engine.
 
-- Go Cloud Engineer ($175/hr US Baseline, 6 Focused Projects): $10,000 Distroless K8s & OTel Service, $12,000 AI FinOps Budget Proxy, $13,000 Concurrent SSE Stream Broker, $13,500 Zero-Trust PII Proxy, $14,000 TinyGo Cloudflare Workers AI Gateway, and $15,000 High-Throughput gRPC Service.
+- Go Cloud Engineer ($175/hr US
+ Baseline, 6 Focused Projects):
+$10,000 Distroless K8s &
+ OTel Service, $12,000 AI
+ FinOps Budget Proxy,
+ $13,000 Concurrent SSE
+ Stream Broker, $13,500
+ Zero-Trust PII Proxy, $14,000
+ TinyGo Cloudflare Workers AI Gateway, and
+ $15,000 High-Throughput gRPC
+ Service.
 
-- Rust Systems Engineer ($200/hr US Baseline, 6 Focused Projects): $12,000 PyO3 Python Accelerator, $14,000 WebAssembly Scanner, $15,000 Async Tokio Agent Worker, $16,000 Pure Rust CPU SLM Runner, $17,000 Tauri AI Desktop Shell, and $18,000 Vendor-Neutral wgpu/WGSL Kernel.
+- Rust Systems Engineer ($200/hr US
+ Baseline, 6 Focused Projects):
+$12,000 PyO3 Python
+ Accelerator, $14,000
+ WebAssembly Scanner,
+ $15,000 Async Tokio
+ Agent Worker, $16,000 Pure
+ Rust CPU SLM Runner,
+ $17,000 Tauri AI Desktop
+ Shell, and $18,000
+ Vendor-Neutral wgpu/WGSL Kernel.
 
 ---
 
 ### 2. Does 6-Tier Purchasing Power Parity (PPP) apply to software development projects?
 *Development: Parity · FAQ #68*  
-Yes. All 6 global Purchasing Power Parity tiers apply directly to the US company baseline development rates across 195 countries:
+Yes. All 6 global Purchasing Power Parity tiers apply directly to the US company
+ baseline development rates across 195 countries:
 
 - Tier 1 (High-Income: USA, UK, EU, etc.): 100% standard US baseline rate (0% off).
 
 - Tier 2 (Upper-Middle: Brazil, Malaysia, etc.): 75% rate (25% parity discount).
 
-- Tier 3 (Lower-Middle & Low-Income: India, Egypt, etc.): 50% rate (50% parity discount).
+- Tier 3 (Lower-Middle & Low-Income: India, Egypt, etc.): 50% rate (50% parity
+ discount).
 
 - Tier 4 (Early-Stage Tech Startups <$1M Funding): 50% flat startup discount.
 
-- Tier 5 (Colleges, Universities & Non-Profits): 25% rate (75% academic/non-profit discount).
+- Tier 5 (Colleges, Universities & Non-Profits): 25% rate (75%
+ academic/non-profit discount).
 
-- Tier 6 (Crisis-Affected Regions & UN LDCs): Custom subsidized relief quote (Tier 6 takes precedence over Tier 3).
+- Tier 6 (Crisis-Affected Regions & UN LDCs): Custom subsidized relief quote
+ (Tier 6 takes precedence over Tier 3).
 
 ---
 
-### 3. What does "highly modular, 100% test coverage" include in every development project?
+### 3. What does "highly modular, 100% test coverage" include in every development
+ project?
 *Development: Quality · FAQ #69*  
-Every Python AI, Go Cloud, and Rust Systems project ships as production-grade software rather than throwaway prototypes:
+Every Python AI, Go Cloud, and Rust Systems project ships as production-grade software rather than
+ throwaway prototypes:
 
-- Cohesive Modularity: Single-responsibility modules with strict static types (mypy/Pydantic in Python, typed interfaces in Go, Cargo workspaces in Rust).
+- Cohesive Modularity: Single-responsibility modules with strict static types
+ (mypy/Pydantic in Python, typed interfaces in Go, Cargo workspaces in Rust).
 
-- 100% Automated Test Coverage: Enforced CI test suites via pytest, go test -race -cover, and cargo test before each milestone sign-off.
+- 100% Automated Test Coverage: Enforced CI test suites via pytest,
+ go test -race -cover, and cargo test before each milestone sign-off.
 
-- Deterministic Verification: Reproducible Docker/CI builds, schema validation, and performance benchmarks so your internal team can maintain and extend the codebase immediately.
+- Deterministic Verification: Reproducible Docker/CI builds, schema validation, and
+ performance benchmarks so your internal team can maintain and extend the codebase immediately.
 
 ---
 
-### 4. How do milestone payments, upfront deposits, and IP ownership work for software development?
+### 4. How do milestone payments, upfront deposits, and IP ownership work for software
+ development?
 *Development: Billing & IP · FAQ #70*  
-Software development projects follow the same zero-risk commercial architecture as our AI Training programs:
+Software development projects follow the same zero-risk commercial architecture as our AI Training
+ programs:
 
-- $0 Upfront Deposit: Zero advance payment required before scoping and first milestone delivery.
+- $0 Upfront Deposit: Zero advance payment required before scoping and first
+ milestone delivery.
 
-- 10 Equal Milestone Installments (10% each): Invoiced strictly after each verified milestone deliverable passes its 100% test coverage gate.
+- 10 Equal Milestone Installments (10% each): Invoiced strictly after each verified
+ milestone deliverable passes its 100% test coverage gate.
 
-- Walkaway Guarantee & Full IP: Walk away during or after Milestone 1 owing $0, or after any later milestone owing nothing beyond completed milestones; 100% client IP ownership / Apache 2.0 licensing is granted strictly upon full completion (never on early walk-away).
+- Walkaway Guarantee & Full IP: Walk away during or after Milestone 1 owing $0,
+ or after any later milestone owing nothing beyond completed milestones; 100% client IP ownership /
+ Apache 2.0 licensing is granted strictly upon full completion (never on early walk-away).
 
 ---
 
@@ -93,25 +140,38 @@ Settlement links and wire routing instructions are dispatched directly upon reac
 ### 6. What is the Schedule of Payment?
 *Payment:
  Schedule & Milestones · FAQ #50*  
-All AI Training and Software Development payments start with $0 upfront and are distributed into 10 equal installments of 10%, mapped directly to completed milestone blocks across all 6 Purchasing Power Parity tiers:
+All AI Training and Software Development payments start with $0 upfront and are
+ distributed into 10 equal installments of 10%, mapped directly to completed milestone blocks across
+ all 6 Purchasing Power Parity tiers:
 
 - 2-Month AI
- Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): 10 equal installments of 10% ($100 / $75 / $50 / $50 / $25 / Custom USD each), due after Days 5, 10, 15, 20,
- 25, 30, 35, 40, 45, and 50 across 60 days. Covers up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD), with Apache 2.0 license to all training materials granted upon completion.
+ Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD):
+10 equal installments of 10% ($100 / $75 / $50 / $50 / $25 / Custom USD each), due after Days 5, 10, 15, 20,
+ 25, 30, 35, 40, 45, and 50 across 60 days. Covers
+ up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at
+ +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD), with Apache 2.0 license to all training materials granted upon completion.
 
-- 10-Day Service Picks ($100 / $75 / $50 / $50 / $25 / Custom USD):
+- 10-Day Service Picks
+ ($100 / $75 / $50 / $50 / $25 / Custom USD):
 10 equal installments of 10% ($10 / $7.50 / $5 / $5 / $2.50 / Custom USD each), due after Days 1
- through 10 of completed milestone progress. Covers up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD). 5 days of dedicated support are 100% included ($0 charge).
+ through 10 of completed milestone progress. Covers
+ up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at
+ +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
+ 5 days of
+ dedicated support are 100% included ($0 charge).
 
-- Software Development Projects (Python AI, Go Cloud, Rust Systems):
- Strictly $0 upfront and 10 equal installments of 10% due only after each verified software milestone passes its 100% automated test coverage gate, with Apache 2.0 client IP licensing granted upon full completion.
+- Software Development Projects (Python
+ AI, Go Cloud, Rust Systems):
+ Strictly $0 upfront and 10 equal installments of 10% due only after each verified software milestone passes its 100%
+ automated test coverage gate, with Apache 2.0 client IP licensing granted upon full completion.
 
 - Dedicated Support Included ($0 Extra
  Charge):
  All dedicated support (assistance, Q&A, code reviews, and written materials licensed under
  Apache 2.0) is 100% included in the base engagement price with zero additional invoices.
 
-Live training sessions run Monday through Friday (Saturdays and Sundays are holidays). You never pay ahead of delivery
+Live training sessions run Monday through Friday (Saturdays and Sundays are holidays). You never pay
+ ahead of delivery
  - each installment is settled strictly as milestones are achieved.
 
 ---
@@ -178,23 +238,36 @@ Because support periods carry zero extra
 
 - Tier 1 (High-Income Economies,
  100%):
-$1,000 flagship / $100 individual service (30d/5d support 100% included at $0 USD).
+$1,000 flagship /
+ $100 individual service
+ (30d/5d
+ support 100% included at $0 USD).
 
 - Tier 2 (Upper-Middle-Income, 25%
  Off):
-$750 flagship / $75 individual service (30d/5d support 100% included at $0 USD).
+$750 flagship /
+ $75 individual service
+ (30d/5d
+ support 100% included at $0 USD).
 
 - Tier 3 & 4
  (Lower-Middle/Low-Income & Startups, 50% Off):
-$500 flagship / $50 individual service (30d/5d support 100% included at $0 USD).
+$500 flagship /
+ $50 individual service
+ (30d/5d
+ support 100% included at $0 USD).
 
 - Tier 5 (Academia & Non-Profits,
  75% Off):
-$250 flagship / $25 individual service (30d/5d support 100% included at $0 USD).
+$250 flagship /
+ $25 individual service
+ (30d/5d
+ support 100% included at $0 USD).
 
 - Tier 6 (Crisis-Affected &
  Under-Resourced):
-Custom subsidized micro-rates with support 100% included.
+Custom subsidized micro-rates
+ with support 100% included.
 
 Every builder and business worldwide receives fair, equitable pricing. Explore our full matrix on the
  Pricing Page.
@@ -353,7 +426,9 @@ CXOs receive definitive strategic frameworks to lead business AI transformation 
 *Company:
  Founders · FAQ #07*  
 For founders, speed to customer validation is existential. Our curriculum enables founders to collapse
- multi-month product development cycles into focused execution sprints during the 30-day live training
+ multi-month product development cycles into focused execution sprints during the
+ 30-day live
+ training
  program.
 
 - Zero-to-One Scaffolding: Rapid generation of database schemas, API backends, and
@@ -487,19 +562,40 @@ Global MNCs gain a consistent, world-class standard of agentic software engineer
  quota and 30-day training plus 30-day support guarantee cover?
 *Pricing:
  Business Guarantee · FAQ #13*  
-Our Business Training bookings feature a fixed base investment of $1,000 / $750 / $500 / $500 / $250 / Custom USD across 6 parity tiers, covering up to 10 participants (+$100 per extra seat, max 20) for 2 calendar months (includes weekends as holidays) (30 days live training + 30 calendar days of dedicated guidance, assistance, and written guides
+Our Business Training bookings feature a fixed base investment of
+ $1,000 / $750 / $500 / $500 / $250 / Custom USD across 6 parity tiers, covering
+ up to 10 participants (+$100 per extra seat, max 20) for 2 calendar months (includes weekends as holidays)
+ (30 days
+ live training +
+ 30 calendar
+ days of dedicated guidance, assistance, and written guides
  licensed under Apache 2.0).
  There are no hidden licensing royalties or hourly surprise fees.
 
-- 30 Days Live Training Sprint: 30 live training days delivered Monday through Friday (Saturdays and Sundays are holidays), 4 hours per day.
+- 30
+ Days Live Training Sprint:
+30 live
+ training days delivered Monday through Friday (Saturdays and Sundays are holidays),
+ 4 hours per
+ day.
 
-- 30 Calendar Days of Included Support & Materials: 30 calendar days of post-training dedicated support ($0 extra charge), detailed guides, and source materials under Apache 2.0.
+- 30
+ Calendar Days of Included Support & Materials:
+30 calendar
+ days of post-training dedicated support ($0 extra charge), detailed guides, and source materials
+ under Apache 2.0.
 
 - Complete Digital Assets & Repos: Architecture blueprints, prompt design
  handbooks, and reproducible starter repositories included under Apache 2.0 upon full completion.
 
-- Up to 10 Learners Included: Base fee covers up to 10 participants. Additional
- seats scale transparently at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per extra seat across parity tiers up to a strict maximum of 20 seats.
+- Up to
+ 10
+ Learners Included: Base fee covers up to
+ 10
+ participants. Additional
+ seats scale transparently at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per extra seat across parity tiers up to a
+ strict maximum of
+ 20 seats.
 
 - Apache 2.0 Open Licensing: Unrestricted commercial use, modification, and
  deployment with attribution.
@@ -512,25 +608,39 @@ This 30+30 dual guarantee ensures your organization achieves lasting capability 
 ### 23. What are the fees if our training cohort exceeds 10 participants?
 *Pricing:
  Scale-Out · FAQ #14*  
-When a team includes more than 10 participants in a single cohort, pricing
+When a team includes more than
+ 10
+ participants in a single cohort, pricing
  scales simply, transparently, and predictably:
  +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD per
- additional seat up to a strict maximum of 20 seats.
+ additional seat up to a strict maximum of
+ 20 seats.
 
 - Parity Discounts Apply Directly: The qualifying country parity multiplier applies
- to the $100 Tier 1 extra-seat fee as well.
+ to the $100 Tier 1
+ extra-seat fee as well.
 
-- Tier 1 (Standard, 1.0X): $100 USD per additional participant.
+- Tier 1 (Standard, 1.0X):
+$100 USD per
+ additional participant.
 
-- Tier 2 (25% Parity Discount, 0.75X): $75 USD per additional participant.
+- Tier 2 (25% Parity Discount, 0.75X):
+$75 USD per
+ additional participant.
 
-- Tier 3 & Tier 4 (50% Parity / Startup Discount, 0.50X): $50 USD per additional
+- Tier 3 & Tier 4 (50% Parity / Startup Discount, 0.50X):
+$50 USD per
+ additional
  participant.
 
-- Tier 5 (75% Academia / Non-Profit Discount, 0.25X): $25 USD per additional
+- Tier 5 (75% Academia / Non-Profit Discount, 0.25X):
+$25 USD per
+ additional
  participant.
 
-- Tier 6 (Radical Equity / Subsidized): Custom subsidized micro-rates evaluated
+- Tier 6 (Radical Equity / Subsidized):
+Custom subsidized
+ micro-rates evaluated
  case-by-case.
 
 Every participant receives full access to digital runbooks, sandboxes, post-training support, and the
@@ -542,7 +652,10 @@ Every participant receives full access to digital runbooks, sandboxes, post-trai
  multi-cohort deployments?
 *Pricing:
  Business Quotes · FAQ #15*  
-Because each cohort is capped at 20 seats and founder-led Flagship intake is strictly limited to 2 flagship cohorts per quarter, organizations training 50 to 5,000+ employees across multiple divisions schedule sequential or custom multi-cohort master service agreements (MSAs).
+Because each cohort is capped at
+ 20 seats and
+ founder-led Flagship intake is strictly limited to 2 flagship cohorts per quarter, organizations training 50 to 5,000+ employees
+ across multiple divisions schedule sequential or custom multi-cohort master service agreements (MSAs).
 
 - Volume Economies: Graduated volume discounts that reduce blended per-participant
  costs significantly across multi-cohort schedules.
@@ -556,7 +669,8 @@ Because each cohort is capped at 20 seats and founder-led Flagship intake is str
 - Executive Advisory Retainers: Optional fractional advisory retainers for
  continuous C-suite architectural guidance post-rollout.
 
-Response SLA: within one week. Delivered 100% remote worldwide.
+Response SLA: within one week. Delivered 100% remote
+ worldwide.
 
 ---
 
@@ -564,15 +678,24 @@ Response SLA: within one week. Delivered 100% remote worldwide.
  program?
 *Pricing:
  Individual Services · FAQ #52*  
-Yes, absolutely. Clients (teams and individuals) have complete freedom to pick and choose individual services
- from our 16-service catalogue without committing to a full 2-month Flagship package.
+Yes, absolutely. Clients (teams and individuals) have complete freedom to pick and
+ choose individual services
+ from our 16-service catalogue without committing to a
+ full 2-month Flagship package.
 
 - Individual Service Pick Pricing:
 $100 / $75 / $50 / $50 / $25 / Custom
- USD per service covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
+ USD per service covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at
+ +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
 
-- Delivery Cadence: Every individual service includes 5 days of live,
- hands-on engineering training (4 hours/day Mon-Fri) followed by 5 days of dedicated operational support
+- Delivery Cadence: Every individual service includes
+ 5
+ days of live,
+ hands-on engineering training
+ (4
+ hours/day Mon-Fri) followed by
+ 5
+ days of dedicated operational support
  and doubt clarification ($0 extra charge, 10 days total coverage per service).
 
 - Zero Lock-in: Select 1, 2, 3, or more specific services (e.g. Local LLMs + Claude
@@ -589,10 +712,15 @@ Individual service picks allow teams to solve high-priority architectural bottle
 Yes. Parity pricing is universally available for all service pricing across our
  entire offering catalogue and across all 195 countries.
 
-- Individual Service Pick Parity Rates ($100 Tier 1 Base): $100 / $75 / $50 / $50 / $25 / Custom USD across Tiers 1 through 6 (up to 10 participants included).
+- Individual Service Pick Parity Rates
+ ($100 Tier 1 Base):
+$100 / $75 / $50 / $50 / $25 / Custom USD across Tiers 1 through 6 (up to
+ 10
+ participants included).
 
 - Transparent Application: Select your country or entity category in our
- interactive Pricing Page calculator to instantly calibrate and lock in your parity rate.
+ interactive Pricing Page calculator to
+ instantly calibrate and lock in your parity rate.
 
 No qualified engineering team or solo builder is turned away due to international exchange rate
  disparities.
@@ -656,7 +784,8 @@ Tier 3 is designated for World Bank lower-middle and low-income economies where 
 
 - Americas & Central Asia: Bolivia, Uzbekistan, Kyrgyzstan.
 
-Tier 6 (Subsidized / UN LDCs) takes precedence over Tier 3 when a country appears in both. Our goal is to ensure world-class agent engineering capabilities flourish within emerging software
+Tier 6 (Subsidized / UN LDCs) takes precedence over Tier 3 when a country appears in both. Our goal is to ensure world-class agent engineering
+ capabilities flourish within emerging software
  ecosystems.
 
 ---
@@ -667,7 +796,9 @@ Tier 6 (Subsidized / UN LDCs) takes precedence over Tier 3 when a country appear
  Tier 4 · FAQ #19*  
 Tier 4 is dedicated to supporting ambitious early-stage founders globally, regardless of geographical
  origin. Ventures qualifying under Tier 4 receive a flat 50% Startup Discount (0.50X
- multiplier: $500 USD Flagship / $50 USD Service Pick) with the full standard 2-month Flagship program timeline.
+ multiplier: $500 USD Flagship /
+ $50 USD Service Pick)
+ with the full standard 2-month Flagship program timeline.
 
 - Funding Threshold: Tech startups with under $1,000,000 USD in cumulative external
  equity capital.
@@ -678,7 +809,8 @@ Tier 4 is dedicated to supporting ambitious early-stage founders globally, regar
 - Top Accelerators: Active teams in Y Combinator, Techstars, Antler, 500 Global,
  Entrepreneur First, or regional incubators.
 
-- Full Program Timeline: Tier 4 startups receive the complete 2 calendar months (includes weekends as holidays) flagship curriculum and support window.
+- Full Program Timeline: Tier 4 startups receive the complete
+ 2 calendar months (includes weekends as holidays) flagship curriculum and support window.
 
 Early-stage startups preserve valuable equity while gaining production-grade multi-agent
  architectures.
@@ -735,7 +867,10 @@ Tier 6 engagements are reviewed directly by founder Thomas Cherickal on a missio
  discount) pricing?
 *Parity:
  Tier 5 Qualification · FAQ #46*  
-Qualification for Tier 5 (75% Parity Discount, 0.25X multiplier: $250 USD for Flagship AI Training, and $25 USD for Individual Service Picks) is
+Qualification for Tier 5 (75% Parity Discount, 0.25X multiplier:
+ $250 USD for Flagship AI
+ Training, and $25 USD for
+ Individual Service Picks) is
  straightforward and designed to support public education, open science, and humanitarian missions with
  minimal bureaucracy:
 
@@ -751,10 +886,16 @@ Qualification for Tier 5 (75% Parity Discount, 0.25X multiplier: $250 USD for Fl
  prominent public-interest open-source software libraries, research labs, or non-commercial AI
  evaluation initiatives.
 
-- Additional Seats: Tier 5 cohorts get the 75% discount on extra seats beyond 10 participants too: $25 USD
- per additional participant instead of the standard $100 USD (up to 20 seats max).
+- Additional Seats: Tier 5 cohorts get the 75% discount on extra seats beyond
+ 10
+ participants too: $25
+ USD
+ per additional participant instead of the standard
+ $100 USD (up to
+ 20 seats max).
 
-Response SLA: within one week. Delivered 100% remote worldwide.
+Response SLA: within one week. Delivered 100% remote
+ worldwide.
 
 ---
 
@@ -955,14 +1096,25 @@ All assets are clean, fully commented, and versioned for your internal engineeri
 
 ---
 
-### 42. How does the 30-day post-training support and free consultation for doubts work?
+### 42. How does the
+ 30-day
+ post-training support and free consultation for doubts work?
 *Support:
- 30-Day Window · FAQ #34*  
+ 30-Day
+ Window · FAQ #34*  
 True engineering learning happens when your team begins implementing concepts on live production
- workloads. Therefore, every Flagship contract includes 30 calendar days
+ workloads. Therefore, every Flagship contract includes
+ 30
+ calendar days
  of ongoing dedicated support
- and free doubt consultation ($0 extra charge) starting immediately after the 30-day live training sprint (for
- Individual Service Picks, 5 days of dedicated support follow the 5-day live training at $0 extra charge).
+ and free doubt consultation ($0 extra charge) starting immediately after the
+ 30-day live
+ training sprint (for
+ Individual Service Picks,
+ 5 days of
+ dedicated support follow the
+ 5-day live
+ training at $0 extra charge).
 
 - Direct Asynchronous Advisory: Dedicated communication channels for developers to
  ask questions, submit runtime stack traces, and debug agent edge cases.
@@ -971,7 +1123,9 @@ True engineering learning happens when your team begins implementing concepts on
  requests, MCP server schemas, and model routing rules.
 
 - Model Drift & Deprecation Fixes: Immediate guidance if provider APIs update
- or model weights deprecate during your 30-day support window.
+ or model weights deprecate during your
+ 30-day
+ support window.
 
 - Scheduled Doubt Sessions: Check-in calls to clarify architectural uncertainties
  and ensure stable production rollouts.
@@ -1038,10 +1192,12 @@ Our flagship Claude curriculum covers structured modules reflecting the
 - Claude Agents 101: Core loop primitives, system prompt architecture, tool
  invocation, and handling multi-step reasoning traces.
 
-- Claude Code & Desktop Workflows: Command-line terminal mastery, repository-wide
+- Claude Code & Desktop Workflows: Command-line terminal mastery,
+ repository-wide
  refactoring, Code Mode sandboxes, and Claude Desktop & Office automation.
 
-- Claude Plugins: Extending agent capabilities with unified domain skills, slash commands, custom subagents, and external connectors.
+- Claude Plugins: Extending agent capabilities with unified domain skills, slash
+ commands, custom subagents, and external connectors.
 
 - Claude MCP: Building custom Model Context Protocol client-server architectures
  connecting business data.
@@ -1132,20 +1288,36 @@ Engineering leadership gains total financial predictability over company-wide AI
 *Engagement:
  Guaranteed Duration · FAQ #43*  
 Every service engagement is governed by an explicit duration and included support guarantee tailored
- to teams and individuals (with founder-led Flagship intake capped at 2 flagship cohorts per quarter):
+ to teams and individuals (with founder-led Flagship intake capped at
+ 2 flagship cohorts per quarter):
 
-- AI Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): Strictly 30 days of live intensive
+- AI Training Flagship ($1,000 / $750 / $500 / $500 / $250 / Custom USD): Strictly
+ 30
+ days of live intensive
  training AND
- 30 calendar days of included support (2 calendar months (includes weekends as holidays), 4 hours per day Mon-Fri, 120 live
+ 30
+ calendar days of included support
+ (2 calendar months (includes weekends as holidays),
+ 4 hours per
+ day Mon-Fri, 120 live
  training
- hours total), covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
+ hours total), covering up to 10 participants (+$100 per extra seat, max 20) (extra seats scaled at
+ +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD).
  Phase 1 covers Architectural Scoping, Toolchains, Agent Orchestration, Local LLMs, AI-Assisted TDD,
  Production Handover & Apache 2.0 Licensing,
- followed by 30 calendar days ($0 extra charge) of technical assistance and doubt resolution.
+ followed by
+ 30 calendar
+ days ($0 extra charge) of technical assistance and doubt resolution.
 
-- Individual Pick Services ($100 / $75 / $50 / $50 / $25 / Custom USD): Strictly 5 days of intensive live training AND
- 5 days of included support (10 days total coverage, 4 hours per day Mon-Fri, 20 live training
- hours total), covering up to 10 participants (+$100 per extra seat, max 20), with extra seats scaled at +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD.
+- Individual Pick Services ($100 / $75 / $50 / $50 / $25 / Custom USD): Strictly
+ 5
+ days of intensive live training AND
+ 5 days of
+ included support (10 days total coverage,
+ 4 hours per
+ day Mon-Fri, 20 live training
+ hours total), covering up to 10 participants (+$100 per extra seat, max 20), with extra seats scaled at
+ +$100 / +$75 / +$50 / +$50 / +$25 / Custom USD.
 
 - Free Concurrency: All services and programs can freely overlap or run
  concurrently
@@ -1314,12 +1486,14 @@ Booking an engagement follows a straightforward, rapid 3-step onboarding workflo
  form below.
 
 - 2. Receive Proposal & Parity Quote: You receive a tailored
- program syllabus outline and milestone-based quote reflecting your verified parity tier within one week.
+ program syllabus outline and milestone-based quote reflecting your verified parity tier
+ within one week.
 
 - 3. Alignment & Launch: Upon contract execution and milestone agreement, we
  establish your sandbox environment and commence the engagement with $0 upfront payment.
 
-Inquire today to secure your team's preferred cohort dates (Flagship intake is capped at 2 flagship cohorts per quarter).
+Inquire today to secure your team's preferred cohort dates (Flagship intake is capped at
+ 2 flagship cohorts per quarter).
 
 ---
 

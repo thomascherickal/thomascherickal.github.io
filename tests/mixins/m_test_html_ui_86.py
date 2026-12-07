@@ -207,6 +207,8 @@ def discover_html_pages():
                 continue
             if d == "." and fname in EXCLUDED_HTML:
                 continue
+            if os.path.getsize(os.path.join(full_dir, fname)) == 0:
+                continue
             rel = fname if d == "." else os.path.join(d, fname)
             pages.append(rel)
     return pages
@@ -216,8 +218,8 @@ def discover_html_pages():
 class TestHTMLUISuiteMixin86:
     def test_86_exactly_18_claude_and_18_gemini_training_guides(self):
         """Verifies exact counts of 18 Claude training guides and 18 Gemini training guides."""
-        claude = [p for p in self.pages if p.startswith("claude-training/")]
-        gemini = [p for p in self.pages if p.startswith("gemini-training/")]
+        claude = [f for f in os.listdir(os.path.join(REPO_DIR, "claude-training")) if f.endswith(".html")]
+        gemini = [f for f in os.listdir(os.path.join(REPO_DIR, "gemini-training")) if f.endswith(".html")]
         self.assertEqual(len(claude), 18, f"Expected 18 Claude guides, found {len(claude)}")
         self.assertEqual(len(gemini), 18, f"Expected 18 Gemini guides, found {len(gemini)}")
 

@@ -39,7 +39,10 @@ Transparent World Bank FY2027 Purchasing Power Parity discounts across all 6 glo
 
 ## Simple Pricing, Clear Milestones, and Zero Upfront Cost
 
-Hiring consultants or commissioning custom software can feel risky when vendors demand large deposits before delivering anything. Our commercial trust architecture applies identically across both AI Training and Software Development (Python AI, Go Cloud, and Rust Systems): you never pay a single dollar upfront, and every engagement is divided into ten equal verified milestones.
+Hiring consultants or commissioning custom software can feel risky when vendors demand large deposits before
+ delivering anything. Our commercial trust architecture applies identically across both AI
+ Training and Software Development (Python AI, Go Cloud, and Rust Systems): you never
+ pay a single dollar upfront, and every engagement is divided into ten equal verified milestones.
 
 Here is how our zero-upfront, ten-milestone trust structure works across every engagement:
 
@@ -54,7 +57,8 @@ Figure 1: Zero-risk milestone flow across both AI Training and Software Developm
 
 ## Why This Eliminates Risk Across Development and Training
 
-Traditional agencies and training vendors demand 50% to 100% upfront before writing a line of tested code or running a live workshop. Our ten-milestone structure keeps you in complete control at every gate:
+Traditional agencies and training vendors demand 50% to 100% upfront before writing a line of tested code or
+ running a live workshop. Our ten-milestone structure keeps you in complete control at every gate:
 
 | What Matters | Typical Agency | Our Risk-Free Guarantee |
 | :--- | :--- | :--- |
@@ -65,21 +69,28 @@ Traditional agencies and training vendors demand 50% to 100% upfront before writ
 | Who Owns Code & Materials | Restrictive proprietary licenses, vendor lock-in, or extra licensing fees. | Full Apache 2.0 Commercial Rights: 100% client IP on custom code and Zero Charge Training Materials granted upon full completion. |
 | Fair Pricing Worldwide | Single high US/EU rate regardless of geography, venture stage, or academic mission. | 6-Tier Global PPP: Transparent parity pricing across 195 countries for both Software Development and AI Training. |
 
-Figure 2: Step-by-step milestone verification gate for both Software Development and AI Training.
+Figure 2: Step-by-step milestone verification gate for both Software Development and
+ AI Training.
 
-Verified codebases and live remote training designed to deliver measurable value from Milestone 1.
+Verified codebases and live remote training designed to deliver measurable value from
+ Milestone 1.
 
 ## Apache 2.0 Commercial Ownership for Code and Training Materials
 
-Upon full completion of your 10-milestone AI Training program or Software Development build, every custom Python, Go, or Rust repository, architecture blueprint, and all Zero Charge Training Materials transfer under the permissive Apache 2.0 License (note: the Apache 2.0 license is never granted if the client walks away early before full completion):
+Upon full completion of your 10-milestone AI Training program or Software Development build, every custom
+ Python, Go, or Rust repository, architecture blueprint, and all Zero Charge Training Materials
+ transfer under the permissive Apache 2.0 License (note: the Apache 2.0 license is never granted
+ if the client walks away early before full completion):
 
 - Commercial Deployment & Production Use: Deploy all custom Python, Go, and Rust source code, agent workflows, prompts, and training playbooks across commercial products without royalties upon full completion.
 - Resale, Modification & Distribution: Modify, package, extend, or distribute completed deliverables and training materials to your own clients and teams.
 - Organization-Wide Internal Sharing: Share completed repositories, runbooks, architecture guides, and curriculum assets freely across your entire organization.
 - Completion Gate & Attribution Terms: Granted strictly upon full completion of all 10 milestones (never granted on early walk-away), requiring only standard Apache 2.0 attribution and retention of license and notice files.
 
-Modular repositories, playbooks, and checklists your organization owns upon full completion.
+Modular repositories, playbooks, and checklists your organization owns upon full
+ completion.
 
 ## Ready to Start with Zero Financial Risk?
 
-Start an AI Training cohort or commission a modular Python, Go, or Rust software build with strictly $0 upfront and 10 equal verified milestones.
+Start an AI Training cohort or commission a modular Python, Go, or Rust software build with strictly $0 upfront
+ and 10 equal verified milestones.

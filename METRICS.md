@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-12-07 12:59:48 UTC` | Branch: `main` | Head Commit: `5ff8517`
+> **Automated Status Report** | Generated on `2026-12-07 13:24:25 UTC` | Branch: `main` | Head Commit: `8530472`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -11,14 +11,14 @@
 | Metric | Count | Details |
 | :--- | :--- | :--- |
 | **Total Tracked Files** | **988** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **267,061** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **243,757** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **7,899** | In-code and architectural documentation |
-| **Blank / Spacing Lines** | **15,405** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **57.09 MB (59,858,785 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **446,081 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **610** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-12-06** | Subject: "Developer Portfolio Component Added" |
+| **Total Lines of Source Code & Content** | **266,576** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **243,337** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **7,930** | In-code and architectural documentation |
+| **Blank / Spacing Lines** | **15,309** | Code formatting and structural layout |
+| **Total Repository Size (Tracked Assets)** | **57.01 MB (59,780,228 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **442,533 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **611** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-12-07** | Subject: "Portfolio Site Integrated" |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,15 +27,15 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 99 | 118,363 | 9.29 MB (9,736,690 bytes) | Production static web pages, services, frameworks & guides |
+| **HTML Documents** | 99 | 117,864 | 9.22 MB (9,668,681 bytes) | Production static web pages, services, frameworks & guides |
 | **CSS Stylesheets** | 25 | 15,884 | 393.31 KB (402,753 bytes) | Design tokens, animations, responsive layout & themes |
 | **JavaScript Scripts** | 100 | 37,042 | 5.02 MB (5,260,801 bytes) | Client-side interactivity, search, filter & components |
-| **Python Tooling** | 184 | 36,236 | 1.94 MB (2,032,799 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 146 | 17,143 | 1.19 MB (1,252,160 bytes) | Project documentation, sync mirrors, guidelines & rules |
-| **JSON Schemas & Data** | 123 | 42,283 | 1.85 MB (1,938,029 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
+| **Python Tooling** | 185 | 36,502 | 1.95 MB (2,045,350 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
+| **Markdown Documentation** | 146 | 17,112 | 1.18 MB (1,237,769 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **JSON Schemas & Data** | 122 | 42,062 | 1.84 MB (1,929,513 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
 | **Vector SVG Icons & Graphics** | 50 | 110 | 259.86 KB (266,094 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
 | **Raster Images (WebP, JPG, PNG)** | 191 | 0 | 24.86 MB (26,069,504 bytes) | Optimized feature hero graphics, social cards & assets |
-| **Config & Metadata** | 70 | 0 | 12.30 MB (12,899,955 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
+| **Config & Metadata** | 70 | 0 | 12.30 MB (12,899,763 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
 
 ---
 
@@ -43,11 +43,11 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 99 | 118,363 | 9.29 MB (9,736,690 bytes) | 10.0% |
-| `.json` | 123 | 42,283 | 1.85 MB (1,938,029 bytes) | 12.4% |
+| `.html` | 99 | 117,864 | 9.22 MB (9,668,681 bytes) | 10.0% |
+| `.json` | 122 | 42,062 | 1.84 MB (1,929,513 bytes) | 12.3% |
 | `.js` | 100 | 37,042 | 5.02 MB (5,260,801 bytes) | 10.1% |
-| `.py` | 184 | 36,236 | 1.94 MB (2,032,799 bytes) | 18.6% |
-| `.md` | 146 | 17,143 | 1.19 MB (1,252,160 bytes) | 14.8% |
+| `.py` | 185 | 36,502 | 1.95 MB (2,045,350 bytes) | 18.7% |
+| `.md` | 146 | 17,112 | 1.18 MB (1,237,769 bytes) | 14.8% |
 | `.css` | 25 | 15,884 | 393.31 KB (402,753 bytes) | 2.5% |
 | `.svg` | 50 | 110 | 259.86 KB (266,094 bytes) | 5.1% |
 | `.jpg` | 141 | 0 | 18.43 MB (19,330,293 bytes) | 14.3% |
@@ -58,8 +58,8 @@
 | `.zip` | 2 | 0 | 741.75 KB (759,557 bytes) | 0.2% |
 | `.csv` | 1 | 0 | 441.79 KB (452,392 bytes) | 0.1% |
 | `.jpeg` | 1 | 0 | 152.39 KB (156,047 bytes) | 0.1% |
-| `.txt` | 4 | 0 | 45.44 KB (46,530 bytes) | 0.4% |
-| `.xml` | 2 | 0 | 44.28 KB (45,345 bytes) | 0.2% |
+| `.txt` | 4 | 0 | 45.35 KB (46,436 bytes) | 0.4% |
+| `.xml` | 2 | 0 | 44.19 KB (45,247 bytes) | 0.2% |
 | `.docx` | 2 | 0 | 29.26 KB (29,963 bytes) | 0.2% |
 | `.wgsl` | 28 | 0 | 28.18 KB (28,858 bytes) | 2.8% |
 | `.ico` | 2 | 0 | 21.47 KB (21,985 bytes) | 0.2% |
@@ -79,13 +79,13 @@
 | **CSS Rule Blocks** | **2,523** | Modular selector rules across all stylesheets |
 | **CSS Design Tokens (`--var`)** | **278** | Standardized color palettes, typography, spacing & radii |
 | **FAQ Question Cards** | **192** | Rich searchable & filterable accordion cards |
-| **Primary Headings (`<h1>`)** | **88** | Strict single-H1 semantic hierarchy per page |
-| **Secondary Section Headings (`<h2>`)** | **865** | Structural topic subdivisions |
+| **Primary Headings (`<h1>`)** | **87** | Strict single-H1 semantic hierarchy per page |
+| **Secondary Section Headings (`<h2>`)** | **851** | Structural topic subdivisions |
 | **Card & Item Headings (`<h3>`)** | **674** | Individual service, question, and feature cards |
-| **Call-to-Action (CTA) Modules** | **99** | Standardized CTAs with Free LinkedIn Consultation rule |
-| **Canonical Links Configured** | **90** | 100% SEO canonical URL coverage across public pages |
-| **Open Graph Meta Tags** | **562** | Social preview cards across Twitter/LinkedIn/Facebook |
-| **Structured Data Blocks (JSON-LD)** | **91** | Schema.org FAQPage, Service, Person, Organization schemas |
+| **Call-to-Action (CTA) Modules** | **98** | Standardized CTAs with Free LinkedIn Consultation rule |
+| **Canonical Links Configured** | **89** | 100% SEO canonical URL coverage across public pages |
+| **Open Graph Meta Tags** | **555** | Social preview cards across Twitter/LinkedIn/Facebook |
+| **Structured Data Blocks (JSON-LD)** | **90** | Schema.org FAQPage, Service, Person, Organization schemas |
 
 ---
 
@@ -117,8 +117,8 @@
 | [`python/generate_favicons.py`](python/generate_favicons.py) | Dynamic multi-size favicon generator | Icon Resizer, Asset Pipeline |
 | [`python/generate_og_card.py`](python/generate_og_card.py) | OpenGraph social preview image generator | Pillow Compositor, Brand Styler |
 | [`python/hooks/post_edit_hook.py`](python/hooks/post_edit_hook.py) | IDE lifecycle hook triggering component updates on file modification | Hook Trigger, Event Dispatcher |
-| **Python Function Definitions** | **620 functions** across tooling scripts | Modular execution units |
-| **Python Class Definitions** | **153 classes** | Structured state containers |
+| **Python Function Definitions** | **621 functions** across tooling scripts | Modular execution units |
+| **Python Class Definitions** | **154 classes** | Structured state containers |
 
 ---
 
@@ -139,9 +139,9 @@
 ## 8. HTML UI Verification Suite Summary (`tests/test_html_ui.py`)
 
 - **Framework**: `BeautifulSoup4 + lxml (unittest)`
-- **Pages Scanned**: **72 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `7.75s`, Status: **PASSED**)
-- **Last Verified**: `2026-12-07 12:59:07 UTC`
+- **Pages Scanned**: **71 HTML pages**
+- **Summary**: **104 / 105 PASSED** (`1` failures, `7.73s`, Status: **FAILED**)
+- **Last Verified**: `2026-12-07 13:23:21 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -152,7 +152,7 @@
 | **Interactive Widgets & Page DOM Contracts** | 12 | 12 | 0 | 100.0% | **PASSED** |
 | **Structured Data, Assets & Hygiene** | 4 | 4 | 0 | 100.0% | **PASSED** |
 | **Production Error Scenarios & Fault Injection** | 15 | 15 | 0 | 100.0% | **PASSED** |
-| **HTML UI Total** | **105** | **105** | **0** | **100.0%** | **PASSED** |
+| **HTML UI Total** | **105** | **104** | **1** | **99.0%** | **FAILED** |
 
 ---
 
