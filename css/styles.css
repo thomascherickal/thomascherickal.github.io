@@ -403,8 +403,8 @@ main {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 900px;
-  height: 900px;
+  width: min(900px, 100%);
+  height: min(900px, 100vw);
   background: radial-gradient(ellipse, rgba(0, 212, 255, 0.06) 0%, transparent 70%);
   pointer-events: none;
 }
@@ -1003,7 +1003,7 @@ body.portfolio-page .section-sub {
 
 .roles-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 1.25rem;
 }
 
@@ -1173,7 +1173,7 @@ body.portfolio-page .section-sub {
 
 .tech-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 1.5rem;
 }
 
@@ -1779,7 +1779,7 @@ body.portfolio-page .section-sub {
 
 .collab-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
   gap: 1rem;
 }
 
@@ -2829,7 +2829,7 @@ footer {
 /* Tier Cards Grid */
 .tier-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
   gap: 1.5rem;
   margin-top: 2rem;
 }
@@ -3785,7 +3785,7 @@ footer {
 /* Workflow Split Grid for expertise.html (#how-this-gets-made) */
 .workflow-split-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1.5rem;
   margin: 2rem 0;
 }

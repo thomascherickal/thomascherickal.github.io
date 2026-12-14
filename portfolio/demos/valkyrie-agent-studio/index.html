@@ -32,7 +32,7 @@
   .count { font-size: .75rem; color: var(--muted); }
   main { padding: 22px; display: grid; gap: 18px; align-content: start; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; }
-  .agents { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; max-height: 220px; overflow-y: auto; }
+  .agents { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 10px; max-height: 220px; overflow-y: auto; }
   .agent-chip { padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--ink); text-align: left; cursor: pointer; font: inherit; font-size: .85rem; }
   .agent-chip[aria-pressed="true"] { border-color: var(--cyan); color: var(--cyan); font-weight: 600; }
   .tabs { display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 14px; }
@@ -45,7 +45,9 @@
   body.light .btn-gold { color: #fff; }
   .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 12px 0; }
   .note { font-size: .84rem; color: var(--muted); }
-  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+
+@media (max-width: 640px) { html, body { max-width: 100%; overflow-x: clip; padding-left: 10px; padding-right: 10px; box-sizing: border-box; } body * { min-width: 0; box-sizing: border-box; } h1, h2, h3, p, li, span, code, pre, a { overflow-wrap: anywhere; word-break: break-word; } button { white-space: normal; max-width: 100%; } }
 </style>
   <link rel="canonical" href="https://thedigitalfuturist.com/portfolio/demos/valkyrie-agent-studio/index.html">
   <meta name="description" content="Interactive browser sandbox covering 12 enterprise engineering roles and 240 specialized AI agents with typed contracts and deterministic previews.">

@@ -3,7 +3,7 @@ type: dataset
 title: "Google Antigravity Visual Assets"
 description: "Compressed visuals and architecture illustrations for Google Antigravity IDE and Chat documentation guides."
 tags: [assets, antigravity, google-ide, agentic-workflows]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Google Antigravity Visual Assets

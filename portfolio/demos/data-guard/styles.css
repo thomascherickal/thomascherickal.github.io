@@ -86,7 +86,7 @@ body {
 
 .stats-bar {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
   gap: 0.75rem;
 }
 
@@ -107,7 +107,7 @@ body {
 
 .workspace-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
   gap: 1.25rem;
 }
 
@@ -324,3 +324,11 @@ dialog::backdrop {
   max-height: 280px;
 }
 
+/* Mobile Responsive & Boundary Safeguards */
+@media (max-width: 640px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  main *, header *, section * { min-width: 0; box-sizing: border-box; }
+  h1, h2, h3, p, li, span, code, pre { overflow-wrap: anywhere; word-break: break-word; }
+  button, .btn { white-space: normal; max-width: 100%; }
+  .table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}

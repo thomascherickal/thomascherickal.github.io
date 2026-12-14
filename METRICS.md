@@ -1,6 +1,6 @@
 # Repository Code & Engineering Metrics
 
-> **Automated Status Report** | Generated on `2026-12-07 14:29:37 UTC` | Branch: `main` | Head Commit: `2ed810f`
+> **Automated Status Report** | Generated on `2026-12-14 05:59:05 UTC` | Branch: `main` | Head Commit: `c71d1455`
 > This report tracks comprehensive codebase, architectural, structural, and content metrics across `thomascherickal.github.io`.
 > Updated automatically on every build and push.
 
@@ -11,14 +11,14 @@
 | Metric | Count | Details |
 | :--- | :--- | :--- |
 | **Total Tracked Files** | **991** | Fully tracked Git artifacts |
-| **Total Lines of Source Code & Content** | **244,827** | All text, markup, styles & scripts |
-| **Source Code Lines (SLOC)** | **224,618** | Executable / renderable content lines |
-| **Comment & Documentation Lines** | **6,667** | In-code and architectural documentation |
-| **Blank / Spacing Lines** | **13,542** | Code formatting and structural layout |
-| **Total Repository Size (Tracked Assets)** | **55.02 MB (57,696,770 bytes)** | HTML, CSS, JS, Python, SVG & Images |
-| **Total Word Count (Prose & Technical)** | **445,063 words** | Educational, curriculum, & marketing prose |
-| **Total Git Commits** | **613** | Since repository inception (2023-03-30) |
-| **Latest Commit Date** | **2026-12-07** | Subject: "SEO Improvements and AEO Fixes." |
+| **Total Lines of Source Code & Content** | **244,958** | All text, markup, styles & scripts |
+| **Source Code Lines (SLOC)** | **224,656** | Executable / renderable content lines |
+| **Comment & Documentation Lines** | **6,693** | In-code and architectural documentation |
+| **Blank / Spacing Lines** | **13,609** | Code formatting and structural layout |
+| **Total Repository Size (Tracked Assets)** | **54.99 MB (57,657,633 bytes)** | HTML, CSS, JS, Python, SVG & Images |
+| **Total Word Count (Prose & Technical)** | **443,281 words** | Educational, curriculum, & marketing prose |
+| **Total Git Commits** | **614** | Since repository inception (2023-03-30) |
+| **Latest Commit Date** | **2026-12-07** | Subject: "SEO Improvements and AEO Fixes Verified." |
 | **Repository Authors & Maintainers** | **2** | Thomas Cherickal |
 
 ---
@@ -27,15 +27,15 @@
 
 | Category | Files | Total Lines | Total Size | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **HTML Documents** | 99 | 118,972 | 9.32 MB (9,775,405 bytes) | Production static web pages, services, frameworks & guides |
-| **CSS Stylesheets** | 25 | 15,876 | 393.13 KB (402,564 bytes) | Design tokens, animations, responsive layout & themes |
+| **HTML Documents** | 99 | 118,577 | 9.32 MB (9,774,569 bytes) | Production static web pages, services, frameworks & guides |
+| **CSS Stylesheets** | 25 | 16,378 | 405.30 KB (415,023 bytes) | Design tokens, animations, responsive layout & themes |
 | **JavaScript Scripts** | 100 | 37,068 | 5.02 MB (5,261,962 bytes) | Client-side interactivity, search, filter & components |
 | **Python Tooling** | 186 | 13,509 | 596.48 KB (610,796 bytes) | Component builders, pricing sync, MD-HTML mirrors & metrics |
-| **Markdown Documentation** | 146 | 17,158 | 1.19 MB (1,243,316 bytes) | Project documentation, sync mirrors, guidelines & rules |
+| **Markdown Documentation** | 146 | 17,182 | 1.18 MB (1,242,557 bytes) | Project documentation, sync mirrors, guidelines & rules |
 | **JSON Schemas & Data** | 123 | 42,134 | 1.84 MB (1,932,315 bytes) | Schema.org JSON-LD definitions, pricing matrices & metadata |
 | **Vector SVG Icons & Graphics** | 50 | 110 | 259.86 KB (266,094 bytes) | Sharp scalable UI icons, brand logos & visual indicators |
-| **Raster Images (WebP, JPG, PNG)** | 192 | 0 | 24.13 MB (25,303,997 bytes) | Optimized feature hero graphics, social cards & assets |
-| **Config & Metadata** | 70 | 0 | 12.30 MB (12,900,321 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
+| **Raster Images (WebP, JPG, PNG)** | 192 | 0 | 24.08 MB (25,253,587 bytes) | Optimized feature hero graphics, social cards & assets |
+| **Config & Metadata** | 70 | 0 | 12.30 MB (12,900,730 bytes) | Gitignore, robots.txt, sitemaps, manifests & configurations |
 
 ---
 
@@ -43,14 +43,14 @@
 
 | Extension | Tracked Files | Total Lines | Total Size | Percentage of Files |
 | :--- | :--- | :--- | :--- | :--- |
-| `.html` | 99 | 118,972 | 9.32 MB (9,775,405 bytes) | 10.0% |
+| `.html` | 99 | 118,577 | 9.32 MB (9,774,569 bytes) | 10.0% |
 | `.json` | 123 | 42,134 | 1.84 MB (1,932,315 bytes) | 12.4% |
 | `.js` | 100 | 37,068 | 5.02 MB (5,261,962 bytes) | 10.1% |
-| `.md` | 146 | 17,158 | 1.19 MB (1,243,316 bytes) | 14.7% |
-| `.css` | 25 | 15,876 | 393.13 KB (402,564 bytes) | 2.5% |
+| `.md` | 146 | 17,182 | 1.18 MB (1,242,557 bytes) | 14.7% |
+| `.css` | 25 | 16,378 | 405.30 KB (415,023 bytes) | 2.5% |
 | `.py` | 186 | 13,509 | 596.48 KB (610,796 bytes) | 18.8% |
 | `.svg` | 50 | 110 | 259.86 KB (266,094 bytes) | 5.0% |
-| `.jpg` | 141 | 0 | 18.43 MB (19,330,293 bytes) | 14.2% |
+| `.jpg` | 141 | 0 | 18.39 MB (19,279,883 bytes) | 14.2% |
 | `.wasm` | 5 | 0 | 9.49 MB (9,948,978 bytes) | 0.5% |
 | `.png` | 29 | 0 | 3.93 MB (4,124,377 bytes) | 2.9% |
 | `.webp` | 18 | 0 | 1.59 MB (1,664,396 bytes) | 1.8% |
@@ -58,13 +58,13 @@
 | `.zip` | 2 | 0 | 741.75 KB (759,557 bytes) | 0.2% |
 | `.csv` | 1 | 0 | 441.79 KB (452,392 bytes) | 0.1% |
 | `.jpeg` | 1 | 0 | 152.39 KB (156,047 bytes) | 0.1% |
-| `.txt` | 4 | 0 | 45.76 KB (46,857 bytes) | 0.4% |
-| `.xml` | 2 | 0 | 44.32 KB (45,384 bytes) | 0.2% |
+| `.txt` | 4 | 0 | 45.72 KB (46,817 bytes) | 0.4% |
+| `.xml` | 2 | 0 | 44.46 KB (45,526 bytes) | 0.2% |
 | `.docx` | 2 | 0 | 29.26 KB (29,963 bytes) | 0.2% |
 | `.ico` | 3 | 0 | 28.21 KB (28,884 bytes) | 0.3% |
 | `.wgsl` | 28 | 0 | 28.18 KB (28,858 bytes) | 2.8% |
 | `[no extension]` | 15 | 0 | 15.64 KB (16,015 bytes) | 1.5% |
-| `.j2` | 4 | 0 | 2.49 KB (2,548 bytes) | 0.4% |
+| `.j2` | 4 | 0 | 2.79 KB (2,855 bytes) | 0.4% |
 | `.go` | 1 | 0 | 2.27 KB (2,320 bytes) | 0.1% |
 | `.yml` | 1 | 0 | 1.91 KB (1,951 bytes) | 0.1% |
 | `.webmanifest` | 1 | 0 | 538 bytes | 0.1% |
@@ -75,8 +75,8 @@
 
 | Metric | Measurement | Architecture Details |
 | :--- | :--- | :--- |
-| **CSS Media Queries (`@media`)** | **110** | Ultra-responsive breakpoints for mobile, tablet, desktop |
-| **CSS Rule Blocks** | **2,523** | Modular selector rules across all stylesheets |
+| **CSS Media Queries (`@media`)** | **129** | Ultra-responsive breakpoints for mobile, tablet, desktop |
+| **CSS Rule Blocks** | **2,625** | Modular selector rules across all stylesheets |
 | **CSS Design Tokens (`--var`)** | **278** | Standardized color palettes, typography, spacing & radii |
 | **FAQ Question Cards** | **192** | Rich searchable & filterable accordion cards |
 | **Primary Headings (`<h1>`)** | **88** | Strict single-H1 semantic hierarchy per page |
@@ -138,10 +138,10 @@
 
 ## 8. HTML UI Verification Suite Summary (`tests/test_html_ui.py`)
 
-- **Framework**: `BeautifulSoup4 + html.parser (unittest)`
+- **Framework**: `BeautifulSoup4 + lxml (unittest)`
 - **Pages Scanned**: **72 HTML pages**
-- **Summary**: **105 / 105 PASSED** (`0` failures, `6.91s`, Status: **PASSED**)
-- **Last Verified**: `2026-12-07 13:59:37 UTC`
+- **Summary**: **105 / 105 PASSED** (`0` failures, `8.44s`, Status: **PASSED**)
+- **Last Verified**: `2026-12-14 05:53:38 UTC`
 
 | Test Category | Tests | Passed | Failed | Pass Rate | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |

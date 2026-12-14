@@ -3,7 +3,7 @@ type: module
 title: "Markdown HTML Synchronization Root"
 description: "Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash cache) optimized for coding agents, LLM ingestion, and clean text diffs."
 tags: [md-html-sync, markdown-mirrors, llm-friendly, state-tracking]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Markdown HTML Synchronization Root
@@ -42,7 +42,7 @@ Synchronized Markdown mirrors of live HTML pages (plus `.sync-state.json` hash c
 | [`articles.md`](articles.md) | Markdown | 15.9 KB / 284L | Heading: "Thomas Cherickal - Articles & Case Studies"; 15 H2 section(s), 1,881 words |
 | [`contact.md`](contact.md) | Markdown | 2.0 KB / 37L | Heading: "Thomas Cherickal - Start an AI Transformation"; 4 H2 section(s), 217 words |
 | [`development-pricing.md`](development-pricing.md) | Markdown | 9.4 KB / 181L | Heading: "Development Pricing: Python AI, Go Cloud & Rust Systems"; 7 H2 section(s), 1,522 words |
-| [`expertise.md`](expertise.md) | Markdown | 5.4 KB / 129L | Heading: "Thomas Cherickal - Generative AI Architecture, AI Agent Mastery & Tech Stack"; 4 H2 section(s), 749 words |
+| [`expertise.md`](expertise.md) | Markdown | 5.3 KB / 129L | Heading: "Thomas Cherickal - Generative AI Architecture, AI Agent Mastery & Tech Stack"; 4 H2 section(s), 747 words |
 | [`faqs.md`](faqs.md) | Markdown | 68.2 KB / 1700L | Heading: "Thomas Cherickal - Frequently Asked Questions"; 2 H2 section(s), 9,568 words |
 | [`go-cloud-engineer.md`](go-cloud-engineer.md) | Markdown | 9.5 KB / 183L | Heading: "Go Cloud AI Engineer"; 7 H2 section(s), 1,374 words |
 | [`guarantees.md`](guarantees.md) | Markdown | 7.5 KB / 96L | Heading: "Trust Guarantees & Payment Structure"; 6 H2 section(s), 1,143 words |

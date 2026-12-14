@@ -385,7 +385,7 @@ button.copy.copied,
 /* Metric Cards & Grids */
 .metric-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 1.15rem;
   margin: 1.25rem 0;
 }
@@ -423,7 +423,7 @@ button.copy.copied,
 /* Stats System */
 .stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 1.15rem;
   margin: 1.5rem 0;
 }

@@ -3,7 +3,7 @@ type: module
 title: "Unified Test Suite & Verification Harness"
 description: "Python unittest modules covering the SSOT build pipeline, pricing/policy invariants, 101 HTML UI checks across all 85+ pages, internal link integrity, build tooling, coverage reporting, and commit reporting."
 tags: [tests, unittest, verification, qa, html-ui]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Unified Test Suite & Verification Harness
@@ -13,9 +13,9 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 ## Live Directory Telemetry
 
 - **Path**: `/tests`
-- **Direct Files**: 13 (12 Python, 1 Markdown)
+- **Direct Files**: 14 (13 Python, 1 Markdown)
 - **Subdirectories**: 3
-- **Total Size**: 45.4 KB | **Text/Code Lines**: 888
+- **Total Size**: 37.7 KB | **Text/Code Lines**: 795
 - **Primary Workflow**: Run `python3 python/run_tests.py` (full Python + JS + HTML UI suite), `python3 python/run_tests.py --summary-only` (category tables), or `python3 python/run_tests.py --python-only`.
 
 ## Directory Role & Agent Invariants
@@ -43,9 +43,10 @@ Python unittest modules covering the SSOT build pipeline, pricing/policy invaria
 | [`test_developer_and_dev_pricing.py`](test_developer_and_dev_pricing.py) | Python | 5.6 KB / 95L | Tests for Developer Pages, Development Pricing SSOT Data, and Standalone Calculator.; Classes: `TestDeveloperAndDevPricing` |
 | [`test_helpers.py`](test_helpers.py) | Python | 769 B / 26L | Shared modular helpers for the repository unit test suite.; Functions: `load_json`, `get_config_json_count`, `get_disk_data_json_files` |
 | [`test_html_components.py`](test_html_components.py) | Python | 3.1 KB / 68L | Tests for build-time modular HTML components, SSOT Guarantees blocks, extracted CSS, and shared JS.; Classes: `TestModularHTMLComponents` |
-| [`test_html_ui.py`](test_html_ui.py) | Python | 22.0 KB / 327L | test_html_ui.py - Comprehensive HTML UI & DOM Structural Test Suite (BeautifulSoup4 + lxml).; Classes: `TestHTMLUISuite`; Functions: `get_html_test_category`, `discover_html_pages` |
+| [`test_html_ui.py`](test_html_ui.py) | Python | 9.1 KB / 125L | test_html_ui.py - Comprehensive HTML UI & DOM Structural Test Suite (BeautifulSoup4 + lxml).; Classes: `TestHTMLUISuite` |
 | [`test_last_commit_report.py`](test_last_commit_report.py) | Python | 1.0 KB / 33L | test_last_commit_report.py - Unit Tests for Pre-Commit Report Generator (LAST-COMMIT-REPORT.md).; Classes: `TestLastCommitReport` |
 | [`test_mermaid_audit.py`](test_mermaid_audit.py) | Python | 2.4 KB / 50L | Mermaid diagram syntax and orientation audit across all HTML files.; Classes: `TestMermaidAudit` |
+| [`test_mobile_responsive_boundaries.py`](test_mobile_responsive_boundaries.py) | Python | 5.1 KB / 109L | test_mobile_responsive_boundaries.py - Mobile Viewport Overflow & Text Boundary Regression Suite.; Classes: `TestMobileResponsiveBoundaries` |
 | [`test_pricing_and_policy_invariants.py`](test_pricing_and_policy_invariants.py) | Python | 1.7 KB / 42L | test_pricing_and_policy_invariants.py - Authoritative Pricing, Milestone & Policy Invariant Tests.; Classes: `TestPricingAndPolicyInvariants`; Functions: `load_json`, `read_text` |
 | [`test_python_tools.py`](test_python_tools.py) | Python | 2.0 KB / 59L | test_python_tools.py - Comprehensive Unit Tests for Python Utility Tools.; Classes: `TestPythonTools` |
 | [`test_ssot.py`](test_ssot.py) | Python | 1.1 KB / 41L | Unit tests for python/ssot (load, format, validate, render idempotency).; Classes: `TestSSOTSystem` |

@@ -83,3 +83,12 @@ pre { white-space: pre-wrap; word-break: break-word; background: var(--bg); bord
   input[type="number"] { width: 6.5rem; }
   .row { gap: 8px; }
 }
+
+/* Mobile Responsive & Boundary Safeguards */
+@media (max-width: 640px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  header, nav, main, section, .row, label { min-width: 0; max-width: 100%; }
+  h1, h2, h3, p, li, td, th, caption, span, code, pre { overflow-wrap: anywhere; word-break: break-word; }
+  button, .button { white-space: normal; max-width: 100%; text-align: center; }
+  table { display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}

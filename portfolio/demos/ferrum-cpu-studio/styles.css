@@ -127,7 +127,7 @@ select option, select optgroup {
 input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offset: 1px; border-color: var(--focus); }
 textarea { resize: vertical; font-family: var(--mono); font-size: 12.5px; width: 100%; }
 .row { display: flex; gap: 10px; align-items: flex-end; margin: 8px 0; flex-wrap: wrap; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; margin: 10px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 10px; margin: 10px 0; }
 fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 12px 0; padding: 8px 14px 14px; }
 legend { color: var(--muted); padding: 0 6px; }
 
@@ -183,13 +183,13 @@ table.data td:first-child, table.data th:first-child { text-align: left; }
 .verdict-weak { color: var(--warn); font-weight: 600; }
 
 /* Info cards */
-.infocards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+.infocards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 10px; margin-top: 10px; }
 .card { background: var(--bg2); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
 .card .k { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
 .card .v { font-family: var(--mono); font-size: 14px; margin-top: 2px; word-break: break-all; }
 
 /* System */
-.sysgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.sysgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
 .gauge { background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
 .gauge .big { font-size: 32px; font-weight: 700; color: var(--accent2); font-family: var(--mono); }
 .meter { height: 10px; background: var(--bg3); border-radius: 6px; overflow: hidden; margin: 8px 0 4px; }
@@ -286,4 +286,15 @@ body[data-mode="beginner"] .adv-only { display: none !important; }
 /* Motion: no sliding toasts or animated bars for people who ask for less. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Mobile Responsive & Boundary Safeguards */
+@media (max-width: 640px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  main *, header *, section *, .panel { min-width: 0; box-sizing: border-box; }
+  h1, h2, h3, p, li, span, code, pre { overflow-wrap: anywhere; word-break: break-word; }
+  button, .catalog-item button { white-space: normal; max-width: 100%; }
+  .prompt { white-space: normal; max-width: 100%; }
+  .hwline { display: none; }
+  table, table.data { display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }

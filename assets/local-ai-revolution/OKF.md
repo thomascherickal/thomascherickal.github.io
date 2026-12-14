@@ -3,7 +3,7 @@ type: dataset
 title: "Local AI Revolution Visual Assets"
 description: "Compressed visuals for Local LLM cost-slashing, VRAM sizing, and private on-premise inference guides."
 tags: [assets, local-llms, vram, private-ai]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Local AI Revolution Visual Assets

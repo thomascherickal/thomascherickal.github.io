@@ -436,3 +436,79 @@ body { padding-top: 58px; }
 
 .license { margin: 0 0 12px; font-size: .82rem; }
 .license a { border: 1px solid var(--gold); border-radius: 6px; padding: 1px 9px; text-decoration: none; }
+
+/* ---------- mobile text boundary & containment safeguards ---------- */
+@media (max-width: 768px) {
+  .bar {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .brand {
+    min-width: 0;
+  }
+  .brand span {
+    font-size: 0.85rem;
+  }
+  .theme-slider {
+    padding: 3px 8px;
+    gap: 5px;
+  }
+  .theme-slider-label {
+    font-size: 0.65rem;
+  }
+  .hero {
+    padding: 28px 14px 32px;
+  }
+  .hero-logo {
+    width: min(240px, 72vw);
+  }
+  .byline-name {
+    font-size: clamp(1.65rem, 7vw, 2.4rem);
+    overflow-wrap: break-word;
+  }
+  .byline-role {
+    font-size: clamp(1.1rem, 4.6vw, 1.55rem);
+    overflow-wrap: break-word;
+  }
+  .hero h1 {
+    font-size: clamp(1.65rem, 6.8vw, 2.4rem);
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+  .btn,
+  .hero-link-btn,
+  .chip {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    max-width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+  .run-bar .btn {
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 1rem;
+  }
+  .lane-link {
+    flex-wrap: wrap;
+    font-size: clamp(1.25rem, 5.2vw, 1.65rem);
+    gap: 8px;
+  }
+  .demo,
+  .pwa-card,
+  .brain,
+  .ext {
+    padding: 16px 14px;
+    min-width: 0;
+    max-width: 100%;
+  }
+  main *,
+  .foot * {
+    min-width: 0;
+  }
+  h1, h2, h3, h4, p, li, a:not(.btn), span, figcaption {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}

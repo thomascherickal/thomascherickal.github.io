@@ -3,7 +3,7 @@ type: module
 title: "Claude Training Markdown Mirrors"
 description: "Synchronized Markdown mirrors for all Anthropic Claude engineering guides in `claude-training/`."
 tags: [md-html-sync, claude-training, markdown]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Claude Training Markdown Mirrors

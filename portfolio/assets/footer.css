@@ -342,7 +342,7 @@ footer,
 
 .wg {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 10px;
   margin-bottom: 1.5rem;
 }
@@ -350,7 +350,7 @@ footer,
 /* Work With Me Desktop/Laptop 6-Pane Single Row (.footer-work-row) */
 .footer-work-row {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 10px;
   margin-bottom: 1.5rem;
 }
@@ -611,5 +611,54 @@ footer,
     align-items: center;
     text-align: center;
     gap: 0.75rem;
+  }
+}
+
+/* Mobile Footer Boundary & Wrapping Safeguards */
+@media (max-width: 768px) {
+  footer,
+  footer * {
+    box-sizing: border-box;
+  }
+
+  .newsletter-card {
+    max-width: 100% !important;
+  }
+
+  .newsletter-name {
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+    flex-wrap: wrap;
+  }
+
+  .newsletter-card .btn,
+  .newsletter-card a.btn {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+
+  .wl,
+  .wl-name,
+  .wl-desc,
+  .wl-url,
+  .tc-copy,
+  .footer-brand-name,
+  .footer-brand-tagline {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .social-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
   }
 }

@@ -3,7 +3,7 @@ type: module
 title: "Deterministic SSOT Build & Synchronization Pipeline"
 description: "Build-time Single Source of Truth engine replacing post-hoc fuzzy rewriting: loads `data/*.json`, validates JSON Schemas and cross-file invariants, renders `<!--ssot:...-->` markers and Jinja2 blocks deterministically, exports `assets/data/site-data.json`,..."
 tags: [ssot, validation, jinja2, markers, synchronization]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Deterministic SSOT Build & Synchronization Pipeline

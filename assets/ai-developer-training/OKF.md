@@ -3,7 +3,7 @@ type: dataset
 title: "AI Developer Training Visual Assets"
 description: "Compressed workflow diagrams and illustrations for AI Developer Training business and personal service pages."
 tags: [assets, developer-training, tdd, coding-agents]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # AI Developer Training Visual Assets
@@ -15,7 +15,7 @@ Compressed workflow diagrams and illustrations for AI Developer Training busines
 - **Path**: `/assets/ai-developer-training`
 - **Direct Files**: 3 (3 JPG)
 - **Subdirectories**: 0
-- **Total Size**: 740.0 KB
+- **Total Size**: 690.8 KB
 - **Primary Workflow**: Keep every image under 400 KB and maintain matching references in HTML and `md-html-sync/`.
 
 ## Directory Role & Agent Invariants
@@ -32,7 +32,7 @@ Leaf directory (no child directories).
 | :--- | :---: | :---: | :--- |
 | [`ai-coding-governance.jpg`](ai-coding-governance.jpg) | JPG | 220.8 KB | 1376x768px, Referenced by: `guarantees.html` |
 | [`ai-dev-playbooks.jpg`](ai-dev-playbooks.jpg) | JPG | 224.3 KB | 1376x768px, Referenced by: unreferenced |
-| [`autonomous-agent-loops.jpg`](autonomous-agent-loops.jpg) | JPG | 294.9 KB | 1376x768px, Referenced by: unreferenced |
+| [`autonomous-agent-loops.jpg`](autonomous-agent-loops.jpg) | JPG | 245.7 KB | 1376x768px, Referenced by: unreferenced |
 
 ## Context & Cross-References
 

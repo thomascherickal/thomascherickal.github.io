@@ -3,7 +3,7 @@ type: dataset
 title: "Editorial & Article WebP Graphics"
 description: "Standalone WebP technical illustrations featured on `articles.html` and publication listings."
 tags: [images, webp, editorial, articles]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Editorial & Article WebP Graphics
@@ -15,7 +15,7 @@ Standalone WebP technical illustrations featured on `articles.html` and publicat
 - **Path**: `/images`
 - **Direct Files**: 14 (14 WEBP)
 - **Subdirectories**: 0
-- **Total Size**: 1.33 MB
+- **Total Size**: 1.25 MB
 - **Primary Workflow**: Ensure every image stays strictly under 400 KB and has descriptive `alt` text on referencing pages.
 
 ## Directory Role & Agent Invariants
@@ -34,7 +34,7 @@ Leaf directory (no child directories).
 | [`frontier-llm-benchmarks-2026.webp`](frontier-llm-benchmarks-2026.webp) | WEBP | 54.7 KB | 960x960px, Referenced by: `articles.html` |
 | [`gemini-spark-vs-hermes-vs-openclaw.webp`](gemini-spark-vs-hermes-vs-openclaw.webp) | WEBP | 37.8 KB | 1024x572px, Referenced by: `articles.html` |
 | [`hermes-agent-vs-openclaw.webp`](hermes-agent-vs-openclaw.webp) | WEBP | 23.7 KB | 700x393px, Referenced by: `articles.html` |
-| [`inside-jev-decision-models.webp`](inside-jev-decision-models.webp) | WEBP | 307.5 KB | 1672x940px, Referenced by: `articles.html` |
+| [`inside-jev-decision-models.webp`](inside-jev-decision-models.webp) | WEBP | 228.4 KB | 1672x940px, Referenced by: `articles.html` |
 | [`llms-nonlinear-dynamical-systems.webp`](llms-nonlinear-dynamical-systems.webp) | WEBP | 83.6 KB | 960x524px, Referenced by: `articles.html` |
 | [`local-llms-architecture-2026.webp`](local-llms-architecture-2026.webp) | WEBP | 55.8 KB | 960x540px, Referenced by: `articles.html` |
 | [`manifold-theory-generative-ai.webp`](manifold-theory-generative-ai.webp) | WEBP | 51.9 KB | 960x960px, Referenced by: `articles.html` |

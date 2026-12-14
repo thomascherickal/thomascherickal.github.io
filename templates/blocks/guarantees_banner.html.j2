@@ -1,22 +1,22 @@
 {% set g = data['guarantees']['banner'] %}
-    <section class="reveal" id="payment-structure" style="max-width:1380px;margin:2rem auto 2rem auto;padding:0 1.5rem;">
-      <div id="guarantee" style="background:#000000;border:2px solid var(--border-gold, #fbbf24);border-radius:var(--radius-lg, 16px);padding:2rem 2.25rem;box-shadow:0 0 35px rgba(251, 191, 36, 0.15);">
+    <section class="reveal" id="payment-structure" style="max-width:1380px;margin:2rem auto 2rem auto;padding:0 clamp(0.85rem, 3vw, 1.5rem);box-sizing:border-box;">
+      <div id="guarantee" style="background:#000000;border:2px solid var(--border-gold, #fbbf24);border-radius:var(--radius-lg, 16px);padding:clamp(1.15rem, 3.5vw, 2rem) clamp(1rem, 4vw, 2.25rem);box-shadow:0 0 35px rgba(251, 191, 36, 0.15);box-sizing:border-box;max-width:100%;">
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
-          <div>
+          <div style="min-width:0;max-width:100%;">
             <p class="section-label" style="color:var(--gold, #fbbf24);margin:0;">{{ g.eyebrow | e }}</p>
-            <h2 style="font-family:var(--font-display);font-size:clamp(1.45rem, 2.4vw, 1.95rem);font-weight:800;color:var(--text-primary);margin:0.35rem 0 0 0;">
+            <h2 style="font-family:var(--font-display);font-size:clamp(1.35rem, 2.4vw, 1.95rem);font-weight:800;color:var(--text-primary);margin:0.35rem 0 0 0;overflow-wrap:break-word;">
               {{ g.heading_prefix | e }} <span class="accent-gold">{{ g.heading_highlight | e }}</span>
             </h2>
           </div>
-          <a class="btn btn-outline" href="{{ root_prefix }}{{ g.cta_href }}" style="min-height:44px;align-items:center;padding:0.6rem 1.4rem;font-size:0.9rem;border-color:var(--gold);color:var(--gold);">
+          <a class="btn btn-outline" href="{{ root_prefix }}{{ g.cta_href }}" style="min-height:44px;align-items:center;padding:0.6rem 1.4rem;font-size:0.9rem;border-color:var(--gold);color:var(--gold);max-width:100%;">
             {{ g.cta_label | e }}
           </a>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(360px, 1fr));gap:1.25rem;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(100%, 360px), 1fr));gap:1.25rem;">
 {% for c in g.cards %}
-          <div style="background:#050811;border:1.5px solid rgba({{ c.border_rgba }});border-radius:var(--radius, 12px);padding:1.25rem;">
-            <h3 style="color:{{ c.color }};font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;">{{ c.title | e }}</h3>
-            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;">{{ c.description | e }}</p>
+          <div style="background:#050811;border:1.5px solid rgba({{ c.border_rgba }});border-radius:var(--radius, 12px);padding:1.15rem;min-width:0;max-width:100%;box-sizing:border-box;">
+            <h3 style="color:{{ c.color }};font-size:1.05rem;font-weight:800;margin-top:0;margin-bottom:0.45rem;overflow-wrap:break-word;">{{ c.title | e }}</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.62;margin:0;overflow-wrap:break-word;">{{ c.description | e }}</p>
           </div>
 {% endfor %}
         </div>

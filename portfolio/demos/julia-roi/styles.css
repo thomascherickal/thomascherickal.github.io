@@ -222,7 +222,7 @@ h3 {
 /* Scenario Cards Grid with Subgrid */
 .scenario-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
   grid-template-rows: auto auto 1fr auto;
   gap: 1rem;
 }
@@ -383,7 +383,7 @@ h3 {
 /* KPI Grid with Subgrid & Container Queries */
 .kpi-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
   grid-template-rows: auto auto auto;
   gap: 1rem;
 }
@@ -937,7 +937,7 @@ tbody td {
 /* System Dynamics Causal Loop Cards */
 .loop-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1rem;
 }
 
@@ -1017,7 +1017,7 @@ tbody td {
 /* Interactive Parameter Control Lab Page (`lab.html`) */
 .lab-workspace-grid {
   display: grid;
-  grid-template-columns: minmax(320px, 430px) minmax(0, 1fr);
+  grid-template-columns: minmax(min(100%, 320px), 430px) minmax(0, 1fr);
   gap: 1.5rem;
   align-items: start;
 }
@@ -1612,4 +1612,35 @@ dialog::backdrop {
   border: none;
   border-block-start: 2px dashed var(--border-strong);
   margin-block: 2rem;
+}
+
+/* Mobile Responsive & Boundary Safeguards */
+@media (max-width: 860px) {
+  .lab-workspace-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+@media (max-width: 768px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  main *, header *, section *, .card, .panel {
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  h1, h2, h3, h4, p, li, label, span, a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  button, .btn, .tab-btn {
+    max-width: 100%;
+    white-space: normal;
+  }
+  .table-wrapper, .table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }

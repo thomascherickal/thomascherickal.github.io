@@ -668,3 +668,25 @@ input:disabled,
   font-size: 0.88rem;
   justify-content: center;
 }
+
+/* Mobile Button Text Boundary Safeguards (prevent nowrap overflow on narrow screens) */
+@media (max-width: 768px) {
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  .btn,
+  a.btn,
+  a.tier-btn,
+  .copy-link-btn,
+  .newsletter-card .btn,
+  .newsletter-card a.btn {
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+    max-width: 100% !important;
+    height: auto !important;
+    line-height: 1.35 !important;
+    box-sizing: border-box !important;
+  }
+}

@@ -36,3 +36,13 @@ button.azure-primary{background:#004e8c;border-color:#004e8c}button.azure-primar
 .foot{max-width:920px;margin:6px auto 20px;padding:0 16px;color:#94a3b8;font-size:12px;text-align:center}
 @media(max-width:700px){.row{flex-wrap:wrap}.tabs{overflow:auto}}
 .foot a{color:#d4a017}
+
+/* Mobile Responsive & Boundary Safeguards */
+@media (max-width: 640px) {
+  html, body { max-width: 100%; overflow-x: clip; padding: 8px; }
+  .window { width: 100%; max-width: 100%; height: auto; max-height: none; min-height: 0; }
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .window * { min-width: 0; box-sizing: border-box; }
+  h1, h2, h3, p, li, label, span, code { overflow-wrap: anywhere; word-break: break-word; }
+  button { white-space: normal; max-width: 100%; }
+}

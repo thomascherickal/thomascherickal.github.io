@@ -3,7 +3,7 @@ type: dataset
 title: "Claude Orchestration Visual Assets"
 description: "Compressed architecture visuals for Claude agent orchestration guides and service tracks."
 tags: [assets, claude, orchestration, blueprints]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Claude Orchestration Visual Assets

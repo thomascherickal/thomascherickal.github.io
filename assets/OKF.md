@@ -3,7 +3,7 @@ type: dataset
 title: "Global Site Assets, Branding & Generated Data Hub"
 description: "Site-wide branding assets (logos, favicons, OG cards, profile portraits), generated client-side JSON (`assets/data/`), self-hosted Mermaid JS (`assets/js/`), and 11 topic-specific visual subfolders."
 tags: [assets, branding, media, favicons, opengraph]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Global Site Assets, Branding & Generated Data Hub
@@ -15,7 +15,7 @@ Site-wide branding assets (logos, favicons, OG cards, profile portraits), genera
 - **Path**: `/assets`
 - **Direct Files**: 16 (7 PNG, 4 WEBP, 2 SVG, 1 ICO, 1 JPEG, 1 JPG)
 - **Subdirectories**: 11
-- **Total Size**: 1.12 MB | **Text/Code Lines**: 16
+- **Total Size**: 937.4 KB | **Text/Code Lines**: 16
 - **Primary Workflow**: Compress every raster image strictly under 400 KB and delete larger originals. Regenerate favicons via `python3 python/generate_favicons.py` and OG card via `python3 python/sync_og_card.py`.
 
 ## Directory Role & Agent Invariants
@@ -48,7 +48,7 @@ Site-wide branding assets (logos, favicons, OG cards, profile portraits), genera
 | [`Book-Cover.webp`](Book-Cover.webp) | WEBP | 48.9 KB | 687x1024px, Referenced by: `writing.html` |
 | [`Professional Profile Square.webp`](Professional Profile Square.webp) | WEBP | 111.8 KB | 1175x1144px, Referenced by: unreferenced |
 | [`android-chrome-192x192.png`](android-chrome-192x192.png) | PNG | 51.9 KB | 192x192px, Referenced by: unreferenced |
-| [`android-chrome-512x512.png`](android-chrome-512x512.png) | PNG | 338.8 KB | 512x512px, Referenced by: unreferenced |
+| [`android-chrome-512x512.png`](android-chrome-512x512.png) | PNG | 124.7 KB | 512x512px, Referenced by: unreferenced |
 | [`apple-touch-icon.png`](apple-touch-icon.png) | PNG | 45.7 KB | 180x180px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+70 more) |
 | [`digital-futurist-logo.jpg`](digital-futurist-logo.jpg) | JPG | 14.9 KB | 256x256px, Referenced by: `404.html`, `all-business-services.html`, `article-footers/article-footer_dark.html` (+81 more) |
 | [`favicon-16x16.png`](favicon-16x16.png) | PNG | 705 B | 16x16px, Referenced by: `404.html`, `all-business-services.html`, `articles.html` (+33 more) |

@@ -3,7 +3,7 @@ type: dataset
 title: "Service Guarantees Visual Assets"
 description: "Compressed trust-model illustrations supporting `guarantees.html` ($0 upfront, 10 equal 10% milestone installments, walkaway guarantee, Apache 2.0 IP ownership)."
 tags: [assets, guarantees, trust-model]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # Service Guarantees Visual Assets

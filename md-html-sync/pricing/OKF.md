@@ -3,7 +3,7 @@ type: module
 title: "PPP Tier Pages Markdown Mirrors"
 description: "Synchronized Markdown mirrors for the 6 Purchasing Power Parity regional tier HTML pages in `pricing/`."
 tags: [md-html-sync, pricing, ppp-tiers, markdown]
-timestamp: 2026-12-07T14:16:00Z
+timestamp: 2026-12-14T05:53:15Z
 ---
 
 # PPP Tier Pages Markdown Mirrors
